@@ -1,6 +1,6 @@
 {
   "name": "@crit-fumble/system-rotfs",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "type": "module",
   "description": "Realms of the Fifth System: Crit-Fumble's 5e-compatible game system, built on the SRD 5.2.1 (CC BY 4.0).",
   "license": "AGPL-3.0-only",
@@ -38,7 +38,7 @@
     "prepack": "npm run build"
   },
   "dependencies": {
-    "@crit-fumble/core-engine": "^0.2.0"
+    "@crit-fumble/core-engine": "^0.3.0"
   },
   "devDependencies": {
     "@types/node": "^24.10.1",
