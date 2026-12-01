@@ -141,6 +141,16 @@ test('the rules: the Rules Glossary\'s 155 definitions with their tags, and ever
   assert.ok(section('Combat: The Order of Combat').some(each => each.startsWith('***Ties.*** If a tie occurs')), 'a smaller heading runs in')
   assert.match(section('Combat: Making an Attack')[0]!, /fire a Ranged weapon, or make an attack roll as part of a spell/, 'a sidebar breaks no sentence')
   assert.ok(section('Rhythm of Play').some(each => each.startsWith('**3: The GM Narrates the Results of the Adventurers’ Actions.**')), 'a wrapped bold name')
+  const table = (id: string, title: string) => rules.find(each => each.id === id)?.tables?.find(each => each.title === title)
+  assert.deepEqual(table('hirelings', 'Hirelings'), {
+    title: 'Hirelings', columns: ['Service', 'Cost'],
+    rows: [['Skilled hireling', '2 GP per day'], ['Untrained hireling', '2 SP per day'], ['Messenger', '2 CP per mile']],
+  }, 'a section keeps the tables printed in it')
+  const services = table('spellcasting', 'Spellcasting Services')!
+  assert.deepEqual(services.columns, ['Spell Level', 'Availability', 'Cost'])
+  assert.deepEqual(services.rows.map(row => [row[0], row[2]]), [
+    ['Cantrip', '30 GP'], ['1', '50 GP'], ['2', '200 GP'], ['3', '300 GP'], ['4–5', '2,000 GP'], ['6–8', '20,000 GP'], ['9', '100,000 GP'],
+  ])
 })
 
 test('the subclasses, one a class with features from level 3, and the magic items with their categories and rarities', () => {

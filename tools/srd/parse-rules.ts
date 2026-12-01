@@ -2,11 +2,11 @@
  * The SRD's rules as entries, beside its catalogs: the Rules Glossary's definitions, each with the
  * tag its title gives it ("Blinded [Condition]"); every section of the chapters that are rules rather
  * than catalogs (Playing the Game, Character Creation, Equipment, Spells, the Gameplay Toolbox,
- * Magic Items and Monsters), each at the size of its own heading; the classes' subclasses with their
+ * Magic Items and Monsters), each at the size of its own heading, with the tables printed in it; the classes' subclasses with their
  * features; and the magic items, each with its category, rarity and whether it needs attunement.
  */
 import type { GlossaryData, MagicItemData, RulesSectionData, SubclassData } from '../../src/sources.ts'
-import { headingOf, idOf, paragraphs, plain, sectionAt, sectionsOf, type Line } from './text.ts'
+import { headingOf, idOf, paragraphs, plain, sectionAt, sectionsOf, tablesOf, type Line } from './text.ts'
 
 /** Two headings of one size with nothing between them are one, its title wrapped onto a second line. */
 export function mended(lines: readonly Line[]): Line[] {
@@ -120,6 +120,13 @@ const CATALOG: Readonly<Record<string, string>> = { 'Spells': 'Spell Description
 export function rulesSections(lines: readonly Line[]): RulesSectionData[] {
   const all = runIn(unboxed(rejoined(mended(lines))))
   const found: RulesSectionData[] = []
+  // Tables are read from the lines as printed: making paragraphs of a box's lines runs a table's title into its header.
+  const printedTables = (chapter: string, title: string, part?: string): RulesSectionData['tables'] => {
+    const section = sectionsOf(sectionAt(mended(lines), chapter, 26), 18).find(each => each.title === title)
+    const own = part ? sectionsOf(section?.lines ?? [], 14).find(each => each.title === part)?.lines : section?.lines
+    const before = part || !own ? own ?? [] : own.slice(0, Math.max(0, own.findIndex(line => headingOf(line)?.size === 14)) || own.length)
+    return tablesOf(before).map(({ title: name, columns, rows }) => ({ title: name, columns, rows }))
+  }
   for (const chapter of RULES_CHAPTERS) {
     const own = sectionAt(all, chapter, 26)
     const stop = CATALOG[chapter]
@@ -129,10 +136,13 @@ export function rulesSections(lines: readonly Line[]): RulesSectionData[] {
       const intro = section.lines.slice(0, Math.max(0, section.lines.findIndex(line => headingOf(line)?.size === 14)))
       const before = parts.length ? intro : section.lines
       const text = paragraphs(before)
-      if (text.length || !parts.length) found.push({ id: idOf(section.title), name: section.title, chapter, page: section.page, text })
+      const printed = printedTables(chapter, section.title)
+      const tables = printed?.length ? { tables: printed } : {}
+      if (text.length || !parts.length) found.push({ id: idOf(section.title), name: section.title, chapter, page: section.page, text, ...tables })
       for (const part of parts) {
         const name = `${section.title}: ${part.title}`
-        found.push({ id: idOf(name), name, chapter, page: part.page, text: paragraphs(part.lines) })
+        const own = printedTables(chapter, section.title, part.title)
+        found.push({ id: idOf(name), name, chapter, page: part.page, text: paragraphs(part.lines), ...(own?.length ? { tables: own } : {}) })
       }
     }
   }

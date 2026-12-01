@@ -14,6 +14,23 @@
    "***Exceptions Supersede General Rules***",
    "General rules govern each part of the game. For example, the combat rules tell you that melee attacks use Strength and ranged attacks use Dexterity. That’s a general rule, and a general rule is in effect as long as something in the game doesn’t explicitly say otherwise.",
    "The game also includes elements—class features, feats, weapon properties, spells, magic items, monster abilities, and the like—that sometimes contradict a general rule. When an exception and a general rule disagree, the exception wins. For example, if a feature says you can make melee attacks using your Charisma, you can do so, even though that statement disagrees with the general rule."
+  ],
+  "tables": [
+   {
+    "title": "2: The Players Describe What Their Characters",
+    "columns": [],
+    "rows": []
+   },
+   {
+    "title": "3: The GM Narrates the Results of the Adventur-",
+    "columns": [],
+    "rows": []
+   },
+   {
+    "title": "ExcEptions supErsEdE GEnEral rulEs",
+    "columns": [],
+    "rows": []
+   }
   ]
  },
  {
@@ -23,6 +40,41 @@
   "page": 5,
   "text": [
    "All creatures—characters and monsters—have six abilities that measure physical and mental characteristics, as shown on the Ability Descriptions table."
+  ],
+  "tables": [
+   {
+    "title": "Ability Descriptions",
+    "columns": [
+     "Ability",
+     "Score Measures …"
+    ],
+    "rows": [
+     [
+      "Strength",
+      "Physical might"
+     ],
+     [
+      "Dexterity",
+      "Agility, reflexes, and balance"
+     ],
+     [
+      "Constitution",
+      "Health and stamina"
+     ],
+     [
+      "Intelligence",
+      "Reasoning and memory"
+     ],
+     [
+      "Wisdom",
+      "Perceptiveness and mental fortitude"
+     ],
+     [
+      "Charisma",
+      "Confidence, poise, and charm"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -32,6 +84,45 @@
   "page": 5,
   "text": [
    "Each ability has a score from 1 to 20, although some monsters have a score as high as 30. The score represents the magnitude of an ability. The Ability Scores table summarizes what the scores mean."
+  ],
+  "tables": [
+   {
+    "title": "Ability Scores",
+    "columns": [
+     "Score",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "1",
+      "This is the lowest a score can normally go. If an effect reduces a score to 0, that effect explains what happens."
+     ],
+     [
+      "2–9",
+      "This represents a weak capability."
+     ],
+     [
+      "10–11",
+      "This represents the human average."
+     ],
+     [
+      "12–19",
+      "This represents a strong capability."
+     ],
+     [
+      "20",
+      "This is the highest an adventurer’s score can go unless a feature says otherwise."
+     ],
+     [
+      "21–29",
+      "This represents an extraordinary capability."
+     ],
+     [
+      "30",
+      "This is the highest a score can go."
+     ]
+    ]
+   }
   ]
  },
  {
@@ -43,6 +134,72 @@
    "Each ability has a modifier that you apply whenever you make a D20 Test with that ability (explained in “D20 Tests”). An ability modifier is derived from its score, as shown in the Ability Modifiers table.",
    "***Round Down***",
    "Whenever you divide or multiply a number in the game, round down if you end up with a fraction, even if the fraction is one-half or greater. Some rules make an exception and tell you to round up."
+  ],
+  "tables": [
+   {
+    "title": "round down",
+    "columns": [],
+    "rows": []
+   },
+   {
+    "title": "Ability Modifiers",
+    "columns": [
+     "Score",
+     "Modifier",
+     "Score",
+     "Modifier"
+    ],
+    "rows": [
+     [
+      "1",
+      "−5",
+      "16–17",
+      "+3"
+     ],
+     [
+      "2–3",
+      "−4",
+      "18–19",
+      "+4"
+     ],
+     [
+      "4–5",
+      "−3",
+      "20–21",
+      "+5"
+     ],
+     [
+      "6–7",
+      "−2",
+      "22–23",
+      "+6"
+     ],
+     [
+      "8–9",
+      "−1",
+      "24–25",
+      "+7"
+     ],
+     [
+      "10–11",
+      "+0",
+      "26–27",
+      "+8"
+     ],
+     [
+      "12–13",
+      "+1",
+      "28–29",
+      "+9"
+     ],
+     [
+      "14–15",
+      "+2",
+      "30",
+      "+10"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -71,6 +228,72 @@
    "***Ability Modifier.*** An ability check is named for the ability modifier it uses: a Strength check, an Intelligence check, and so on. Different ability checks are called for in different situations, depending on which ability is most relevant. See the Ability Check Examples table for examples of each check’s use.",
    "***Proficiency Bonus.*** Add your Proficiency Bonus to an ability check when the GM determines that a skill or tool proficiency is relevant to the check and you have that proficiency. For example, if a rule refers to a Strength (Acrobatics or Athletics) check, you can add your Proficiency Bonus to the check if you have proficiency in the Acrobatics or Athletics skill. See “Proficiency” later in “Playing the Game” for more information about skill and tool proficiencies.",
    "***Difficulty Class.*** The Difficulty Class of an ability check represents the task’s difficulty. The more difficult the task, the higher its DC. The rules provide DCs for certain checks, but the GM ultimately sets them. The Typical Difficulty Classes table presents a range of possible DCs for ability checks."
+  ],
+  "tables": [
+   {
+    "title": "Ability Check Examples",
+    "columns": [
+     "Ability",
+     "Make a Check To …"
+    ],
+    "rows": [
+     [
+      "Strength",
+      "Lift, push, pull, or break something"
+     ],
+     [
+      "Dexterity",
+      "Move nimbly, quickly, or quietly"
+     ],
+     [
+      "Constitution",
+      "Push your body beyond normal limits"
+     ],
+     [
+      "Intelligence",
+      "Reason or remember"
+     ],
+     [
+      "Wisdom",
+      "Notice things in the environment or in creatures’ behavior"
+     ],
+     [
+      "Charisma",
+      "Influence, entertain, or deceive"
+     ]
+    ]
+   },
+   {
+    "title": "Typical Difficulty Classes",
+    "columns": [
+     "Task Difficulty",
+     "DC",
+     "Task Difficulty",
+     "DC"
+    ],
+    "rows": [
+     [
+      "Very easy",
+      "5",
+      "Very hard",
+      "25"
+     ],
+     [
+      "Easy",
+      "10",
+      "Nearly impossible",
+      "30"
+     ],
+     [
+      "Medium",
+      "15"
+     ],
+     [
+      "Hard",
+      "20"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -84,6 +307,41 @@
    "***Ability Modifier.*** Saving throws are named for the ability modifiers they use: a Constitution saving throw, a Wisdom saving throw, and so on. Different saving throws are used to resist different kinds of effects, as shown on the Saving Throw Examples table.",
    "***Proficiency Bonus.*** You add your Proficiency Bonus to your saving throw if you have proficiency in that kind of save. See “Proficiency” later in “Playing the Game.”",
    "***Difficulty Class.*** The Difficulty Class for a saving throw is determined by the effect that causes it or by the GM. For example, if a spell forces you to make a save, the DC is determined by the caster’s spellcasting ability and Proficiency Bonus. Monster abilities that call for saves specify the DC."
+  ],
+  "tables": [
+   {
+    "title": "Saving Throw Examples",
+    "columns": [
+     "Ability",
+     "Make a Save To …"
+    ],
+    "rows": [
+     [
+      "Strength",
+      "Physically resist direct force"
+     ],
+     [
+      "Dexterity",
+      "Dodge out of harm’s way"
+     ],
+     [
+      "Constitution",
+      "Endure a toxic hazard"
+     ],
+     [
+      "Intelligence",
+      "Recognize an illusion as fake"
+     ],
+     [
+      "Wisdom",
+      "Resist a mental assault"
+     ],
+     [
+      "Charisma",
+      "Assert your identity"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -101,6 +359,29 @@
    "***Only One Base AC.*** Some spells and class features give characters a different way to calculate their AC. A character with multiple features that give different ways to calculate AC must choose which one to use; only one base calculation can be in effect for a creature.",
    "***Rolling 20 or 1.*** If you roll a 20 on the d20 (called a “natural 20”) for an attack roll, the attack hits regardless of any modifiers or the target’s AC. This is called a Critical Hit (see “Combat” later in “Playing the Game”).",
    "If you roll a 1 on the d20 (a “natural 1”) for an attack roll, the attack misses regardless of any modifiers or the target’s AC."
+  ],
+  "tables": [
+   {
+    "title": "Attack Roll Abilities",
+    "columns": [
+     "Ability",
+     "Attack Type"
+    ],
+    "rows": [
+     [
+      "Strength",
+      "Melee attack with a weapon or an Unarmed Strike (see “Rules Glossary”)"
+     ],
+     [
+      "Dexterity",
+      "Ranged attack with a weapon"
+     ],
+     [
+      "Varies",
+      "Spell attack (the ability used is determined by the spellcaster’s spellcasting feature, as explained in “Spells”) Some features let you use different ability modifiers from those listed. For example, the Finesse property (see “Equipment”) lets you use Strength or Dexterity with a weapon that has that property."
+     ]
+    ]
+   }
   ]
  },
  {
@@ -135,6 +416,13 @@
    "If circumstances cause a roll to have both Advantage and Disadvantage, the roll has neither of them, and you roll one d20. This is true even if multiple circumstances impose Disadvantage and only one grants Advantage or vice versa. In such a situation, you have neither Advantage nor Disadvantage.",
    "***Interactions with Rerolls.*** When you have Advantage or Disadvantage and something in the game lets you reroll or replace the d20, you can reroll or replace only one die, not both. You choose which one.",
    "For example, if you have Heroic Inspiration (see the sidebar below) and roll a 3 and an 18 on an ability check that has Advantage or Disadvantage, you could expend your Heroic Inspiration to reroll one of those dice, not both of them."
+  ],
+  "tables": [
+   {
+    "title": "HEroic inspiration",
+    "columns": [],
+    "rows": []
+   }
   ]
  },
  {
@@ -145,6 +433,43 @@
   "text": [
    "Characters and monsters are good at various things. Some are skilled with many weapons, while others can use only a few. Some are better at understanding people’s motives, and others are better at unlocking the secrets of the multiverse. All creatures have a Proficiency Bonus, which reflects the impact that training has on the creature’s capabilities. A character’s Proficiency Bonus increases as the character gains levels (described in “Character Creation”). A monster’s Proficiency Bonus is based on its Challenge Rating (see “Rules Glossary”). The Proficiency Bonus table shows how the bonus is determined.",
    "This bonus is applied to a D20 Test when the creature has proficiency in a skill, in a saving throw, or with an item that the creature uses to make the D20 Test. The bonus is also used for spell attacks and for calculating the DC of saving throws for spells."
+  ],
+  "tables": [
+   {
+    "title": "Proficiency Bonus",
+    "columns": [
+     "Level or CR",
+     "Bonus",
+     "Level or CR",
+     "Bonus"
+    ],
+    "rows": [
+     [
+      "Up to 4",
+      "+2",
+      "17–20",
+      "+6"
+     ],
+     [
+      "5–8",
+      "+3",
+      "21–24",
+      "+7"
+     ],
+     [
+      "9–12",
+      "+4",
+      "25–28",
+      "+8"
+     ],
+     [
+      "13–16",
+      "+5",
+      "29–30",
+      "+9"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -168,6 +493,108 @@
    "that skill but doesn’t add its Proficiency Bonus. For example, if a character tries to climb a cliff, the GM might ask for a Strength (Athletics) check. If the character has Athletics proficiency, the character adds their Proficiency Bonus to the Strength check. If the character lacks that proficiency, they make the check without adding their Proficiency Bonus.",
    "***Skill List.*** The skills are shown on the Skills table, which notes example uses for each skill proficiency as well as the ability check the skill most often applies to.",
    "***Determining Skills.*** A character’s starting skill proficiencies are determined at character creation, and a monster’s skill proficiencies appear in its stat block."
+  ],
+  "tables": [
+   {
+    "title": "Skills",
+    "columns": [
+     "Skill",
+     "Ability",
+     "Example Uses"
+    ],
+    "rows": [
+     [
+      "Acrobatics",
+      "Dexterity",
+      "Stay on your feet in a tricky situation, or perform an acrobatic stunt."
+     ],
+     [
+      "Animal Handling",
+      "Wisdom",
+      "Calm or train an animal, or get an animal to behave in a certain way."
+     ],
+     [
+      "Arcana",
+      "Intelligence",
+      "Recall lore about spells, magic items, and the planes of existence."
+     ],
+     [
+      "Athletics",
+      "Strength",
+      "Jump farther than normal, stay afloat in rough water, or break something."
+     ],
+     [
+      "Deception",
+      "Charisma",
+      "Tell a convincing lie, or wear a disguise convincingly."
+     ],
+     [
+      "History",
+      "Intelligence",
+      "Recall lore about historical events, people, nations, and cultures."
+     ],
+     [
+      "Insight",
+      "Wisdom",
+      "Discern a person’s mood and intentions."
+     ],
+     [
+      "Intimidation",
+      "Charisma",
+      "Awe or threaten someone into doing what you want."
+     ],
+     [
+      "Investigation",
+      "Intelligence",
+      "Find obscure information in books, or deduce how something works."
+     ],
+     [
+      "Medicine",
+      "Wisdom",
+      "Diagnose an illness, or determine what killed the recently slain."
+     ],
+     [
+      "Nature",
+      "Intelligence",
+      "Recall lore about terrain, plants, animals, and weather."
+     ],
+     [
+      "Perception",
+      "Wisdom",
+      "Using a combination of senses, notice something that’s easy to miss."
+     ],
+     [
+      "Performance",
+      "Charisma",
+      "Act, tell a story, perform music, or dance."
+     ],
+     [
+      "Persuasion",
+      "Charisma",
+      "Honestly and graciously convince someone of something."
+     ],
+     [
+      "Religion",
+      "Intelligence",
+      "Recall lore about gods, religious rituals, and holy symbols."
+     ],
+     [
+      "Sleight of Hand",
+      "Dexterity",
+      "Pick a pocket, conceal a handheld object, or perform legerdemain."
+     ],
+     [
+      "Stealth",
+      "Dexterity",
+      "Escape notice by moving quietly and hiding behind things."
+     ],
+     [
+      "Survival",
+      "Wisdom",
+      "Follow tracks, forage, find a trail, or avoid natural hazards."
+     ]
+    ]
+   }
   ]
  },
  {
@@ -198,6 +625,74 @@
   "page": 9,
   "text": [
    "When you do something other than moving or communicating, you typically take an action. The Action table lists the game’s main actions, which are defined in more detail in “Rules Glossary.”"
+  ],
+  "tables": [
+   {
+    "title": "Actions",
+    "columns": [
+     "Action",
+     "Summary"
+    ],
+    "rows": [
+     [
+      "Attack",
+      "Attack with a weapon or an Unarmed Strike."
+     ],
+     [
+      "Dash",
+      "For the rest of the turn, give yourself extra movement equal to your Speed."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [
+     "Action",
+     "Summary"
+    ],
+    "rows": [
+     [
+      "Disengage",
+      "Your movement doesn’t provoke Opportunity Attacks for the rest of the turn."
+     ],
+     [
+      "Dodge",
+      "Until the start of your next turn, attack rolls against you have Disadvantage, and you make Dexterity saving throws with Advantage. You lose this benefit if you have the Incapacitated condition or if your Speed is 0."
+     ],
+     [
+      "Help",
+      "Help another creature’s ability check or attack roll, or administer first aid."
+     ],
+     [
+      "Hide",
+      "Make a Dexterity (Stealth) check."
+     ],
+     [
+      "Influence",
+      "Make a Charisma (Deception, Intimidation, Performance, or Persuasion) or Wisdom (Animal Handling) check to alter a creature’s attitude."
+     ],
+     [
+      "Magic",
+      "Cast a spell, use a magic item, or use a magical feature."
+     ],
+     [
+      "Ready",
+      "Prepare to take an action in response to a trigger you define."
+     ],
+     [
+      "Search",
+      "Make a Wisdom (Insight, Medicine, Perception, or Survival) check."
+     ],
+     [
+      "Study",
+      "Make an Intelligence (Arcana, History, Investigation, Nature, or Religion) check."
+     ],
+     [
+      "Utilize",
+      "Use a nonmagical object. Player characters and monsters can also do things not covered by these actions. Many class features and other abilities provide additional action options, and you can improvise other actions. When you describe an action not detailed elsewhere in the rules, the Game Master tells you whether that action is possible and what kind of D20 Test you need to make, if any."
+     ]
+    ]
+   }
   ]
  },
  {
@@ -325,6 +820,13 @@
    "***Breaking Objects.*** As an action, you can automatically break or otherwise destroy a fragile, nonmagical object, such as a glass container or a piece of paper. If you try to damage something more resilient, the GM might use the rules on breaking objects in “Rules Glossary.”",
    "***Marching Order***",
    "The adventurers should establish a marching order while they travel, whether indoors or outdoors. A marching order makes it easier to determine which characters are affected by traps, which ones can spot hidden enemies, and which ones are the closest to those enemies if a fight breaks out. You can change your marching order outside combat and record the order any way you like: write it down, for example, or arrange miniatures to show it."
+  ],
+  "tables": [
+   {
+    "title": "MarcHinG ordEr",
+    "columns": [],
+    "rows": []
+   }
   ]
  },
  {
@@ -334,6 +836,23 @@
   "page": 12,
   "text": [
    "Monsters are the main perils characters face, but other dangers await. “Rules Glossary” defines the following hazards:"
+  ],
+  "tables": [
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "Burning",
+      "Falling",
+      "Suffocation"
+     ],
+     [
+      "Dehydration",
+      "Malnutrition"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -349,6 +868,37 @@
    "***Normal.*** Traveling at a Normal pace imposes Disadvantage on Dexterity (Stealth) checks.",
    "***Slow.*** Traveling at a Slow pace grants Advantage on Wisdom (Perception or Survival) checks.",
    "***Vehicles.*** Travelers in wagons, carriages, or other land vehicles choose a pace as normal. Characters in a waterborne vessel are limited to the speed of the vessel, and they don’t choose a travel pace. Depending on the vessel and the size of the crew, ships might be able to travel for up to 24 hours per day. “Equipment” includes vehicles for sale."
+  ],
+  "tables": [
+   {
+    "title": "Travel Pace",
+    "columns": [
+     "Pace",
+     "Minute",
+     "Hour",
+     "Day"
+    ],
+    "rows": [
+     [
+      "Fast",
+      "400 feet",
+      "4 miles",
+      "30 miles"
+     ],
+     [
+      "Normal",
+      "300 feet",
+      "3 miles",
+      "24 miles"
+     ],
+     [
+      "Slow",
+      "200 feet",
+      "2 miles",
+      "18 miles Each travel pace has a game effect, as defined below."
+     ]
+    ]
+   }
   ]
  },
  {
@@ -392,6 +942,13 @@
    "The GM might require you to use an action for any of these activities when it needs special care or when it presents an unusual obstacle. For instance, the GM might require you to take the Utilize action to open a stuck door or turn a crank to lower a drawbridge.",
    "***Doing Nothing on Your Turn.*** You can forgo moving, taking an action, or doing anything at all on your turn. If you can’t decide what to do, consider taking the defensive Dodge action or the Ready action to delay acting.",
    "***Ending Combat.*** Combat ends when one side or the other is defeated, which can mean the creatures are killed or knocked out or have surrendered or fled. Combat can also end when both sides agree to end it."
+  ],
+  "tables": [
+   {
+    "title": "playinG on a Grid",
+    "columns": [],
+    "rows": []
+   }
   ]
  },
  {
@@ -413,6 +970,48 @@
    "***Moving around Other Creatures.*** During your move, you can pass through the space of an ally, a creature that has the Incapacitated condition (see “Rules Glossary”), a Tiny creature, or a creature that is two sizes larger or smaller than you.",
    "Another creature’s space is Difficult Terrain for you unless that creature is Tiny or your ally.",
    "You can’t willingly end a move in a space occupied by another creature. If you somehow end a turn in a space with another creature, you have the Prone condition (see “Rules Glossary”) unless you are Tiny or are of a larger size than the other creature."
+  ],
+  "tables": [
+   {
+    "title": "Creature Size and Space",
+    "columns": [
+     "Size",
+     "Space (Feet)",
+     "Space (Squares)"
+    ],
+    "rows": [
+     [
+      "Tiny",
+      "2½ by 2½ feet",
+      "4 per square"
+     ],
+     [
+      "Small",
+      "5 by 5 feet",
+      "1 square"
+     ],
+     [
+      "Medium",
+      "5 by 5 feet",
+      "1 square"
+     ],
+     [
+      "Large",
+      "10 by 10 feet",
+      "4 squares (2 by 2)"
+     ],
+     [
+      "Huge",
+      "15 by 15 feet",
+      "9 squares (3 by 3)"
+     ],
+     [
+      "Gargantuan",
+      "20 by 20 feet",
+      "16 squares (4 by 4)"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -428,6 +1027,13 @@
    "**1: Choose a Target.** Pick a target within your attack’s range: a creature, an object, or a location.",
    "**2: Determine Modifiers.** The GM determines whether the target has Cover (see the next section) and whether you have Advantage or Disadvantage against the target. In addition, spells, special abilities, and other effects can apply penalties or bonuses to your attack roll.",
    "**3: Resolve the Attack.** Make the attack roll, as detailed earlier in “Playing the Game.” On a hit, you roll damage unless the particular attack has rules that specify otherwise. Some attacks cause special effects in addition to or instead of damage."
+  ],
+  "tables": [
+   {
+    "title": "unsEEn attackErs and tarGEts",
+    "columns": [],
+    "rows": []
+   }
   ]
  },
  {
@@ -438,6 +1044,54 @@
   "text": [
    "Walls, trees, creatures, and other obstacles can provide cover, making a target more difficult to harm. As detailed in the Cover table, there are three degrees of cover, each of which gives a different benefit to a target.",
    "A target can benefit from cover only when an attack or other effect originates on the opposite side of the cover. If a target is behind multiple sources of cover, only the most protective degree of cover applies; the degrees aren’t added together. For example, if a target is behind a creature that gives Half Cover and a tree trunk that gives Three-Quarters Cover, the target has Three-Quarters Cover."
+  ],
+  "tables": [
+   {
+    "title": "Cover",
+    "columns": [
+     "Degree",
+     "Benefit to Target",
+     "Offered By …"
+    ],
+    "rows": [
+     [
+      "Half",
+      "+2 bonus to AC",
+      "Another creature or"
+     ],
+     [
+      "and Dexterity",
+      "an object that covers at"
+     ],
+     [
+      "saving throws",
+      "least half of the target"
+     ],
+     [
+      "Three-",
+      "+5 bonus to AC",
+      "An object that covers at"
+     ],
+     [
+      "Quarters",
+      "and Dexterity",
+      "least three-quarters of"
+     ],
+     [
+      "saving throws",
+      "the target"
+     ],
+     [
+      "Total",
+      "Can’t be targeted",
+      "An object that covers"
+     ],
+     [
+      "directly",
+      "the whole target"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -512,6 +1166,13 @@
    "Adventurers can’t spend every hour adventuring. They need rest. Any creature can take hour-long Short Rests in the midst of a day and an 8-hour Long Rest to end it. Regaining Hit Points is one of the main benefits of a rest. “Rules Glossary” provides the rules for Short and Long Rests.",
    "Whenever you take damage, subtract it from your Hit Points. Hit Point loss has no effect on your capabilities until you reach 0 Hit Points.",
    "If you have half your Hit Points or fewer, you’re Bloodied, which has no game effect on its own but which might trigger other game effects."
+  ],
+  "tables": [
+   {
+    "title": "rEstinG",
+    "columns": [],
+    "rows": []
+   }
   ]
  },
  {
@@ -584,6 +1245,13 @@
    "***Knocking Out a Creature***",
    "When you would reduce a creature to 0 Hit Points with a melee attack, you can instead reduce the creature to 1 Hit Point and give it the Unconscious condition. It then starts a Short Rest, at the end of which that condition ends on it. The condition ends early if the creature regains any Hit Points or if someone takes an action to administer first aid to it, making a successful DC 10 Wisdom (Medicine) check.",
    "When you receive healing, add the restored Hit Points to your current Hit Points. Your Hit Points can’t exceed your Hit Point maximum, so any Hit Points regained in excess of the maximum are lost. For example, if you receive 8 Hit Points of healing and have 14 Hit Points and a Hit Point maximum of 20, you regain 6 Hit Points, not 8."
+  ],
+  "tables": [
+   {
+    "title": "knockinG out a crEaturE",
+    "columns": [],
+    "rows": []
+   }
   ]
  },
  {
@@ -656,6 +1324,105 @@
    "***Write Your XP.*** Also record your Experience Points. A level 1 character has 0 XP.",
    "***Starting at a Higher Level.*** Your GM might start you at a higher level. If you start at level 3 or higher, write your chosen subclass on your character sheet. See the “Starting at Higher Levels” section later in “Character Creation” for more information.",
    "***Note Armor Training.*** Your class might give you training with certain categories of armor. Note your armor training on your character sheet. Armor training with a kind of armor means you can wear that armor effectively, gaining defensive bonuses from it. The categories of armor are described in “Equipment.”"
+  ],
+  "tables": [
+   {
+    "title": "Class Overview",
+    "columns": [
+     "Class",
+     "Likes ...",
+     "Primary",
+     "Complexity"
+    ],
+    "rows": [
+     [
+      "Barbarian Battle",
+      "Strength",
+      "Average"
+     ],
+     [
+      "Bard",
+      "Performing",
+      "Charisma",
+      "High"
+     ],
+     [
+      "Cleric",
+      "Gods",
+      "Wisdom",
+      "Average"
+     ],
+     [
+      "Druid",
+      "Nature",
+      "Wisdom",
+      "High"
+     ],
+     [
+      "Fighter",
+      "Weapons",
+      "Strength",
+      "Low or Dexterity"
+     ],
+     [
+      "Monk",
+      "Unarmed",
+      "Dexterity",
+      "High"
+     ],
+     [
+      "combat",
+      "and Wisdom"
+     ],
+     [
+      "Paladin",
+      "Defense",
+      "Strength",
+      "Average and Charisma"
+     ],
+     [
+      "Ranger",
+      "Survival",
+      "Dexterity",
+      "Average and Wisdom"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [
+     "Class",
+     "Likes ...",
+     "Primary",
+     "Complexity"
+    ],
+    "rows": [
+     [
+      "Rogue",
+      "Stealth",
+      "Dexterity",
+      "Low"
+     ],
+     [
+      "Sorcerer",
+      "Power",
+      "Charisma",
+      "High"
+     ],
+     [
+      "Warlock",
+      "Occult lore",
+      "Charisma",
+      "High"
+     ],
+     [
+      "Wizard",
+      "Spellbooks",
+      "Intelligence",
+      "Average"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -688,6 +1455,130 @@
    "The Standard Languages table lists languages that are widespread in the setting. Every player character knows Common. The other standard languages originated with the first members of the most prominent species in the setting and have since spread widely.",
    "The Rare Languages table lists languages that are either secret or derived from other planes of existence and thus less widespread in the worlds of the Material Plane. Some features let a character learn a rare language.",
    "*Primordial includes the Aquan, Auran, Ignan, and Terran dialects. Creatures that know one of these dialects can communicate with those that know a different one."
+  ],
+  "tables": [
+   {
+    "title": "Ability Scores and Backgrounds",
+    "columns": [
+     "Ability",
+     "Background"
+    ],
+    "rows": [
+     [
+      "Strength",
+      "Soldier"
+     ],
+     [
+      "Dexterity",
+      "Soldier"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "Intelligence",
+      "Acolyte"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [
+     "Ability",
+     "Background"
+    ],
+    "rows": [
+     [
+      "Wisdom",
+      "Acolyte"
+     ],
+     [
+      "Charisma",
+      "Acolyte"
+     ]
+    ]
+   },
+   {
+    "title": "Standard Languages",
+    "columns": [
+     "1d12",
+     "Language"
+    ],
+    "rows": [
+     [
+      "—",
+      "Common"
+     ],
+     [
+      "1",
+      "Common Sign Language"
+     ],
+     [
+      "2",
+      "Draconic"
+     ],
+     [
+      "3–4",
+      "Dwarvish"
+     ],
+     [
+      "5–6",
+      "Elvish"
+     ],
+     [
+      "7",
+      "Giant"
+     ],
+     [
+      "8",
+      "Gnomish"
+     ],
+     [
+      "9",
+      "Goblin"
+     ],
+     [
+      "10–11",
+      "Halfling"
+     ],
+     [
+      "12",
+      "Orc"
+     ]
+    ]
+   },
+   {
+    "title": "Rare Languages",
+    "columns": [
+     "Language",
+     "Language"
+    ],
+    "rows": [
+     [
+      "Abyssal",
+      "Primordial*"
+     ],
+     [
+      "Celestial",
+      "Sylvan"
+     ],
+     [
+      "Deep Speech",
+      "Thieves’ Cant"
+     ],
+     [
+      "Druidic",
+      "Undercommon"
+     ],
+     [
+      "Infernal",
+      "—"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -706,6 +1597,206 @@
    "***Adjust Ability Scores.*** After assigning your ability scores, adjust them according to your background. Your background lists three abilities; increase one of those scores by 2 and a different one by 1, or increase all three by 1. None of these increases can raise a score above 20.",
    "Some players like to increase their class’s primary ability, while others prefer to increase a low score.",
    "***Determine Ability Modifiers.*** Finally, determine your ability modifiers using the Ability Scores and Modifiers table. Write the modifier next to each of your scores."
+  ],
+  "tables": [
+   {
+    "title": "Ability Score Point Costs",
+    "columns": [
+     "Score",
+     "Cost",
+     "Score",
+     "Cost"
+    ],
+    "rows": [
+     [
+      "8",
+      "0",
+      "12",
+      "4"
+     ],
+     [
+      "9",
+      "1",
+      "13",
+      "5"
+     ],
+     [
+      "10",
+      "2",
+      "14",
+      "7"
+     ],
+     [
+      "11",
+      "3",
+      "15",
+      "9"
+     ]
+    ]
+   },
+   {
+    "title": "Standard Array by Class",
+    "columns": [
+     "Class",
+     "Str.",
+     "Dex.",
+     "Con.",
+     "Int.",
+     "Wis.",
+     "Cha."
+    ],
+    "rows": [
+     [
+      "Barbarian",
+      "15",
+      "13",
+      "14",
+      "10",
+      "12",
+      "8"
+     ],
+     [
+      "Bard",
+      "8",
+      "14",
+      "12",
+      "13",
+      "10",
+      "15"
+     ],
+     [
+      "Cleric",
+      "14",
+      "8",
+      "13",
+      "10",
+      "15",
+      "12"
+     ],
+     [
+      "Druid",
+      "8",
+      "12",
+      "14",
+      "13",
+      "15",
+      "10"
+     ],
+     [
+      "Fighter",
+      "15",
+      "14",
+      "13",
+      "8",
+      "10",
+      "12"
+     ],
+     [
+      "Monk",
+      "12",
+      "15",
+      "13",
+      "10",
+      "14",
+      "8"
+     ],
+     [
+      "Paladin",
+      "15",
+      "10",
+      "13",
+      "8",
+      "12",
+      "14"
+     ],
+     [
+      "Ranger",
+      "12",
+      "15",
+      "13",
+      "8",
+      "14",
+      "10"
+     ],
+     [
+      "Rogue",
+      "12",
+      "15",
+      "13",
+      "14",
+      "10",
+      "8"
+     ],
+     [
+      "Sorcerer",
+      "10",
+      "13",
+      "14",
+      "8",
+      "12",
+      "15"
+     ],
+     [
+      "Warlock",
+      "8",
+      "14",
+      "13",
+      "12",
+      "10",
+      "15"
+     ],
+     [
+      "Wizard",
+      "8",
+      "12",
+      "13",
+      "15",
+      "14",
+      "10"
+     ]
+    ]
+   },
+   {
+    "title": "Ability Scores and Modifiers",
+    "columns": [
+     "Score",
+     "Modifier",
+     "Score",
+     "Modifier"
+    ],
+    "rows": [
+     [
+      "3",
+      "−4",
+      "12–13",
+      "+1"
+     ],
+     [
+      "4–5",
+      "−3",
+      "14–15",
+      "+2"
+     ],
+     [
+      "6–7",
+      "−2",
+      "16–17",
+      "+3"
+     ],
+     [
+      "8–9",
+      "−1",
+      "18–19",
+      "+4"
+     ],
+     [
+      "10–11",
+      "+0",
+      "20",
+      "+5"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -729,6 +1820,13 @@
    "***Lawful Evil (LE).*** Lawful Evil creatures methodically take what they want within the limits of a code of tradition, loyalty, or order. An aristocrat exploiting citizens while scheming for power is probably Lawful Evil.",
    "***Neutral Evil (NE).*** Neutral Evil is the alignment of those who are untroubled by the harm they cause as they pursue their desires. A criminal who robs and murders as they please is probably Neutral Evil.",
    "***Chaotic Evil (CE).*** Chaotic Evil creatures act with arbitrary violence, spurred by their hatred or bloodlust. A villain pursuing schemes of vengeance and havoc is probably Chaotic Evil."
+  ],
+  "tables": [
+   {
+    "title": "unaliGnEd crEaturEs",
+    "columns": [],
+    "rows": []
+   }
   ]
  },
  {
@@ -757,6 +1855,39 @@
    "**Spell attack bonus** = spellcasting ability modifier + Proficiency Bonus",
    "Your spellcasting ability modifier for a spell is determined by whatever feature gives you the ability to cast the spell.",
    "***Spell Slots, Cantrips, and Prepared Spells.*** If your class gives you the Spellcasting or Pact Magic feature, your class features table shows the number of spell slots you have available, how many cantrips you know, and how many spells you can prepare. Choose your cantrips and prepared spells, and note them—along with your number of spell slots—on your character sheet."
+  ],
+  "tables": [
+   {
+    "title": "Level 1 Hit Points by Class",
+    "columns": [
+     "Class",
+     "Hit Point Maximum"
+    ],
+    "rows": [
+     [
+      "Barbarian",
+      "12 + Con. modifier"
+     ],
+     [
+      "Fighter, Paladin, or Ranger",
+      "10 + Con. modifier"
+     ],
+     [
+      "Bard, Cleric, Druid, Monk,",
+      "8 + Con. modifier"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "Sorcerer or Wizard",
+      "6 + Con. modifier The character sheet includes room to note your current Hit Points when you take damage, as well as any Temporary Hit Points you might gain. There’s also space to track Death Saving Throws."
+     ]
+    ]
+   }
   ]
  },
  {
@@ -767,6 +1898,118 @@
   "text": [
    "While going on adventures, your character gains experience, represented by Experience Points (XP). A character who reaches a specified Experience Point total advances in capability. This advancement is called gaining a level.",
    "The Character Advancement table lists the XP you need to advance to a level and the Proficiency Bonus for a character of that level. When your XP total equals or exceeds a number in the Experience Points column, you reach the corresponding level."
+  ],
+  "tables": [
+   {
+    "title": "Character Advancement",
+    "columns": [
+     "Level",
+     "Experience Points",
+     "Proficiency Bonus"
+    ],
+    "rows": [
+     [
+      "1",
+      "0",
+      "+2"
+     ],
+     [
+      "2",
+      "300",
+      "+2"
+     ],
+     [
+      "3",
+      "900",
+      "+2"
+     ],
+     [
+      "4",
+      "2,700",
+      "+2"
+     ],
+     [
+      "5",
+      "6,500",
+      "+3"
+     ],
+     [
+      "6",
+      "14,000",
+      "+3"
+     ],
+     [
+      "7",
+      "23,000",
+      "+3"
+     ],
+     [
+      "8",
+      "34,000",
+      "+3"
+     ],
+     [
+      "9",
+      "48,000",
+      "+4"
+     ],
+     [
+      "10",
+      "64,000",
+      "+4"
+     ],
+     [
+      "11",
+      "85,000",
+      "+4"
+     ],
+     [
+      "12",
+      "100,000",
+      "+4"
+     ],
+     [
+      "13",
+      "120,000",
+      "+5"
+     ],
+     [
+      "14",
+      "140,000",
+      "+5"
+     ],
+     [
+      "15",
+      "165,000",
+      "+5"
+     ],
+     [
+      "16",
+      "195,000",
+      "+5"
+     ],
+     [
+      "17",
+      "225,000",
+      "+6"
+     ],
+     [
+      "18",
+      "265,000",
+      "+6"
+     ],
+     [
+      "19",
+      "305,000",
+      "+6"
+     ],
+     [
+      "20",
+      "355,000",
+      "+6"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -784,6 +2027,39 @@
    "**4: Adjust Proficiency Bonus.** A character’s Proficiency Bonus increases at certain levels, as shown in the Character Advancement table and your class features table in “Classes.” When your Proficiency Bonus increases, increase all the numbers on your character sheet that include your Proficiency Bonus.",
    "**5: Adjust Ability Modifiers.** If you choose a feat that increases one or more of your ability scores, your ability modifier also changes if the new score is an even number. When that happens, adjust all the numbers on your character sheet that use that ability modifier. When your Constitution modifier increases by 1, your Hit Point maximum increases by 1 for each level you have attained.",
    "For example, if a character reaches level 8 and increases their Constitution score from 17 to 18, the Constitution modifier increases to +4. The character’s Hit Point maximum then increases by 8, in addition to the Hit Points gained for reaching level 8."
+  ],
+  "tables": [
+   {
+    "title": "Fixed Hit Points by Class",
+    "columns": [
+     "Class",
+     "Hit Points per Level"
+    ],
+    "rows": [
+     [
+      "Barbarian",
+      "7 + Con. modifier"
+     ],
+     [
+      "Fighter, Paladin, or Ranger",
+      "6 + Con. modifier"
+     ],
+     [
+      "Bard, Cleric, Druid, Monk,",
+      "5 + Con. modifier"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "Sorcerer or Wizard",
+      "4 + Con. modifier"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -817,6 +2093,33 @@
    "Creating a higher-level character uses the same character-creation steps outlined in this chapter and the rules for advancing beyond level 1 provided",
    "***Bonus Feats at Level 20***",
    "A GM can use feats as a form of advancement after characters reach level 20 to provide greater power to characters who have no more levels to gain. With this approach, each character gains one feat of their choice for every 30,000 XP the character earns above 355,000 XP. Epic Boon feats are especially appropriate for these bonus feats, but a player can choose any feat for which their level 20 character qualifies."
+  ],
+  "tables": [
+   {
+    "title": "Starting Equipment at Higher Levels",
+    "columns": [
+     "Starting Level",
+     "Equipment and Money"
+    ],
+    "rows": [
+     [
+      "2–4",
+      "Normal starting equipment"
+     ],
+     [
+      "5–10",
+      "500 GP plus 1d10 × 25 GP plus normal starting equipment"
+     ],
+     [
+      "11–16",
+      "5,000 gp plus 1d10 × 250 GP plus normal starting equipment"
+     ],
+     [
+      "17–20",
+      "20,000 GP plus 1d10 × 250 GP plus normal starting equipment"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -849,6 +2152,13 @@
    "1 Common, 1 Uncommon",
    "2 Common, 3 Uncommon, 1 Rare",
    "2 Common, 4 Uncommon, 3 Rare, 1 Very Rare since Strength is the primary ability for Barbarians and Wisdom is the primary ability for Druids."
+  ],
+  "tables": [
+   {
+    "title": "Magic Items",
+    "columns": [],
+    "rows": []
+   }
   ]
  },
  {
@@ -910,6 +2220,265 @@
    "This table might give you spell slots of a higher level than the spells you prepare. You can use those slots but only to cast your lower-level spells. If a lower-level spell that you cast, like _Burning Hands_, has an enhanced effect when cast at a higher level, you can use the enhanced effect as normal.",
    "For example, if you are a level 4 Ranger / level 3 Sorcerer, you count as a level 5 character when determining your spell slots, counting all your levels as a Sorcerer and half your Ranger levels. As shown in the Multiclass Spellcaster table, you have four level 1 spell slots, three level 2 slots, and two level 3 slots. However, you can’t prepare any level 3 spells, nor can you prepare any level 2 Ranger spells. You can use the spell slots of those levels to cast the spells you do prepare—and potentially enhance their effects.",
    "***Pact Magic.*** If you have the Pact Magic feature from the Warlock class and the Spellcasting feature, you can use the spell slots you gain from Pact Magic to cast spells you have prepared from classes with the Spellcasting feature, and you can use the spell slots you gain from the Spellcasting feature to cast Warlock spells you have prepared."
+  ],
+  "tables": [
+   {
+    "title": "Multiclass Spellcaster:",
+    "columns": [
+     "Level",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ],
+    "rows": [
+     [
+      "1",
+      "2",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—"
+     ],
+     [
+      "2",
+      "3",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—"
+     ],
+     [
+      "3",
+      "4",
+      "2",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—"
+     ],
+     [
+      "4",
+      "4",
+      "3",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—"
+     ],
+     [
+      "5",
+      "4",
+      "3",
+      "2",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—"
+     ],
+     [
+      "6",
+      "4",
+      "3",
+      "3",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—"
+     ],
+     [
+      "7",
+      "4",
+      "3",
+      "3",
+      "1",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—"
+     ],
+     [
+      "8",
+      "4",
+      "3",
+      "3",
+      "2",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—"
+     ],
+     [
+      "9",
+      "4",
+      "3",
+      "3",
+      "3",
+      "1",
+      "—",
+      "—",
+      "—",
+      "—"
+     ],
+     [
+      "10",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "—",
+      "—",
+      "—",
+      "—"
+     ],
+     [
+      "11",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "—",
+      "—",
+      "—"
+     ],
+     [
+      "12",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "—",
+      "—",
+      "—"
+     ],
+     [
+      "13",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "—",
+      "—"
+     ],
+     [
+      "14",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "—",
+      "—"
+     ],
+     [
+      "15",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1",
+      "—"
+     ],
+     [
+      "16",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1",
+      "—"
+     ],
+     [
+      "17",
+      "4",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "18",
+      "4",
+      "3",
+      "3",
+      "3",
+      "3",
+      "1",
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "19",
+      "4",
+      "3",
+      "3",
+      "3",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1"
+     ],
+     [
+      "20",
+      "4",
+      "3",
+      "3",
+      "3",
+      "3",
+      "2",
+      "2",
+      "1",
+      "1"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -919,6 +2488,435 @@
   "page": 26,
   "text": [
    "When you make your character, you can roll once on the Trinkets table to gain a Tiny trinket, a simple item lightly touched by mystery. The GM might also use this table. It can help stock a room in a dungeon or fill a creature’s pockets."
+  ],
+  "tables": [
+   {
+    "title": "Trinkets",
+    "columns": [
+     "1d100",
+     "Trinket"
+    ],
+    "rows": [
+     [
+      "01",
+      "A mummified goblin hand"
+     ],
+     [
+      "02",
+      "A crystal that faintly glows in moonlight"
+     ],
+     [
+      "03",
+      "A gold coin minted in an unknown land"
+     ],
+     [
+      "04",
+      "A diary written in a language you don’t know"
+     ],
+     [
+      "05",
+      "A brass ring that never tarnishes"
+     ],
+     [
+      "06",
+      "An old chess piece made from glass"
+     ],
+     [
+      "07",
+      "A pair of knucklebone dice, each with a skull symbol on the side that would normally show six pips"
+     ],
+     [
+      "08",
+      "A small idol depicting a nightmarish creature that gives you unsettling dreams when you sleep near it"
+     ],
+     [
+      "09",
+      "A lock of someone’s hair"
+     ],
+     [
+      "10",
+      "The deed for a parcel of land in a realm unknown to you"
+     ],
+     [
+      "11",
+      "A 1-ounce block made from an unknown material"
+     ],
+     [
+      "12",
+      "A small cloth doll skewered with needles"
+     ],
+     [
+      "13",
+      "A tooth from an unknown beast"
+     ],
+     [
+      "14",
+      "An enormous scale, perhaps from a dragon"
+     ],
+     [
+      "15",
+      "A bright-green feather"
+     ],
+     [
+      "16",
+      "An old divination card bearing your likeness"
+     ],
+     [
+      "17",
+      "A glass orb filled with moving smoke"
+     ],
+     [
+      "18",
+      "A 1-pound egg with a bright-red shell"
+     ],
+     [
+      "19",
+      "A pipe that blows bubbles"
+     ],
+     [
+      "20",
+      "A glass jar containing a bit of flesh floating in pickling fluid"
+     ],
+     [
+      "21",
+      "A gnome-crafted music box that plays a song you dimly remember from your childhood"
+     ],
+     [
+      "22",
+      "A wooden statuette of a smug halfling"
+     ],
+     [
+      "23",
+      "A brass orb etched with strange runes"
+     ],
+     [
+      "24",
+      "A multicolored stone disk"
+     ],
+     [
+      "25",
+      "A silver icon of a raven"
+     ],
+     [
+      "26",
+      "A bag containing forty-seven teeth, one of which is rotten"
+     ],
+     [
+      "27",
+      "A shard of obsidian that always feels warm to the touch"
+     ],
+     [
+      "28",
+      "A dragon’s talon strung on a leather necklace"
+     ],
+     [
+      "29",
+      "A pair of old socks"
+     ],
+     [
+      "30",
+      "A blank book whose pages refuse to hold ink, chalk, graphite, or any other marking"
+     ],
+     [
+      "31",
+      "A silver badge that is a five-pointed star"
+     ],
+     [
+      "32",
+      "A knife that belonged to a relative"
+     ],
+     [
+      "33",
+      "A glass vial filled with nail clippings"
+     ],
+     [
+      "34",
+      "A rectangular metal device with two tiny metal cups on one end that throws sparks when wet"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [
+     "1d100",
+     "Trinket"
+    ],
+    "rows": [
+     [
+      "35",
+      "A white, sequined glove sized for a human"
+     ],
+     [
+      "36",
+      "A vest with one hundred tiny pockets"
+     ],
+     [
+      "37",
+      "A weightless stone"
+     ],
+     [
+      "38",
+      "A sketch of a goblin"
+     ],
+     [
+      "39",
+      "An empty glass vial that smells of perfume"
+     ],
+     [
+      "40",
+      "A gemstone that looks like a lump of coal when examined by anyone but you"
+     ],
+     [
+      "41",
+      "A scrap of cloth from an old banner"
+     ],
+     [
+      "42",
+      "A rank insignia from a lost legionnaire"
+     ],
+     [
+      "43",
+      "A silver bell without a clapper"
+     ],
+     [
+      "44",
+      "A mechanical canary inside a lamp"
+     ],
+     [
+      "45",
+      "A miniature chest carved to look like it has numerous feet on the bottom"
+     ],
+     [
+      "46",
+      "A dead sprite inside a clear glass bottle"
+     ],
+     [
+      "47",
+      "A metal can that has no opening but sounds as if it is filled with liquid, sand, spiders, or broken glass (your choice)"
+     ],
+     [
+      "48",
+      "A glass orb filled with water, in which swims a clockwork goldfish"
+     ],
+     [
+      "49",
+      "A silver spoon with an _M_ engraved on the handle"
+     ],
+     [
+      "50",
+      "A whistle made from gold-colored wood"
+     ],
+     [
+      "51",
+      "A dead scarab beetle the size of your hand"
+     ],
+     [
+      "52",
+      "Two toy soldiers, one missing a head"
+     ],
+     [
+      "53",
+      "A small box filled with different-sized buttons"
+     ],
+     [
+      "54",
+      "A candle that can’t be lit"
+     ],
+     [
+      "55",
+      "A miniature cage with no door"
+     ],
+     [
+      "56",
+      "An old key"
+     ],
+     [
+      "57",
+      "An indecipherable treasure map"
+     ],
+     [
+      "58",
+      "A hilt from a broken sword"
+     ],
+     [
+      "59",
+      "A rabbit’s foot"
+     ],
+     [
+      "60",
+      "A glass eye"
+     ],
+     [
+      "61",
+      "A cameo of a hideous person"
+     ],
+     [
+      "62",
+      "A silver skull the size of a coin"
+     ],
+     [
+      "63",
+      "An alabaster mask"
+     ],
+     [
+      "64",
+      "A cone of sticky black incense that stinks"
+     ],
+     [
+      "65",
+      "A nightcap that gives you pleasant dreams when you wear it"
+     ],
+     [
+      "66",
+      "A single caltrop made from bone"
+     ],
+     [
+      "67",
+      "A gold monocle frame without the lens"
+     ],
+     [
+      "68",
+      "A 1-inch cube, each side a different color"
+     ],
+     [
+      "69",
+      "A crystal doorknob"
+     ],
+     [
+      "70",
+      "A packet filled with pink dust"
+     ],
+     [
+      "71",
+      "A fragment of a beautiful song, written as musical notes on two pieces of parchment"
+     ],
+     [
+      "72",
+      "A silver teardrop earring containing a real teardrop"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [
+     "1d100",
+     "Trinket"
+    ],
+    "rows": [
+     [
+      "73",
+      "An eggshell painted with scenes of misery in disturbing detail"
+     ],
+     [
+      "74",
+      "A fan that, when unfolded, shows a sleepy cat"
+     ],
+     [
+      "75",
+      "A set of bone pipes"
+     ],
+     [
+      "76",
+      "A four-leaf clover pressed inside a book discussing manners and etiquette"
+     ],
+     [
+      "77",
+      "A sheet of parchment upon which is drawn a mechanical contraption"
+     ],
+     [
+      "78",
+      "An ornate scabbard that fits no blade you have found"
+     ],
+     [
+      "79",
+      "An invitation to a party where a murder happened"
+     ],
+     [
+      "80",
+      "A bronze pentacle with an etching of a rat’s head in its center"
+     ],
+     [
+      "81",
+      "A purple handkerchief embroidered with the name of an archmage"
+     ],
+     [
+      "82",
+      "Half a floor plan for a temple, a castle, or another structure"
+     ],
+     [
+      "83",
+      "A bit of folded cloth that, when unfolded, turns into a stylish cap"
+     ],
+     [
+      "84",
+      "A receipt of deposit at a bank in a far-off city"
+     ],
+     [
+      "85",
+      "A diary with seven missing pages"
+     ],
+     [
+      "86",
+      "An empty silver snuffbox bearing the inscription “dreams” on its lid"
+     ],
+     [
+      "87",
+      "An iron holy symbol devoted to an unknown god"
+     ],
+     [
+      "88",
+      "A book about a legendary hero’s rise and fall, with the last chapter missing"
+     ],
+     [
+      "89",
+      "A vial of dragon blood"
+     ],
+     [
+      "90",
+      "An ancient arrow of elven design"
+     ],
+     [
+      "91",
+      "A needle that never bends"
+     ],
+     [
+      "92",
+      "An ornate brooch of dwarven design"
+     ],
+     [
+      "93",
+      "An empty wine bottle bearing a pretty label that says, “The Wizard of Wines Winery, Red Dragon Crush, 331422-W”"
+     ],
+     [
+      "94",
+      "A mosaic tile with a multicolored, glazed surface"
+     ],
+     [
+      "95",
+      "A petrified mouse"
+     ],
+     [
+      "96",
+      "A black pirate flag adorned with a dragon’s skull and crossbones"
+     ],
+     [
+      "97",
+      "A tiny mechanical crab or spider that moves about when it’s not being observed"
+     ],
+     [
+      "98",
+      "A glass jar containing lard with a label that reads, “Griffon Grease”"
+     ],
+     [
+      "99",
+      "A wooden box with a ceramic bottom that holds a living worm with a head on each end of its body"
+     ],
+     [
+      "00",
+      "A metal urn containing the ashes of a hero"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -929,6 +2927,37 @@
   "text": [
    "Characters often find coins on their adventures and can spend those coins in shops, inns, and other businesses. Coins come in different denominations based on the relative worth of their material. The Coin Values table lists coins and how much they’re worth relative to the Gold Piece, which is the game’s main coin. For example, 100 Copper Pieces are worth 1 Gold Piece.",
    "A coin weighs about a third of an ounce, so fifty coins weigh a pound."
+  ],
+  "tables": [
+   {
+    "title": "Coin Values",
+    "columns": [
+     "Coin",
+     "Value in GP"
+    ],
+    "rows": [
+     [
+      "Copper Piece (CP)",
+      "1/100"
+     ],
+     [
+      "Silver Piece (SP)",
+      "1/10"
+     ],
+     [
+      "Electrum Piece (EP)",
+      "1/2"
+     ],
+     [
+      "Gold Piece (GP)",
+      "1"
+     ],
+     [
+      "Platinum Piece (PP)",
+      "10"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -945,6 +2974,13 @@
    "**Mastery.** Each weapon has a mastery property, which is defined in the “Mastery Properties” section. To use that property, you must have a feature that lets you use it.",
    "***Selling Equipment***",
    "Equipment fetches half its cost when sold. In contrast, trade goods and valuables—like gems and art objects—retain their full value in the marketplace. “Magic Items” has prices for magic items."
+  ],
+  "tables": [
+   {
+    "title": "sEllinG EquipMEnt",
+    "columns": [],
+    "rows": []
+   }
   ]
  },
  {
@@ -992,6 +3028,425 @@
    "***Slow.*** If you hit a creature with this weapon and deal damage to it, you can reduce its Speed by 10 feet until the start of your next turn. If the creature is hit more than once by weapons that have this property, the Speed reduction doesn’t exceed 10 feet.",
    "***Topple.*** If you hit a creature with this weapon, you can force the creature to make a Constitution saving throw (DC 8 plus the ability modifier used to make the attack roll and your Proficiency Bonus). On a failed save, the creature has the Prone condition.",
    "***Vex.*** If you hit a creature with this weapon and deal damage to the creature, you have Advantage on your next attack roll against that creature before the end of your next turn."
+  ],
+  "tables": [
+   {
+    "title": "iMprovisEd wEapons",
+    "columns": [],
+    "rows": []
+   },
+   {
+    "title": "Weapons",
+    "columns": [
+     "Name",
+     "Damage",
+     "Properties"
+    ],
+    "rows": [
+     [
+      "_Simple Melee Weapons_"
+     ],
+     [
+      "Club",
+      "1d4 Bludgeoning",
+      "Light"
+     ],
+     [
+      "Dagger",
+      "1d4 Piercing",
+      "Finesse, Light, Thrown (Range 20/60)"
+     ],
+     [
+      "Greatclub",
+      "1d8 Bludgeoning",
+      "Two-Handed"
+     ],
+     [
+      "Handaxe",
+      "1d6 Slashing",
+      "Light, Thrown (Range 20/60)"
+     ],
+     [
+      "Javelin",
+      "1d6 Piercing",
+      "Thrown (Range 30/120)"
+     ],
+     [
+      "Light Hammer",
+      "1d4 Bludgeoning",
+      "Light, Thrown (Range 20/60)"
+     ],
+     [
+      "Mace",
+      "1d6 Bludgeoning",
+      "—"
+     ],
+     [
+      "Quarterstaff",
+      "1d6 Bludgeoning",
+      "Versatile (1d8)"
+     ],
+     [
+      "Sickle",
+      "1d4 Slashing",
+      "Light"
+     ],
+     [
+      "Spear",
+      "1d6 Piercing",
+      "Thrown (Range 20/60), Versatile (1d8)"
+     ],
+     [
+      "_Simple Ranged Weapons_"
+     ],
+     [
+      "Dart",
+      "1d4 Piercing",
+      "Finesse, Thrown (Range 20/60)"
+     ],
+     [
+      "Light Crossbow",
+      "1d8 Piercing",
+      "Ammunition (Range 80/320; Bolt), Loading, Two-Handed"
+     ],
+     [
+      "Shortbow",
+      "1d6 Piercing",
+      "Ammunition (Range 80/320; Arrow), Two-Handed"
+     ],
+     [
+      "Sling",
+      "1d4 Bludgeoning",
+      "Ammunition (Range 30/120; Bullet)"
+     ],
+     [
+      "_Martial Melee Weapons_"
+     ],
+     [
+      "Battleaxe",
+      "1d8 Slashing",
+      "Versatile (1d10)"
+     ],
+     [
+      "Flail",
+      "1d8 Bludgeoning",
+      "—"
+     ],
+     [
+      "Glaive",
+      "1d10 Slashing",
+      "Heavy, Reach, Two-Handed"
+     ],
+     [
+      "Greataxe",
+      "1d12 Slashing",
+      "Heavy, Two-Handed"
+     ],
+     [
+      "Greatsword",
+      "2d6 Slashing",
+      "Heavy, Two-Handed"
+     ],
+     [
+      "Halberd",
+      "1d10 Slashing",
+      "Heavy, Reach, Two-Handed"
+     ],
+     [
+      "Lance",
+      "1d10 Piercing",
+      "Heavy, Reach, Two-Handed (unless mounted)"
+     ],
+     [
+      "Longsword",
+      "1d8 Slashing",
+      "Versatile (1d10)"
+     ],
+     [
+      "Maul",
+      "2d6 Bludgeoning",
+      "Heavy, Two-Handed"
+     ],
+     [
+      "Morningstar",
+      "1d8 Piercing",
+      "—"
+     ],
+     [
+      "Pike",
+      "1d10 Piercing",
+      "Heavy, Reach, Two-Handed"
+     ],
+     [
+      "Rapier",
+      "1d8 Piercing",
+      "Finesse"
+     ],
+     [
+      "Scimitar",
+      "1d6 Slashing",
+      "Finesse, Light"
+     ],
+     [
+      "Shortsword",
+      "1d6 Piercing",
+      "Finesse, Light"
+     ],
+     [
+      "Trident",
+      "1d8 Piercing",
+      "Thrown (Range 20/60), Versatile (1d10)"
+     ],
+     [
+      "Warhammer",
+      "1d8 Bludgeoning",
+      "Versatile (1d10)"
+     ],
+     [
+      "War Pick",
+      "1d8 Piercing",
+      "Versatile (1d10)"
+     ],
+     [
+      "Whip",
+      "1d4 Slashing",
+      "Finesse, Reach"
+     ],
+     [
+      "_Martial Ranged Weapons_"
+     ],
+     [
+      "Blowgun",
+      "1 Piercing",
+      "Ammunition (Range 25/100; Needle), Loading"
+     ],
+     [
+      "Hand Crossbow",
+      "1d6 Piercing",
+      "Ammunition (Range 30/120; Bolt), Light, Loading"
+     ],
+     [
+      "Heavy Crossbow",
+      "1d10 Piercing",
+      "Ammunition (Range 100/400; Bolt), Heavy, Loading, Two-Handed"
+     ],
+     [
+      "Longbow",
+      "1d8 Piercing",
+      "Ammunition (Range 150/600; Arrow), Heavy, Two-Handed"
+     ],
+     [
+      "Musket",
+      "1d12 Piercing",
+      "Ammunition (Range 40/120; Bullet), Loading, Two-Handed"
+     ],
+     [
+      "Pistol",
+      "1d10 Piercing",
+      "Ammunition (Range 30/90; Bullet), Loading"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [
+     "Mastery",
+     "Weight",
+     "Cost"
+    ],
+    "rows": [
+     [
+      "Slow",
+      "2 lb.",
+      "1 SP"
+     ],
+     [
+      "Nick",
+      "1 lb.",
+      "2 GP"
+     ],
+     [
+      "Push",
+      "10 lb.",
+      "2 SP"
+     ],
+     [
+      "Vex",
+      "2 lb.",
+      "5 GP"
+     ],
+     [
+      "Slow",
+      "2 lb.",
+      "5 SP"
+     ],
+     [
+      "Nick",
+      "2 lb.",
+      "2 GP"
+     ],
+     [
+      "Sap",
+      "4 lb.",
+      "5 GP"
+     ],
+     [
+      "Topple",
+      "4 lb.",
+      "2 SP"
+     ],
+     [
+      "Nick",
+      "2 lb.",
+      "1 GP"
+     ],
+     [
+      "Sap",
+      "3 lb.",
+      "1 GP"
+     ],
+     [
+      "Vex",
+      "1/4 lb.",
+      "5 CP"
+     ],
+     [
+      "Slow",
+      "5 lb.",
+      "25 GP"
+     ],
+     [
+      "Vex",
+      "2 lb.",
+      "25 GP"
+     ],
+     [
+      "Slow",
+      "—",
+      "1 SP"
+     ],
+     [
+      "Topple",
+      "4 lb.",
+      "10 GP"
+     ],
+     [
+      "Sap",
+      "2 lb.",
+      "10 GP"
+     ],
+     [
+      "Graze",
+      "6 lb.",
+      "20 GP"
+     ],
+     [
+      "Cleave",
+      "7 lb.",
+      "30 GP"
+     ],
+     [
+      "Graze",
+      "6 lb.",
+      "50 GP"
+     ],
+     [
+      "Cleave",
+      "6 lb.",
+      "20 GP"
+     ],
+     [
+      "Topple",
+      "6 lb.",
+      "10 GP"
+     ],
+     [
+      "Sap",
+      "3 lb.",
+      "15 GP"
+     ],
+     [
+      "Topple",
+      "10 lb.",
+      "10 GP"
+     ],
+     [
+      "Sap",
+      "4 lb.",
+      "15 GP"
+     ],
+     [
+      "Push",
+      "18 lb.",
+      "5 GP"
+     ],
+     [
+      "Vex",
+      "2 lb.",
+      "25 GP"
+     ],
+     [
+      "Nick",
+      "3 lb.",
+      "25 GP"
+     ],
+     [
+      "Vex",
+      "2 lb.",
+      "10 GP"
+     ],
+     [
+      "Topple",
+      "4 lb.",
+      "5 GP"
+     ],
+     [
+      "Push",
+      "5 lb.",
+      "15 GP"
+     ],
+     [
+      "Sap",
+      "2 lb.",
+      "5 GP"
+     ],
+     [
+      "Slow",
+      "3 lb.",
+      "2 GP"
+     ],
+     [
+      "Vex",
+      "1 lb.",
+      "10 GP"
+     ],
+     [
+      "Vex",
+      "3 lb.",
+      "75 GP"
+     ],
+     [
+      "Push",
+      "18 lb.",
+      "50 GP"
+     ],
+     [
+      "Slow",
+      "2 lb.",
+      "50 GP"
+     ],
+     [
+      "Slow",
+      "10 lb.",
+      "500 GP"
+     ],
+     [
+      "Vex",
+      "3 lb.",
+      "250 GP"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -1006,6 +3461,81 @@
    "**Armor Class (AC).** The table’s Armor Class column tells you what your base AC is when you wear a type of armor. For example, if you wear Leather Armor, your base AC is 11 plus your Dexterity modifier, whereas your AC is 16 in Chain Mail.",
    "**Strength.** If the table shows a Strength score in the Strength column for an armor type, that armor reduces the wearer’s speed by 10 feet unless the wearer has a Strength score equal to or higher than the listed score.",
    "**Stealth.** If the table shows “Disadvantage” in the Stealth column for an armor type, the wearer has Disadvantage on Dexterity (Stealth) checks."
+  ],
+  "tables": [
+   {
+    "title": "Armor",
+    "columns": [
+     "Armor",
+     "Armor Class (AC)"
+    ],
+    "rows": [
+     [
+      "_Light Armor (1 Minute to Don or Doff)_"
+     ],
+     [
+      "Padded Armor",
+      "11 + Dex modifier"
+     ],
+     [
+      "Leather Armor",
+      "11 + Dex modifier"
+     ],
+     [
+      "Studded Leather Armor",
+      "12 + Dex modifier"
+     ],
+     [
+      "_Medium Armor (5 Minutes to Don and 1 Minute to Doff)_"
+     ],
+     [
+      "Hide Armor",
+      "12 + Dex modifier (max 2)"
+     ],
+     [
+      "Chain Shirt",
+      "13 + Dex modifier (max 2)"
+     ],
+     [
+      "Scale Mail",
+      "14 + Dex modifier (max 2)"
+     ],
+     [
+      "Breastplate",
+      "14 + Dex modifier (max 2)"
+     ],
+     [
+      "Half Plate Armor",
+      "15 + Dex modifier (max 2)"
+     ],
+     [
+      "_Heavy Armor (10 Minutes to Don and 5 Minutes to Doff)_"
+     ],
+     [
+      "Ring Mail",
+      "14"
+     ],
+     [
+      "Chain Mail",
+      "16"
+     ],
+     [
+      "Splint Armor",
+      "17"
+     ],
+     [
+      "Plate Armor",
+      "18"
+     ],
+     [
+      "_Shield (Utilize Action to Don or Doff)_"
+     ],
+     [
+      "Shield",
+      "+2"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -1026,6 +3556,97 @@
   "page": 92,
   "text": [
    "A creature can wear only one suit of armor at a time and wield only one Shield at a time."
+  ],
+  "tables": [
+   {
+    "title": "",
+    "columns": [
+     "Strength",
+     "Stealth",
+     "Weight",
+     "Cost"
+    ],
+    "rows": [
+     [
+      "—",
+      "Disadvantage",
+      "8 lb.",
+      "5 GP"
+     ],
+     [
+      "—",
+      "—",
+      "10 lb.",
+      "10 GP"
+     ],
+     [
+      "—",
+      "—",
+      "13 lb.",
+      "45 GP"
+     ],
+     [
+      "—",
+      "—",
+      "12 lb.",
+      "10 GP"
+     ],
+     [
+      "—",
+      "—",
+      "20 lb.",
+      "50 GP"
+     ],
+     [
+      "—",
+      "Disadvantage",
+      "45 lb.",
+      "50 GP"
+     ],
+     [
+      "—",
+      "—",
+      "20 lb.",
+      "400 GP"
+     ],
+     [
+      "—",
+      "Disadvantage",
+      "40 lb.",
+      "750 GP"
+     ],
+     [
+      "—",
+      "Disadvantage",
+      "40 lb.",
+      "30 GP"
+     ],
+     [
+      "Str 13",
+      "Disadvantage",
+      "55 lb.",
+      "75 GP"
+     ],
+     [
+      "Str 15",
+      "Disadvantage",
+      "60 lb.",
+      "200 GP"
+     ],
+     [
+      "Str 15",
+      "Disadvantage",
+      "65 lb.",
+      "1,500 GP"
+     ],
+     [
+      "—",
+      "—",
+      "6 lb.",
+      "10 GP"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -1110,6 +3731,178 @@
    "***Woodcarver’s Tools (1 GP).***",
    "**Utilize:** Carve a pattern in wood (DC 10)",
    "**Craft:** Club, Greatclub, Quarterstaff, Ranged weapons (except Pistol, Musket, and Sling), Arcane Focus, Arrows, Bolts, Druidic Focus, Ink Pen, Needles"
+  ],
+  "tables": [
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Intelligence",
+      "**Weight:** 8 lb."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Intelligence",
+      "**Weight:** 9 lb."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Dexterity",
+      "**Weight:** 5 lb."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Strength",
+      "**Weight:** 6 lb."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Wisdom",
+      "**Weight:** 6 lb."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Dexterity",
+      "**Weight:** 5 lb."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Wisdom",
+      "**Weight:** 8 lb."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Intelligence",
+      "**Weight:** 5 lb."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Intelligence",
+      "**Weight:** 2 lb."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Dexterity",
+      "**Weight:** 5 lb."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Strength",
+      "**Weight:** 8 lb."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Wisdom",
+      "**Weight:** 5 lb."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Intelligence",
+      "**Weight:** 3 lb."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Strength",
+      "**Weight:** 8 lb."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Dexterity",
+      "**Weight:** 10 lb."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Dexterity",
+      "**Weight:** 5 lb."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Dexterity",
+      "**Weight:** 5 lb."
+     ]
+    ]
+   }
   ]
  },
  {
@@ -1139,6 +3932,88 @@
    "**Craft:** Basic Poison",
    "***Thieves’ Tools (25 GP).***",
    "**Utilize:** Pick a lock (DC 15), or disarm a trap (DC 15)"
+  ],
+  "tables": [
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Charisma",
+      "**Weight:** 3 lb."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Dexterity",
+      "**Weight:** 5 lb."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Wisdom",
+      "**Weight:** —"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Intelligence",
+      "**Weight:** 3 lb."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Charisma",
+      "**Weight:** Varies"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Wisdom",
+      "**Weight:** 2 lb."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Intelligence",
+      "**Weight:** 2 lb."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "**Ability:** Dexterity",
+      "**Weight:** 1 lb."
+     ]
+    ]
+   }
   ]
  },
  {
@@ -1237,6 +4112,569 @@
    "***Torch (1 CP).*** A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee weapon. On a hit, the target takes 1 Fire damage.",
    "***Vial (1 GP).*** A Vial holds up to 4 ounces.",
    "***Waterskin (2 SP).*** A Waterskin holds up to 4 pints. If you don’t drink sufficient water, you risk dehydration (see “Rules Glossary”)."
+  ],
+  "tables": [
+   {
+    "title": "Adventuring Gear",
+    "columns": [
+     "Item",
+     "Weight",
+     "Cost"
+    ],
+    "rows": [
+     [
+      "Acid",
+      "1 lb.",
+      "25 GP"
+     ],
+     [
+      "Alchemist’s Fire",
+      "1 lb.",
+      "50 GP"
+     ],
+     [
+      "Ammunition",
+      "Varies",
+      "Varies"
+     ],
+     [
+      "Antitoxin",
+      "—",
+      "50 GP"
+     ],
+     [
+      "Arcane Focus",
+      "Varies",
+      "Varies"
+     ],
+     [
+      "Backpack",
+      "5 lb.",
+      "2 GP"
+     ],
+     [
+      "Ball Bearings",
+      "2 lb.",
+      "1 GP"
+     ],
+     [
+      "Barrel",
+      "70 lb.",
+      "2 GP"
+     ],
+     [
+      "Basket",
+      "2 lb.",
+      "4 SP"
+     ],
+     [
+      "Bedroll",
+      "7 lb.",
+      "1 GP"
+     ],
+     [
+      "Bell",
+      "—",
+      "1 GP"
+     ],
+     [
+      "Blanket",
+      "3 lb.",
+      "5 SP"
+     ],
+     [
+      "Block and Tackle",
+      "5 lb.",
+      "1 GP"
+     ],
+     [
+      "Book",
+      "5 lb.",
+      "25 GP"
+     ],
+     [
+      "Bottle, Glass",
+      "2 lb.",
+      "2 GP"
+     ],
+     [
+      "Bucket",
+      "2 lb.",
+      "5 CP"
+     ],
+     [
+      "Burglar’s Pack",
+      "42 lb.",
+      "16 GP"
+     ],
+     [
+      "Caltrops",
+      "2 lb.",
+      "1 GP"
+     ],
+     [
+      "Candle",
+      "—",
+      "1 CP"
+     ],
+     [
+      "Case, Crossbow Bolt",
+      "1 lb.",
+      "1 GP"
+     ],
+     [
+      "Case, Map or Scroll",
+      "1 lb.",
+      "1 GP"
+     ],
+     [
+      "Chain",
+      "10 lb.",
+      "5 GP"
+     ],
+     [
+      "Chest",
+      "25 lb.",
+      "5 GP"
+     ],
+     [
+      "Climber’s Kit",
+      "12 lb.",
+      "25 GP"
+     ],
+     [
+      "Clothes, Fine",
+      "6 lb.",
+      "15 GP"
+     ],
+     [
+      "Clothes, Traveler’s",
+      "4 lb.",
+      "2 GP"
+     ],
+     [
+      "Component Pouch",
+      "2 lb.",
+      "25 GP"
+     ],
+     [
+      "Costume",
+      "4 lb.",
+      "5 GP"
+     ],
+     [
+      "Crowbar",
+      "5 lb.",
+      "2 GP"
+     ],
+     [
+      "Diplomat’s Pack",
+      "39 lb.",
+      "39 GP"
+     ],
+     [
+      "Druidic Focus",
+      "Varies",
+      "Varies"
+     ],
+     [
+      "Dungeoneer’s Pack",
+      "55 lb.",
+      "12 GP"
+     ],
+     [
+      "Entertainer’s Pack",
+      "58½ lb.",
+      "40 GP"
+     ],
+     [
+      "Explorer’s Pack",
+      "55 lb.",
+      "10 GP"
+     ],
+     [
+      "Flask",
+      "1 lb.",
+      "2 CP"
+     ],
+     [
+      "Grappling Hook",
+      "4 lb.",
+      "2 GP"
+     ],
+     [
+      "Healer’s Kit",
+      "3 lb.",
+      "5 GP"
+     ],
+     [
+      "Holy Symbol",
+      "Varies",
+      "Varies"
+     ],
+     [
+      "Holy Water",
+      "1 lb.",
+      "25 GP"
+     ],
+     [
+      "Hunting Trap",
+      "25 lb.",
+      "5 GP"
+     ],
+     [
+      "Ink",
+      "—",
+      "10 GP"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [
+     "Item",
+     "Weight",
+     "Cost"
+    ],
+    "rows": [
+     [
+      "Ink Pen",
+      "—",
+      "2 CP"
+     ],
+     [
+      "Jug",
+      "4 lb.",
+      "2 CP"
+     ],
+     [
+      "Ladder",
+      "25 lb.",
+      "1 SP"
+     ],
+     [
+      "Lamp",
+      "1 lb.",
+      "5 SP"
+     ],
+     [
+      "Lantern, Bullseye",
+      "2 lb.",
+      "10 GP"
+     ],
+     [
+      "Lantern, Hooded",
+      "2 lb.",
+      "5 GP"
+     ],
+     [
+      "Lock",
+      "1 lb.",
+      "10 GP"
+     ],
+     [
+      "Magnifying Glass",
+      "—",
+      "100 GP"
+     ],
+     [
+      "Manacles",
+      "6 lb.",
+      "2 GP"
+     ],
+     [
+      "Map",
+      "—",
+      "1 GP"
+     ],
+     [
+      "Mirror",
+      "1/2 lb.",
+      "5 GP"
+     ],
+     [
+      "Net",
+      "3 lb.",
+      "1 GP"
+     ],
+     [
+      "Oil",
+      "1 lb.",
+      "1 SP"
+     ],
+     [
+      "Paper",
+      "—",
+      "2 SP"
+     ],
+     [
+      "Parchment",
+      "—",
+      "1 SP"
+     ],
+     [
+      "Perfume",
+      "—",
+      "5 GP"
+     ],
+     [
+      "Poison, Basic",
+      "—",
+      "100 GP"
+     ],
+     [
+      "Pole",
+      "7 lb.",
+      "5 CP"
+     ],
+     [
+      "Pot, Iron",
+      "10 lb.",
+      "2 GP"
+     ],
+     [
+      "_Potion of Healing_",
+      "1/2 lb.",
+      "50 GP"
+     ],
+     [
+      "Pouch",
+      "1 lb.",
+      "5 SP"
+     ],
+     [
+      "Priest’s Pack",
+      "29 lb.",
+      "33 GP"
+     ],
+     [
+      "Quiver",
+      "1 lb.",
+      "1 GP"
+     ],
+     [
+      "Ram, Portable",
+      "35 lb.",
+      "4 GP"
+     ],
+     [
+      "Rations",
+      "2 lb.",
+      "5 SP"
+     ],
+     [
+      "Robe",
+      "4 lb.",
+      "1 GP"
+     ],
+     [
+      "Rope",
+      "5 lb.",
+      "1 GP"
+     ],
+     [
+      "Sack",
+      "1/2 lb.",
+      "1 CP"
+     ],
+     [
+      "Scholar’s Pack",
+      "22 lb.",
+      "40 GP"
+     ],
+     [
+      "Shovel",
+      "5 lb.",
+      "2 GP"
+     ],
+     [
+      "Signal Whistle",
+      "—",
+      "5 CP"
+     ],
+     [
+      "_Spell Scroll_ (Cantrip)",
+      "—",
+      "30 GP"
+     ],
+     [
+      "_Spell Scroll_ (Level 1)",
+      "—",
+      "50 GP"
+     ],
+     [
+      "Spikes, Iron",
+      "5 lb.",
+      "1 GP"
+     ],
+     [
+      "Spyglass",
+      "1 lb.",
+      "1,000 GP"
+     ],
+     [
+      "String",
+      "—",
+      "1 SP"
+     ],
+     [
+      "Tent",
+      "20 lb.",
+      "2 GP"
+     ],
+     [
+      "Tinderbox",
+      "1 lb.",
+      "5 SP"
+     ],
+     [
+      "Torch",
+      "1 lb.",
+      "1 CP"
+     ],
+     [
+      "Vial",
+      "—",
+      "1 GP"
+     ],
+     [
+      "Waterskin",
+      "5 lb. (full)",
+      "2 SP"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [
+     "Type",
+     "Amount Storage",
+     "Weight",
+     "Cost"
+    ],
+    "rows": [
+     [
+      "Arrows",
+      "20",
+      "Quiver",
+      "1 lb.",
+      "1 GP"
+     ],
+     [
+      "Bolts",
+      "20",
+      "Case",
+      "1½ lb.",
+      "1 GP"
+     ],
+     [
+      "Bullets, Firearm",
+      "10",
+      "Pouch",
+      "2 lb.",
+      "3 GP"
+     ],
+     [
+      "Bullets, Sling",
+      "20",
+      "Pouch",
+      "1½ lb.",
+      "4 CP"
+     ],
+     [
+      "Needles",
+      "50",
+      "Pouch",
+      "1 lb.",
+      "1 GP"
+     ]
+    ]
+   },
+   {
+    "title": "Arcane Focuses",
+    "columns": [
+     "Focus",
+     "Weight",
+     "Cost"
+    ],
+    "rows": [
+     [
+      "Crystal",
+      "1 lb.",
+      "10 GP"
+     ],
+     [
+      "Orb",
+      "3 lb.",
+      "20 GP"
+     ],
+     [
+      "Rod",
+      "2 lb.",
+      "10 GP"
+     ],
+     [
+      "Staff (also a Quarterstaff)",
+      "4 lb.",
+      "5 GP"
+     ],
+     [
+      "Wand",
+      "1 lb.",
+      "10 GP"
+     ]
+    ]
+   },
+   {
+    "title": "Druidic Focuses",
+    "columns": [
+     "Focus",
+     "Weight",
+     "Cost"
+    ],
+    "rows": [
+     [
+      "Sprig of mistletoe",
+      "—",
+      "1 GP"
+     ],
+     [
+      "Wooden staff (also a Quarterstaff)",
+      "4 lb.",
+      "5 GP"
+     ],
+     [
+      "Yew wand",
+      "1 lb.",
+      "10 GP"
+     ]
+    ]
+   },
+   {
+    "title": "Holy Symbols",
+    "columns": [
+     "Symbol",
+     "Weight",
+     "Cost"
+    ],
+    "rows": [
+     [
+      "Amulet (worn or held)",
+      "1 lb.",
+      "5 GP"
+     ],
+     [
+      "Emblem (borne on fabric or a Shield)",
+      "—",
+      "5 GP"
+     ],
+     [
+      "Reliquary (held)",
+      "2 lb.",
+      "5 GP"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -1273,6 +4711,121 @@
   "page": 100,
   "text": [
    "A saddle comes with a bit, a bridle, reins, and any other equipment needed to use the saddle. A Military Saddle gives Advantage on any ability check you make to remain mounted. An Exotic Saddle is required for riding an aquatic or a flying mount."
+  ],
+  "tables": [
+   {
+    "title": "Mounts and Other Animals",
+    "columns": [
+     "Item",
+     "Carrying Capacity",
+     "Cost"
+    ],
+    "rows": [
+     [
+      "Camel",
+      "450 lb.",
+      "50 GP"
+     ],
+     [
+      "Elephant",
+      "1,320 lb.",
+      "200 GP"
+     ],
+     [
+      "Horse, Draft",
+      "540 lb.",
+      "50 GP"
+     ],
+     [
+      "Horse, Riding",
+      "480 lb.",
+      "75 GP"
+     ],
+     [
+      "Mastiff",
+      "195 lb.",
+      "25 GP"
+     ],
+     [
+      "Mule",
+      "420 lb.",
+      "8 GP"
+     ],
+     [
+      "Pony",
+      "225 lb.",
+      "30 GP"
+     ],
+     [
+      "Warhorse",
+      "540 lb.",
+      "400 GP"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [
+     "Item",
+     "Weight",
+     "Cost"
+    ],
+    "rows": [
+     [
+      "Carriage",
+      "600 lb.",
+      "100 GP"
+     ],
+     [
+      "Cart",
+      "200 lb.",
+      "15 GP"
+     ],
+     [
+      "Chariot",
+      "100 lb.",
+      "250 GP"
+     ],
+     [
+      "Feed per day",
+      "10 lb.",
+      "5 CP"
+     ],
+     [
+      "_Saddle_"
+     ],
+     [
+      "Exotic",
+      "40 lb.",
+      "60 GP"
+     ],
+     [
+      "Military",
+      "30 lb.",
+      "20 GP"
+     ],
+     [
+      "Riding",
+      "25 lb.",
+      "10 GP"
+     ],
+     [
+      "Sled",
+      "300 lb.",
+      "20 GP"
+     ],
+     [
+      "Stabling per day",
+      "—",
+      "5 SP"
+     ],
+     [
+      "Wagon",
+      "400 lb.",
+      "35 GP"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -1287,6 +4840,69 @@
    "***Passengers.*** The table lists the number of Small and Medium passengers the ship can accommodate using hammocks. A ship outfitted with private accommodations can carry one-fifth as many passengers. A passenger usually pays 5 SP per day for a hammock, but prices can vary from ship to ship. A small private cabin usually costs 2 GP per day.",
    "***Damage Threshold.*** If a vehicle has a damage threshold (see “Rules Glossary”), it’s noted in the table.",
    "***Ship Repair.*** Repairs to a damaged ship can be made while the vessel is berthed. Repairing 1 Hit Point of damage requires 1 day and costs 20 GP for materials and labor. If the repairs are made in a location where supplies and skilled labor are abundant, such as a city shipyard, the repair time and cost are halved."
+  ],
+  "tables": [
+   {
+    "title": "Airborne and Waterborne Vehicles",
+    "columns": [
+     "Ship",
+     "Speed",
+     "Crew",
+     "Passengers",
+     "Cargo (Tons)"
+    ],
+    "rows": [
+     [
+      "Airship",
+      "8 mph",
+      "10",
+      "20",
+      "1"
+     ],
+     [
+      "Galley",
+      "4 mph",
+      "80",
+      "—",
+      "150"
+     ],
+     [
+      "Keelboat",
+      "1 mph",
+      "1",
+      "6",
+      "1/2"
+     ],
+     [
+      "Longship",
+      "3 mph",
+      "40",
+      "150",
+      "10"
+     ],
+     [
+      "Rowboat",
+      "1½ mph",
+      "1",
+      "3",
+      "—"
+     ],
+     [
+      "Sailing Ship",
+      "2 mph",
+      "20",
+      "20",
+      "100"
+     ],
+     [
+      "Warship",
+      "2½ mph",
+      "60",
+      "60",
+      "200"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -1307,6 +4923,61 @@
   "page": 101,
   "text": [
    "You survive via chance and charity. You’re often exposed to natural dangers as a result of sleeping outside."
+  ],
+  "tables": [
+   {
+    "title": "",
+    "columns": [
+     "AC",
+     "HP",
+     "Damage Threshold",
+     "Cost"
+    ],
+    "rows": [
+     [
+      "13",
+      "300",
+      "—",
+      "40,000 GP"
+     ],
+     [
+      "15",
+      "500",
+      "20",
+      "30,000 GP"
+     ],
+     [
+      "15",
+      "100",
+      "10",
+      "3,000 GP"
+     ],
+     [
+      "15",
+      "300",
+      "15",
+      "10,000 GP"
+     ],
+     [
+      "11",
+      "50",
+      "—",
+      "50 GP"
+     ],
+     [
+      "15",
+      "300",
+      "15",
+      "10,000 GP"
+     ],
+     [
+      "15",
+      "500",
+      "20",
+      "25,000 GP"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -1380,6 +5051,87 @@
    "food and a single night’s lodging. Prices for daily",
    "lodging and meals are included in your lifestyle’s",
    "expenses."
+  ],
+  "tables": [
+   {
+    "title": "Food, Drink, and Lodging",
+    "columns": [
+     "Item",
+     "Cost",
+     "Item",
+     "Cost"
+    ],
+    "rows": [
+     [
+      "Ale (mug)",
+      "4 CP",
+      "Comfortable",
+      "8 SP"
+     ],
+     [
+      "Bread (loaf)",
+      "2 CP",
+      "Wealthy",
+      "2 GP"
+     ],
+     [
+      "Cheese (wedge)",
+      "1 SP",
+      "Aristocratic",
+      "4 GP"
+     ],
+     [
+      "_Inn Stay per Day_",
+      "_Meal_"
+     ],
+     [
+      "Squalid",
+      "7 CP",
+      "Squalid",
+      "1 CP"
+     ],
+     [
+      "Poor",
+      "1 SP",
+      "Poor",
+      "2 CP"
+     ],
+     [
+      "Modest",
+      "5 SP",
+      "Modest",
+      "1 SP"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [
+     "Item",
+     "Cost",
+     "Item",
+     "Cost"
+    ],
+    "rows": [
+     [
+      "Comfortable",
+      "2 SP",
+      "_Wine (bottle)_"
+     ],
+     [
+      "Wealthy",
+      "3 SP",
+      "Common",
+      "2 SP"
+     ],
+     [
+      "Aristocratic",
+      "6 SP",
+      "Fine",
+      "10 GP"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -1389,6 +5141,29 @@
   "page": 102,
   "text": [
    "Skilled hirelings include anyone hired to perform a service that involves a proficiency (including weapon, tool, or skill): a mercenary, an artisan, a scribe, or the like. The pay shown on the Hirelings table is a minimum; some expert hirelings require more pay. Untrained hirelings are hired for work that requires no particular proficiencies; they include laborers and porters."
+  ],
+  "tables": [
+   {
+    "title": "Hirelings",
+    "columns": [
+     "Service",
+     "Cost"
+    ],
+    "rows": [
+     [
+      "Skilled hireling",
+      "2 GP per day"
+     ],
+     [
+      "Untrained hireling",
+      "2 SP per day"
+     ],
+     [
+      "Messenger",
+      "2 CP per mile"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -1398,6 +5173,53 @@
   "page": 102,
   "text": [
    "Most settlements contain individuals who are willing to cast spells in exchange for payment. If a spell has expensive components, add the cost of those components to the cost listed in the Spellcasting Services table. The higher the level of a desired spell, the harder it is to find someone to cast it."
+  ],
+  "tables": [
+   {
+    "title": "Spellcasting Services",
+    "columns": [
+     "Spell Level",
+     "Availability",
+     "Cost"
+    ],
+    "rows": [
+     [
+      "Cantrip",
+      "Village, town, or city",
+      "30 GP"
+     ],
+     [
+      "1",
+      "Village, town, or city",
+      "50 GP"
+     ],
+     [
+      "2",
+      "Village, town, or city",
+      "200 GP"
+     ],
+     [
+      "3",
+      "Town or city only",
+      "300 GP"
+     ],
+     [
+      "4–5",
+      "Town or city only",
+      "2,000 GP"
+     ],
+     [
+      "6–8",
+      "City only",
+      "20,000 GP"
+     ],
+     [
+      "9",
+      "City only",
+      "100,000 GP"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -1527,6 +5349,68 @@
   "page": 103,
   "text": [
    "If the scribed spell is a cantrip, the version on the scroll works as if the caster were your level."
+  ],
+  "tables": [
+   {
+    "title": "Spell Scroll Costs",
+    "columns": [
+     "Spell Level",
+     "Time",
+     "Cost"
+    ],
+    "rows": [
+     [
+      "Cantrip",
+      "1 day",
+      "15 GP"
+     ],
+     [
+      "1",
+      "1 day",
+      "25 GP"
+     ],
+     [
+      "2",
+      "3 days",
+      "100 GP"
+     ],
+     [
+      "3",
+      "5 days",
+      "150 GP"
+     ],
+     [
+      "4",
+      "10 days",
+      "1,000 GP"
+     ],
+     [
+      "5",
+      "25 days",
+      "1,500 GP"
+     ],
+     [
+      "6",
+      "40 days",
+      "10,000 GP"
+     ],
+     [
+      "7",
+      "50 days",
+      "12,500 GP"
+     ],
+     [
+      "8",
+      "60 days",
+      "15,000 GP"
+     ],
+     [
+      "9",
+      "120 days",
+      "50,000 GP"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -1545,6 +5429,58 @@
   "page": 104,
   "text": [
    "If you have a list of level 1+ spells you prepare, your spellcasting feature specifies when you can change the list and the number of spells you can change, as summarized in the Spell Preparation by Class table."
+  ],
+  "tables": [
+   {
+    "title": "Spell Preparation by Class",
+    "columns": [
+     "Class",
+     "Change When You",
+     "Number of Spells"
+    ],
+    "rows": [
+     [
+      "Bard",
+      "Gain a level",
+      "One"
+     ],
+     [
+      "Cleric",
+      "Finish a Long Rest",
+      "Any"
+     ],
+     [
+      "Druid",
+      "Finish a Long Rest",
+      "Any"
+     ],
+     [
+      "Paladin",
+      "Finish a Long Rest",
+      "One"
+     ],
+     [
+      "Ranger",
+      "Finish a Long Rest",
+      "One"
+     ],
+     [
+      "Sorcerer",
+      "Gain a level",
+      "One"
+     ],
+     [
+      "Warlock",
+      "Gain a level",
+      "One"
+     ],
+     [
+      "Wizard",
+      "Finish a Long Rest",
+      "Any Most spellcasting monsters don’t change their lists of prepared spells, but the GM is free to alter them."
+     ]
+    ]
+   }
   ]
  },
  {
@@ -1565,6 +5501,13 @@
    "Each spell description has a series of entries that provide the details needed to cast the spell. The following sections explain each of those entries, which follow a spell’s name.",
    "***Casting in Armor***",
    "You must have training with any armor you are wearing to cast spells while wearing it. You are otherwise too hampered by the armor for spellcasting."
+  ],
+  "tables": [
+   {
+    "title": "castinG in arMor",
+    "columns": [],
+    "rows": []
+   }
   ]
  },
  {
@@ -1599,6 +5542,49 @@
   "page": 105,
   "text": [
    "Each spell belongs to a school of magic. The schools are listed in the Schools of Magic table. These categories help describe spells but have no rules of their own, although some other rules refer to them."
+  ],
+  "tables": [
+   {
+    "title": "Schools of Magic",
+    "columns": [
+     "School",
+     "Typical Effects"
+    ],
+    "rows": [
+     [
+      "Abjuration",
+      "Prevents or reverses harmful effects"
+     ],
+     [
+      "Conjuration",
+      "Transports creatures or objects"
+     ],
+     [
+      "Divination",
+      "Reveals information"
+     ],
+     [
+      "Enchantment",
+      "Influences minds"
+     ],
+     [
+      "Evocation",
+      "Channels energy to create effects that are often destructive"
+     ],
+     [
+      "Illusion",
+      "Deceives the mind or senses"
+     ],
+     [
+      "Necromancy",
+      "Manipulates life and death"
+     ],
+     [
+      "Transmutation",
+      "Transforms creatures or objects"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -1684,6 +5670,13 @@
    "***Combining Spell Effects.*** The effects of different spells add together while their durations overlap. In contrast, the effects of the same spell cast multiple times don’t combine. Instead, the most potent effect—such as the highest bonus—from those castings applies while their durations overlap. The most recent effect applies if the castings are equally potent and their durations overlap. For example, if two Clerics cast _Bless_ on the same target, that target gains the spell’s benefit only once; the target doesn’t receive two bonus dice. But if the durations of the spells overlap, the effect continues until the duration of the second _Bless_ ends.",
    "***Identifying an Ongoing Spell***",
    "You can try to identify a non-instantaneous spell by its observable effects if its duration is ongoing. To identify it, you must take the Study action and succeed on a DC 15 Intelligence (Arcana) check."
+  ],
+  "tables": [
+   {
+    "title": "idEntiFyinG an onGoinG spEll",
+    "columns": [],
+    "rows": []
+   }
   ]
  },
  {
@@ -1732,6 +5725,74 @@
    "**Miles per day** (Normal pace) = Miles per hour × number of hours traveled (typically 8)",
    "**Fast pace** = Miles per day × 1⅓ (round down)",
    "**Slow pace** = Miles per day × 2/3 (round down) If the characters are flying or their special movement allows them to ignore Difficult Terrain, they can move at a Fast pace regardless of the terrain."
+  ],
+  "tables": [
+   {
+    "title": "Travel Terrain",
+    "columns": [],
+    "rows": [
+     [
+      "**Terrain**",
+      "**Maximum Pace**",
+      "Encounter Distance"
+     ],
+     [
+      "Arctic",
+      "Fast*",
+      "6d6 × 10 feet"
+     ],
+     [
+      "Coastal",
+      "Normal",
+      "2d10 × 10 feet"
+     ],
+     [
+      "Desert",
+      "Normal",
+      "6d6 × 10 feet"
+     ],
+     [
+      "Forest",
+      "Normal",
+      "2d8 × 10 feet"
+     ],
+     [
+      "Grassland",
+      "Fast",
+      "6d6 × 10 feet"
+     ],
+     [
+      "Hill",
+      "Normal",
+      "2d10 × 10 feet"
+     ],
+     [
+      "Mountain",
+      "Slow",
+      "4d10 × 10 feet"
+     ],
+     [
+      "Swamp",
+      "Slow",
+      "2d8 × 10 feet"
+     ],
+     [
+      "Underdark",
+      "Normal",
+      "2d6 × 10 feet"
+     ],
+     [
+      "Urban",
+      "Normal",
+      "2d6 × 10 feet †"
+     ],
+     [
+      "Waterborne",
+      "Special",
+      "6d6 × 10 feet *Appropriate equipment (such as skis) is necessary to keep up a Fast pace in Arctic terrain. † Characters’ rate of travel while waterborne depends on the vehicle carrying them; see “Vehicles.” **Miles per hour** = Speed ÷ 10"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -1764,6 +5825,74 @@
    "**Constitution.** This ability is ideal for a background that involves endurance or long hours of activity.",
    "**Intelligence or Wisdom.** One or both abilities are ideal for a background that focuses on cerebral or spiritual matters.",
    "**Charisma.** This ability is ideal for a background that involves performance or social interaction."
+  ],
+  "tables": [
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "Foraging DC",
+      "Navigation DC",
+      "Search DC"
+     ],
+     [
+      "20",
+      "10",
+      "10"
+     ],
+     [
+      "10",
+      "5",
+      "15"
+     ],
+     [
+      "20",
+      "10",
+      "10"
+     ],
+     [
+      "10",
+      "15",
+      "15"
+     ],
+     [
+      "15",
+      "5",
+      "15"
+     ],
+     [
+      "15",
+      "10",
+      "15"
+     ],
+     [
+      "20",
+      "15",
+      "20"
+     ],
+     [
+      "10",
+      "15",
+      "20"
+     ],
+     [
+      "20",
+      "10",
+      "20"
+     ],
+     [
+      "20",
+      "15",
+      "15"
+     ],
+     [
+      "15",
+      "10",
+      "15"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -1965,6 +6094,51 @@
    "• The Frightened creature must take the Dash action on each of its turns and uses its movement to get farther away from the source of its fear.",
    "• Attack rolls against the Frightened creature have Advantage.",
    "following on each of its turns: move, take an action, or take a Bonus Action."
+  ],
+  "tables": [
+   {
+    "title": "Sample Fear DCs",
+    "columns": [
+     "Example",
+     "Save DC"
+    ],
+    "rows": [
+     [
+      "When the characters open a sarcophagus, a",
+      "10"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "A character triggers a magical trap that",
+      "15"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "A portal to the Abyss opens, revealing a",
+      "20"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "•",
+      "The Frightened creature can do only one of the"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -1985,6 +6159,45 @@
    "***Short-Term Effects.*** The character has the Frightened, Incapacitated, or Stunned condition for 1d10 minutes. This condition might be accompanied by alarming behavior or hallucinations. These effects can be suppressed with the _Calm Emotions_ spell or removed by the _Lesser Restoration_ spell.",
    "***Long-Term Effects.*** The character has Disadvantage on some or all ability checks for 1d10 × 10 hours, stemming from an unwillingness or inability to exert a particular set of abilities. The character might feel enervated and unable to exert much Strength, for example, or become so suspicious of others that Charisma checks are more difficult. These effects can be suppressed with the _Calm Emotions_ spell or removed by the _Lesser Restoration_ spell.",
    "***Indefinite Effects.*** An indefinite effect is a longterm effect (see above) that lasts until removed by a _Greater Restoration_ spell. It can be suppressed by a _Calm Emotions_ spell."
+  ],
+  "tables": [
+   {
+    "title": "Sample Mental Stress Effects",
+    "columns": [
+     "Example",
+     "DC",
+     "Damage"
+    ],
+    "rows": [
+     [
+      "A character ingests a hallucinogenic",
+      "10",
+      "1d6"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "A character touches a fiendish idol",
+      "15",
+      "3d6"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [],
+    "rows": [
+     [
+      "A magical trap flings a character into",
+      "20",
+      "9d6"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -2136,6 +6349,133 @@
    "***Detect and Disarm.*** As a Study action, a creature can examine the section of floor that forms the pit’s lid and make a DC 15 Intelligence (Investigation) check, detecting the pit on a successful check. Once the hidden pit is detected, an Iron Spike or a similar object can be wedged between the pit’s lid and the surrounding floor to prevent the lid from opening, thereby making it safe to cross. The cover can also be held shut using an _Arcane Lock_ spell or similar magic.",
    "***Escape.*** A creature needs a Climb Speed, climbing gear, or magic such as a _Spider Climb_ spell to scale the pit’s smooth walls. You can make the pit easier to escape by adding cracks in the walls big enough to serve as handholds and footholds.",
    "***At Higher Levels.*** You can scale the trap for higher levels by increasing the pit’s depth and damage, as shown in the following table."
+  ],
+  "tables": [
+   {
+    "title": "",
+    "columns": [
+     "Levels",
+     "Bludgeoning Damage",
+     "Save DC"
+    ],
+    "rows": [
+     [
+      "5–10",
+      "22 (4d10)",
+      "15"
+     ],
+     [
+      "11–16",
+      "55 (10d10)",
+      "17"
+     ],
+     [
+      "17–20",
+      "99 (18d10)",
+      "19"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [
+     "Levels",
+     "Fire Damage",
+     "Area of Effect"
+    ],
+    "rows": [
+     [
+      "5–10",
+      "22 (4d10)",
+      "30-foot Cone"
+     ],
+     [
+      "11–16",
+      "55 (10d10)",
+      "60-foot Cone"
+     ],
+     [
+      "17–20",
+      "99 (18d10)",
+      "120-foot Cone"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [
+     "Levels",
+     "Pit Depth",
+     "Bludgeoning Damage"
+    ],
+    "rows": [
+     [
+      "5–10",
+      "30 feet",
+      "10 (3d6)"
+     ],
+     [
+      "11–16",
+      "60 feet",
+      "21 (6d6)"
+     ],
+     [
+      "17–20",
+      "120 feet",
+      "42 (12d6)"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [
+     "Levels",
+     "Poison Damage",
+     "Save DC"
+    ],
+    "rows": [
+     [
+      "5–10",
+      "11 (2d10)",
+      "13"
+     ],
+     [
+      "11–16",
+      "22 (4d10)",
+      "15"
+     ],
+     [
+      "17–20",
+      "55 (10d10)",
+      "17"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [
+     "Levels",
+     "Pit Depth",
+     "Damage"
+    ],
+    "rows": [
+     [
+      "5–10",
+      "30 feet",
+      "10 (3d6) Bludgeoning plus 13 (3d8) Piercing"
+     ],
+     [
+      "11–16",
+      "60 feet",
+      "21 (6d6) Bludgeoning plus 36 (8d8) Piercing"
+     ],
+     [
+      "17–20",
+      "120 feet",
+      "42 (12d6) Bludgeoning plus 57 (13d8) Piercing"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -2174,6 +6514,139 @@
    "**Example 3.** A high-difficulty encounter for six level 15 characters has an XP budget of 7,800 × 6, for a total of 46,800 XP. With that, you could build this encounter:",
    "**•** 2 **Adult Red Dragons** (18,000 XP each) and 2 **Fire**",
    "**Giants** (5,000 XP each), for 46,000 XP total"
+  ],
+  "tables": [
+   {
+    "title": "XP Budget per Character",
+    "columns": [
+     "Level",
+     "Low",
+     "Moderate",
+     "High"
+    ],
+    "rows": [
+     [
+      "1",
+      "50",
+      "75",
+      "100"
+     ],
+     [
+      "2",
+      "100",
+      "150",
+      "200"
+     ],
+     [
+      "3",
+      "150",
+      "225",
+      "400"
+     ],
+     [
+      "4",
+      "250",
+      "375",
+      "500"
+     ],
+     [
+      "5",
+      "500",
+      "750",
+      "1,100"
+     ],
+     [
+      "6",
+      "600",
+      "1,000",
+      "1,400"
+     ],
+     [
+      "7",
+      "750",
+      "1,300",
+      "1,700"
+     ],
+     [
+      "8",
+      "1,000",
+      "1,700",
+      "2,100"
+     ],
+     [
+      "9",
+      "1,300",
+      "2,000",
+      "2,600"
+     ],
+     [
+      "10",
+      "1,600",
+      "2,300",
+      "3,100"
+     ],
+     [
+      "11",
+      "1,900",
+      "2,900",
+      "4,100"
+     ],
+     [
+      "12",
+      "2,200",
+      "3,700",
+      "4,700"
+     ],
+     [
+      "13",
+      "2,600",
+      "4,200",
+      "5,400"
+     ],
+     [
+      "14",
+      "2,900",
+      "4,900",
+      "6,200"
+     ],
+     [
+      "15",
+      "3,300",
+      "5,400",
+      "7,800"
+     ],
+     [
+      "16",
+      "3,800",
+      "6,100",
+      "9,800"
+     ],
+     [
+      "17",
+      "4,500",
+      "7,200",
+      "11,700"
+     ],
+     [
+      "18",
+      "5,000",
+      "8,700",
+      "14,200"
+     ],
+     [
+      "19",
+      "5,500",
+      "10,700",
+      "17,200"
+     ],
+     [
+      "20",
+      "6,400",
+      "13,200",
+      "22,000"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -2198,6 +6671,53 @@
   "page": 204,
   "text": [
    "Every magic item belongs to a category. The Magic Item Categories table lists the nine categories and provides examples. Rules for the categories appear after the table."
+  ],
+  "tables": [
+   {
+    "title": "Magic Item Categories",
+    "columns": [
+     "Category",
+     "Examples"
+    ],
+    "rows": [
+     [
+      "Armor",
+      "_+1 Leather Armor_, _+1 Shield_"
+     ],
+     [
+      "Potions",
+      "_Potion of Healing_"
+     ],
+     [
+      "Rings",
+      "_Ring of Invisibility_"
+     ],
+     [
+      "Rods",
+      "_Immovable Rod_"
+     ],
+     [
+      "Scrolls",
+      "_Spell Scroll_"
+     ],
+     [
+      "Staffs",
+      "_Staff of Striking_"
+     ],
+     [
+      "Wands",
+      "_Wand of Fireballs_"
+     ],
+     [
+      "Weapons",
+      "_+1 Ammunition_, _+1 Longsword_"
+     ],
+     [
+      "Wondrous Items",
+      "_Bag of Holding_, _Boots of Elvenkind_"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -2220,6 +6740,49 @@
    "***Using a Potion.*** Potions are consumable items. Drinking a potion or administering it to another creature requires a Bonus Action. Applying an oil might take longer as specified in its description. Once used, a potion takes effect immediately, and it is used up.",
    "***Mixing Potions.*** A character might drink one potion while still under the effects of another or pour several potions into a single container. The strange ingredients used in creating potions can result in unpredictable interactions.",
    "When a character mixes two potions together, roll on the Potion Miscibility table. If more than two are combined, roll again for each subsequent potion, combining the results. Unless the effects are immediately obvious, reveal them only when they become evident."
+  ],
+  "tables": [
+   {
+    "title": "Potion Miscibility",
+    "columns": [
+     "1d100",
+     "Result"
+    ],
+    "rows": [
+     [
+      "01",
+      "Both potions lose their effects, and the mixture creates a magical explosion in a 5-foot-radius Sphere centered on itself. Each creature in that area takes 4d10 Force damage."
+     ],
+     [
+      "02–08",
+      "Both potions lose their effects, and the mixture becomes an ingested poison of your choice (see “Poison” in “Gameplay Toolbox”)."
+     ],
+     [
+      "09–15",
+      "Both potions lose their effects."
+     ],
+     [
+      "16–25",
+      "One potion loses its effect."
+     ],
+     [
+      "26–35",
+      "Both potions work, but with their numerical effects and durations halved. If a potion has no numerical effect and no duration, it instead loses its effect."
+     ],
+     [
+      "36–90",
+      "Both potions work normally."
+     ],
+     [
+      "91–99",
+      "Both potions work, but the numerical effects and duration of one potion are doubled. If neither potion has anything to double in this way, they work normally."
+     ],
+     [
+      "00",
+      "Only one potion works, but its effects are permanent. Choose the simplest effect to make permanent or the one that seems the most fun. For example, a _Potion of Healing_ might increase the drinker’s Hit Point maximum by 2d4 + 2, or a _Potion of Invisibility_ might give the drinker the Invisible condition indefinitely. At your discretion, a _Dispel Magic_ spell or similar magic might end this lasting effect."
+     ]
+    ]
+   }
   ]
  },
  {
@@ -2295,6 +6858,13 @@
    "***Items Made for Specific Creatures.*** Magic items that are meant to be worn tend to magically adjust themselves to the wearer. However, you can decide that a magic item doesn’t adjust its size to fit any wearer. For example, a particular armorer might make items usable only by folk who are sized and shaped like dwarves.",
    "***Unusual Anatomy.*** Use your discretion to decide whether a creature can wear an item not made for its anatomy. A ring placed on a tentacle might work, but a yuan-ti with a snakelike tail instead of legs can’t wear magic boots.",
    "***Paired Items.*** You can allow exceptions to the rule that paired items must both be worn. For example, a character with only one arm might be able to use a single _Glove of Missile Snaring_ so long as the matching glove is on their person."
+  ],
+  "tables": [
+   {
+    "title": "Magic iteM Rules",
+    "columns": [],
+    "rows": []
+   }
   ]
  },
  {
@@ -2315,6 +6885,38 @@
   "text": [
    "Common magic items can often be bought in a town or city. Uncommon and Rare magic items are usually found only in cities, and rarer magic items might be sold only in wondrous locations, such as a city on another plane of existence. If you allow characters to buy and sell magic items in your campaign, rarity can help you set prices for those items. Gold Piece values are provided in the Magic Item Rarities and Values table, though a seller might ask for a service rather than coin as payment.",
    "If a magic item incorporates an item that has a purchase cost in “Equipment” (such as a weapon or a suit of armor), add that item’s cost to the magic item’s value. For example, _+1 Armor_ (Plate Armor) has a value of 5,500 GP, which is the sum of a Rare magic item’s value (4,000 GP) and the cost of Plate Armor (1,500 GP)."
+  ],
+  "tables": [
+   {
+    "title": "Magic Item Rarities and Values",
+    "columns": [],
+    "rows": [
+     [
+      "**Rarity**",
+      "**Value***",
+      "**Rarity**",
+      "**Value***"
+     ],
+     [
+      "Common",
+      "100 GP",
+      "Very Rare",
+      "40,000 GP"
+     ],
+     [
+      "Uncommon",
+      "400 GP",
+      "Legendary",
+      "200,000 GP"
+     ],
+     [
+      "Rare",
+      "4,000 GP",
+      "Artifact",
+      "Priceless *Halve the value for a consumable item other than a _Spell Scroll_. The value of a _Spell Scroll_ is double what it costs to scribe the scroll (as specified in the “Scribing Spell Scrolls” section of “Equipment”)."
+     ]
+    ]
+   }
   ]
  },
  {
@@ -2401,6 +7003,53 @@
   "page": 206,
   "text": [
    "The Magic Item Tools table lists which tool is required to make a magic item of each category. You must use the required tool to make an item and have proficiency with that tool. Any assistants must also have proficiency with it. For more information on the tools, see “Equipment.”"
+  ],
+  "tables": [
+   {
+    "title": "Magic Item Tools",
+    "columns": [
+     "Item Category",
+     "Required Tool"
+    ],
+    "rows": [
+     [
+      "Armor",
+      "Leatherworker’s Tools, Smith’s Tools, or Weaver’s Tools depending on the kind of armor as noted in the tools’ descriptions"
+     ],
+     [
+      "Potion",
+      "Alchemist’s Supplies or Herbalism Kit"
+     ],
+     [
+      "Ring",
+      "Jeweler’s Tools"
+     ],
+     [
+      "Rod",
+      "Woodcarver’s Tools"
+     ],
+     [
+      "Scroll",
+      "Calligrapher’s Supplies"
+     ],
+     [
+      "Staff",
+      "Woodcarver’s Tools"
+     ],
+     [
+      "Wand",
+      "Woodcarver’s Tools"
+     ],
+     [
+      "Weapon",
+      "Leatherworker’s Tools, Smith’s Tools, or Woodcarver’s Tools depending on the kind of weapon as noted in the tools’ descriptions"
+     ],
+     [
+      "Wondrous Item",
+      "Tinker’s Tools or the tool required to make the nonmagical item on which the magic item is based"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -2423,6 +7072,44 @@
    "***Assistants.*** Characters can combine their efforts to shorten the crafting time. Divide the time needed to create an item by the number of characters working on it. Normally, only one other character can assist you, but the GM might allow more assistants.",
    "***Raw Materials.*** The cost in the table represents the raw materials needed to make a magic item. The GM determines whether appropriate raw materials are available. In a city, there is a 75 percent chance that the materials are available, and in any other settlement, that chance is 25 percent. If materials aren’t available, you must wait at least 7 days before checking on the availability again.",
    "If a magic item incorporates an item that has a purchase cost (such as a weapon or a suit of armor), you must also pay that entire cost or craft that item using the rules in “Equipment.” For example, to make _+1 Armor_ (Plate Armor), you must pay 3,500 GP or pay 2,000 GP and craft the armor."
+  ],
+  "tables": [
+   {
+    "title": "Magic Item Crafting Time and Cost",
+    "columns": [],
+    "rows": [
+     [
+      "**Item Rarity**",
+      "**Time***",
+      "**Cost***"
+     ],
+     [
+      "Common",
+      "5 days",
+      "50 GP"
+     ],
+     [
+      "Uncommon",
+      "10 days",
+      "200 GP"
+     ],
+     [
+      "Rare",
+      "50 days",
+      "2,000 GP"
+     ],
+     [
+      "Very Rare",
+      "125 days",
+      "20,000 GP"
+     ],
+     [
+      "Legendary",
+      "250 days",
+      "100,000 GP *The time and cost are halved for a consumable item other than a _Spell Scroll_, whose crafting time and cost are given in “Equipment.”"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -2458,6 +7145,151 @@
    "• Suppress one or more of its activated properties.",
    "• Attempt to take control of its bearer, whereupon the bearer makes a Charisma saving throw (DC 12 plus the item’s Charisma modifier). On a failed save, the bearer has the Charmed condition for 1d12 hours. While Charmed in this way, the bearer must try to follow the item’s commands.",
    "If the bearer takes damage, it repeats the save, ending the effect on a success. Whether or not the attempt to control its bearer succeeds, the item can’t use this power again until the next dawn."
+  ],
+  "tables": [
+   {
+    "title": "Sentient Item’s Alignment",
+    "columns": [
+     "1d100",
+     "Alignment",
+     "1d100",
+     "Alignment"
+    ],
+    "rows": [
+     [
+      "01–15",
+      "Lawful Good",
+      "74–85",
+      "Chaotic Neutral"
+     ],
+     [
+      "16–35",
+      "Neutral Good",
+      "86–89",
+      "Lawful Evil"
+     ],
+     [
+      "36–50",
+      "Chaotic Good",
+      "90–96",
+      "Neutral Evil"
+     ],
+     [
+      "51–63",
+      "Lawful Neutral",
+      "97–00",
+      "Chaotic Evil"
+     ],
+     [
+      "64–73",
+      "Neutral"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [
+     "1d10",
+     "Communication"
+    ],
+    "rows": [
+     [
+      "1–6",
+      "The item communicates by transmitting emotion to the creature carrying or wielding it."
+     ],
+     [
+      "7–9",
+      "The item speaks one or more languages."
+     ],
+     [
+      "10",
+      "The item speaks one or more languages. In addition, the item can communicate telepathically with any creature that carries or wields it."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [
+     "1d4",
+     "Senses"
+    ],
+    "rows": [
+     [
+      "1",
+      "Hearing and standard vision out to 30 feet"
+     ],
+     [
+      "2",
+      "Hearing and standard vision out to 60 feet"
+     ],
+     [
+      "3",
+      "Hearing and standard vision out to 120 feet"
+     ],
+     [
+      "4",
+      "Hearing and Darkvision out to 120 feet"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [
+     "1d10",
+     "Special Purpose"
+    ],
+    "rows": [
+     [
+      "1",
+      "**Aligned.** The item seeks to defeat or destroy those of a diametrically opposed alignment. Such an item is never Neutral."
+     ],
+     [
+      "2",
+      "**Bane.** The item seeks to thwart or destroy creatures of a particular type, such as Constructs, Fiends, or Undead."
+     ],
+     [
+      "3",
+      "**Creator Seeker.** The item seeks its creator and wants to understand why it was created."
+     ],
+     [
+      "4",
+      "**Destiny Seeker.** The item believes it and its bearer have key roles to play in future events."
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [
+     "1d10",
+     "Special Purpose"
+    ],
+    "rows": [
+     [
+      "5",
+      "**Destroyer.** The item craves destruction and goads its user to fight arbitrarily."
+     ],
+     [
+      "6",
+      "**Glory Seeker.** The item seeks renown as the greatest magic item in the world by winning fame or notoriety for its user."
+     ],
+     [
+      "7",
+      "**Lore Seeker.** The item craves knowledge or is determined to solve a mystery, learn a secret, or unravel a cryptic prophecy."
+     ],
+     [
+      "8",
+      "**Protector.** The item seeks to defend a particular kind of creature, such as elves or werewolves."
+     ],
+     [
+      "9",
+      "**Soulmate Seeker.** The item seeks another sentient magic item, perhaps one that is similar to itself."
+     ],
+     [
+      "10",
+      "**Templar.** The item seeks to defend the servants and interests of a particular deity."
+     ]
+    ]
+   }
   ]
  },
  {
@@ -2560,6 +7392,48 @@
    "A monster’s size typically determines the die used to calculate its Hit Points, as shown in the Hit Dice by Size table.",
    "A monster’s Constitution modifier is multiplied by the number of Hit Dice it possesses, and the result is added to its Hit Points. For example, if a monster has a Constitution of 12 (+1 modifier) and 2d8 Hit Dice, it has 2d8 + 2 Hit Points (average 11).",
    "For more on Hit Points, see “Playing the Game_.”_"
+  ],
+  "tables": [
+   {
+    "title": "Hit Dice by Size",
+    "columns": [
+     "Monster Size",
+     "Hit Die",
+     "Average HP per Die"
+    ],
+    "rows": [
+     [
+      "Tiny",
+      "d4",
+      "2½"
+     ],
+     [
+      "Small",
+      "d6",
+      "3½"
+     ],
+     [
+      "Medium",
+      "d8",
+      "4½"
+     ],
+     [
+      "Large",
+      "d10",
+      "5½"
+     ],
+     [
+      "Huge",
+      "d12",
+      "6½"
+     ],
+     [
+      "Gargantuan",
+      "d20",
+      "10½"
+     ]
+    ]
+   }
   ]
  },
  {
@@ -2604,6 +7478,13 @@
    "it use Multiattack on any of its turns in which it’s not using one of its more powerful abilities.",
    "**Bonus Actions, Reactions, Legendary Actions.** If",
    "the monster has Bonus Actions, Reactions, or Legendary Actions in its stat block, make sure it uses them as often as it can."
+  ],
+  "tables": [
+   {
+    "title": "Running a MonsteR",
+    "columns": [],
+    "rows": []
+   }
   ]
  },
  {
@@ -2658,6 +7539,167 @@
    "***Experience Points.*** The number of Experience Points (XP) a monster is worth is based on its CR, as detailed in the Experience Points by Challenge Rating table. XP is awarded for defeating the monster in combat or otherwise neutralizing it.",
    "Unless a rule says otherwise, a monster summoned by a spell or another magical ability is worth the XP noted in its stat block.",
    "***Proficiency Bonus.*** A monster’s Proficiency Bonus (PB) is determined by its CR, as shown in the Proficiency Bonus by Challenge Rating table, and is reflected in saving throws, skills, and other statistics where the monster’s exceptional aptitude is a factor."
+  ],
+  "tables": [
+   {
+    "title": "Experience Points by Challenge Rating",
+    "columns": [
+     "CR",
+     "XP",
+     "CR",
+     "XP"
+    ],
+    "rows": [
+     [
+      "0",
+      "0 or 10",
+      "14",
+      "11,500"
+     ],
+     [
+      "1/8",
+      "25",
+      "15",
+      "13,000"
+     ],
+     [
+      "1/4",
+      "50",
+      "16",
+      "15,000"
+     ],
+     [
+      "1/2",
+      "100",
+      "17",
+      "18,000"
+     ],
+     [
+      "1",
+      "200",
+      "18",
+      "20,000"
+     ],
+     [
+      "2",
+      "450",
+      "19",
+      "22,000"
+     ],
+     [
+      "3",
+      "700",
+      "20",
+      "25,000"
+     ],
+     [
+      "4",
+      "1,100",
+      "21",
+      "33,000"
+     ],
+     [
+      "5",
+      "1,800",
+      "22",
+      "41,000"
+     ],
+     [
+      "6",
+      "2,300",
+      "23",
+      "50,000"
+     ],
+     [
+      "7",
+      "2,900",
+      "24",
+      "62,000"
+     ],
+     [
+      "8",
+      "3,900",
+      "25",
+      "75,000"
+     ],
+     [
+      "9",
+      "5,000",
+      "26",
+      "90,000"
+     ],
+     [
+      "10",
+      "5,900",
+      "27",
+      "105,000"
+     ]
+    ]
+   },
+   {
+    "title": "",
+    "columns": [
+     "CR",
+     "XP",
+     "CR",
+     "XP"
+    ],
+    "rows": [
+     [
+      "11",
+      "7,200",
+      "28",
+      "120,000"
+     ],
+     [
+      "12",
+      "8,400",
+      "29",
+      "135,000"
+     ],
+     [
+      "13",
+      "10,000",
+      "30",
+      "155,000"
+     ]
+    ]
+   },
+   {
+    "title": "Proficiency Bonus by Challenge Rating",
+    "columns": [
+     "CR",
+     "PB",
+     "CR",
+     "PB"
+    ],
+    "rows": [
+     [
+      "0–4",
+      "+2",
+      "17–20",
+      "+6"
+     ],
+     [
+      "5–8",
+      "+3",
+      "21–24",
+      "+7"
+     ],
+     [
+      "9–12",
+      "+4",
+      "25–28",
+      "+8"
+     ],
+     [
+      "13–16",
+      "+5",
+      "29–30",
+      "+9"
+     ]
+    ]
+   }
   ]
  },
  {

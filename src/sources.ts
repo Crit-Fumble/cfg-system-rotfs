@@ -67,8 +67,14 @@ export type FeatData = Entry & {
 /** A definition of the Rules Glossary, with the tag its title gives it: "Condition", "Action", "Hazard", "Area of Effect", "Attitude". */
 export type GlossaryData = Entry & { tag: string | null }
 
-/** A section of a chapter of rules, or a part of one ("Combat: Mounted Combat"), and the chapter it is in. */
-export type RulesSectionData = Entry & { chapter: string }
+/** A table as the SRD prints it: its title, its columns' headings, and its rows of cells as printed. */
+export type TableData = { title: string; columns: string[]; rows: string[][] }
+
+/**
+ * A section of a chapter of rules, or a part of one ("Combat: Mounted Combat"), the chapter it is in, and the tables printed in
+ * it (the Spellcasting Services and Hirelings prices among them).
+ */
+export type RulesSectionData = Entry & { chapter: string; tables?: TableData[] }
 
 /** A class's subclass, with the class it belongs to and its features by level. */
 export type SubclassData = Entry & { class: string; features: { level: number; name: string; text: string[] }[] }
