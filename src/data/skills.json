@@ -1,0 +1,164 @@
+[
+ {
+  "id": "acrobatics",
+  "name": "Acrobatics",
+  "ability": "Dexterity",
+  "text": [
+   "Stay on your feet in a tricky situation, or perform an acrobatic stunt."
+  ],
+  "page": 9
+ },
+ {
+  "id": "animal-handling",
+  "name": "Animal Handling",
+  "ability": "Wisdom",
+  "text": [
+   "Calm or train an animal, or get an animal to behave in a certain way."
+  ],
+  "page": 9
+ },
+ {
+  "id": "arcana",
+  "name": "Arcana",
+  "ability": "Intelligence",
+  "text": [
+   "Recall lore about spells, magic items, and the planes of existence."
+  ],
+  "page": 9
+ },
+ {
+  "id": "athletics",
+  "name": "Athletics",
+  "ability": "Strength",
+  "text": [
+   "Jump farther than normal, stay afloat in rough water, or break something."
+  ],
+  "page": 9
+ },
+ {
+  "id": "deception",
+  "name": "Deception",
+  "ability": "Charisma",
+  "text": [
+   "Tell a convincing lie, or wear a disguise convincingly."
+  ],
+  "page": 9
+ },
+ {
+  "id": "history",
+  "name": "History",
+  "ability": "Intelligence",
+  "text": [
+   "Recall lore about historical events, people, nations, and cultures."
+  ],
+  "page": 9
+ },
+ {
+  "id": "insight",
+  "name": "Insight",
+  "ability": "Wisdom",
+  "text": [
+   "Discern a person’s mood and intentions."
+  ],
+  "page": 9
+ },
+ {
+  "id": "intimidation",
+  "name": "Intimidation",
+  "ability": "Charisma",
+  "text": [
+   "Awe or threaten someone into doing what you want."
+  ],
+  "page": 9
+ },
+ {
+  "id": "investigation",
+  "name": "Investigation",
+  "ability": "Intelligence",
+  "text": [
+   "Find obscure information in books, or deduce how something works."
+  ],
+  "page": 9
+ },
+ {
+  "id": "medicine",
+  "name": "Medicine",
+  "ability": "Wisdom",
+  "text": [
+   "Diagnose an illness, or determine what killed the recently slain."
+  ],
+  "page": 9
+ },
+ {
+  "id": "nature",
+  "name": "Nature",
+  "ability": "Intelligence",
+  "text": [
+   "Recall lore about terrain, plants, animals, and weather."
+  ],
+  "page": 9
+ },
+ {
+  "id": "perception",
+  "name": "Perception",
+  "ability": "Wisdom",
+  "text": [
+   "Using a combination of senses, notice something that’s easy to miss."
+  ],
+  "page": 9
+ },
+ {
+  "id": "performance",
+  "name": "Performance",
+  "ability": "Charisma",
+  "text": [
+   "Act, tell a story, perform music, or dance."
+  ],
+  "page": 9
+ },
+ {
+  "id": "persuasion",
+  "name": "Persuasion",
+  "ability": "Charisma",
+  "text": [
+   "Honestly and graciously convince someone of something."
+  ],
+  "page": 9
+ },
+ {
+  "id": "religion",
+  "name": "Religion",
+  "ability": "Intelligence",
+  "text": [
+   "Recall lore about gods, religious rituals, and holy symbols."
+  ],
+  "page": 9
+ },
+ {
+  "id": "sleight-of-hand",
+  "name": "Sleight of Hand",
+  "ability": "Dexterity",
+  "text": [
+   "Pick a pocket, conceal a handheld object, or perform legerdemain."
+  ],
+  "page": 9
+ },
+ {
+  "id": "stealth",
+  "name": "Stealth",
+  "ability": "Dexterity",
+  "text": [
+   "Escape notice by moving quietly and hiding behind things."
+  ],
+  "page": 9
+ },
+ {
+  "id": "survival",
+  "name": "Survival",
+  "ability": "Wisdom",
+  "text": [
+   "Follow tracks, forage, find a trail, or avoid natural hazards."
+  ],
+  "page": 9
+ }
+]

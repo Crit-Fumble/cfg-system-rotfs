@@ -1,0 +1,27 @@
+[
+  {
+    "why": "The heading's small capitals read as capitals in the PDF's text.",
+    "find": "## [12] Acid SplASh",
+    "replace": "## [12] Acid Splash"
+  },
+  {
+    "why": "The Rare Languages table's last row has one name, printed alone on its line, which reads as prose after the table.",
+    "find": "  Druidic | Undercommon\n  Infernal\n",
+    "replace": "  Druidic | Undercommon\n  Infernal | —\n"
+  },
+  {
+    "why": "The Young White Dragon's Intelligence saving throw lost its minus sign in the PDF's text: it is its modifier, −2.",
+    "find": "**Int** | 6 | −2 | 2 | **WIS** 11 +0 +3",
+    "replace": "**Int** | 6 | −2 | −2 | **WIS** 11 +0 +3"
+  },
+  {
+    "why": "Sneak Attack's first paragraph runs on after the Rogue Features table, which the PDF's text puts in its middle: its end goes back to its start.",
+    "find": "1d6 damage to one creature you hit with an attack\n=== page 62\n",
+    "replace": "1d6 damage to one creature you hit with an attack\nroll if you have Advantage on the roll and the attack\nuses a Finesse or a Ranged weapon. The extra dam-\nage’s type is the same as the weapon’s type.\n=== page 62\n"
+  },
+  {
+    "why": "The end of Sneak Attack's first paragraph, moved before the Rogue Features table by the fix above.",
+    "find": "  20 | +6 | Stroke of Luck\nroll if you have Advantage on the roll and the attack\nuses a Finesse or a Ranged weapon. The extra dam-\nage’s type is the same as the weapon’s type.\n",
+    "replace": "  20 | +6 | Stroke of Luck\n"
+  }
+]

@@ -1,0 +1,280 @@
+[
+ {
+  "id": "acolyte",
+  "name": "Acolyte",
+  "page": 83,
+  "text": [
+   "**Ability Scores:** Intelligence, Wisdom, Charisma",
+   "**Feat:** Magic Initiate (Cleric) (see “Feats”)",
+   "**Skill Proficiencies:** Insight and Religion",
+   "**Tool Proficiency:** Calligrapher’s Supplies",
+   "**Equipment:** _Choose A or B:_ (A) Calligrapher’s Supplies, Book (prayers), Holy Symbol, Parchment (10 sheets), Robe, 8 GP; or (B) 50 GP"
+  ],
+  "abilities": [
+   "Intelligence",
+   "Wisdom",
+   "Charisma"
+  ],
+  "feat": {
+   "name": "Magic Initiate",
+   "option": "Cleric"
+  },
+  "skills": [
+   "Insight",
+   "Religion"
+  ],
+  "tool": {
+   "name": "Calligrapher’s Supplies",
+   "choose": false
+  },
+  "equipment": [
+   {
+    "label": "A",
+    "items": [
+     {
+      "count": 1,
+      "name": "Calligrapher’s Supplies",
+      "note": null
+     },
+     {
+      "count": 1,
+      "name": "Book",
+      "note": "prayers"
+     },
+     {
+      "count": 1,
+      "name": "Holy Symbol",
+      "note": null
+     },
+     {
+      "count": 1,
+      "name": "Parchment",
+      "note": "10 sheets"
+     },
+     {
+      "count": 1,
+      "name": "Robe",
+      "note": null
+     }
+    ],
+    "gp": 8
+   },
+   {
+    "label": "B",
+    "items": [],
+    "gp": 50
+   }
+  ]
+ },
+ {
+  "id": "criminal",
+  "name": "Criminal",
+  "page": 83,
+  "text": [
+   "**Ability Scores:** Dexterity, Constitution, Intelligence",
+   "**Feat:** Alert (see “Feats”)",
+   "**Skill Proficiencies:** Sleight of Hand and Stealth",
+   "**Tool Proficiency:** Thieves’ Tools",
+   "**Equipment:** _Choose A or B:_ (A) 2 Daggers, Thieves’ Tools, Crowbar, 2 Pouches, Traveler’s Clothes, 16 GP; or (B) 50 GP"
+  ],
+  "abilities": [
+   "Dexterity",
+   "Constitution",
+   "Intelligence"
+  ],
+  "feat": {
+   "name": "Alert",
+   "option": null
+  },
+  "skills": [
+   "Sleight of Hand",
+   "Stealth"
+  ],
+  "tool": {
+   "name": "Thieves’ Tools",
+   "choose": false
+  },
+  "equipment": [
+   {
+    "label": "A",
+    "items": [
+     {
+      "count": 2,
+      "name": "Daggers",
+      "note": null
+     },
+     {
+      "count": 1,
+      "name": "Thieves’ Tools",
+      "note": null
+     },
+     {
+      "count": 1,
+      "name": "Crowbar",
+      "note": null
+     },
+     {
+      "count": 2,
+      "name": "Pouches",
+      "note": null
+     },
+     {
+      "count": 1,
+      "name": "Traveler’s Clothes",
+      "note": null
+     }
+    ],
+    "gp": 16
+   },
+   {
+    "label": "B",
+    "items": [],
+    "gp": 50
+   }
+  ]
+ },
+ {
+  "id": "sage",
+  "name": "Sage",
+  "page": 83,
+  "text": [
+   "**Ability Scores:** Constitution, Intelligence, Wisdom",
+   "**Feat:** Magic Initiate (Wizard) (see “Feats”)",
+   "**Skill Proficiencies:** Arcana and History",
+   "**Tool Proficiency:** Calligrapher’s Supplies",
+   "**Equipment:** _Choose A or B:_ (A) Quarterstaff, Calligrapher’s Supplies, Book (history), Parchment (8 sheets), Robe, 8 GP; or (B) 50 GP"
+  ],
+  "abilities": [
+   "Constitution",
+   "Intelligence",
+   "Wisdom"
+  ],
+  "feat": {
+   "name": "Magic Initiate",
+   "option": "Wizard"
+  },
+  "skills": [
+   "Arcana",
+   "History"
+  ],
+  "tool": {
+   "name": "Calligrapher’s Supplies",
+   "choose": false
+  },
+  "equipment": [
+   {
+    "label": "A",
+    "items": [
+     {
+      "count": 1,
+      "name": "Quarterstaff",
+      "note": null
+     },
+     {
+      "count": 1,
+      "name": "Calligrapher’s Supplies",
+      "note": null
+     },
+     {
+      "count": 1,
+      "name": "Book",
+      "note": "history"
+     },
+     {
+      "count": 1,
+      "name": "Parchment",
+      "note": "8 sheets"
+     },
+     {
+      "count": 1,
+      "name": "Robe",
+      "note": null
+     }
+    ],
+    "gp": 8
+   },
+   {
+    "label": "B",
+    "items": [],
+    "gp": 50
+   }
+  ]
+ },
+ {
+  "id": "soldier",
+  "name": "Soldier",
+  "page": 83,
+  "text": [
+   "**Ability Scores:** Strength, Dexterity, Constitution",
+   "**Feat:** Savage Attacker (see “Feats”)",
+   "**Skill Proficiencies:** Athletics and Intimidation",
+   "**Tool Proficiency:** _Choose one kind of Gaming Set_ (see “Equipment”)",
+   "**Equipment:** _Choose A or B:_ (A) Spear, Shortbow, 20 Arrows, Gaming Set (same as above), Healer’s Kit, Quiver, Traveler’s Clothes, 14 GP; or (B) 50 GP"
+  ],
+  "abilities": [
+   "Strength",
+   "Dexterity",
+   "Constitution"
+  ],
+  "feat": {
+   "name": "Savage Attacker",
+   "option": null
+  },
+  "skills": [
+   "Athletics",
+   "Intimidation"
+  ],
+  "tool": {
+   "name": "Gaming Set",
+   "choose": true
+  },
+  "equipment": [
+   {
+    "label": "A",
+    "items": [
+     {
+      "count": 1,
+      "name": "Spear",
+      "note": null
+     },
+     {
+      "count": 1,
+      "name": "Shortbow",
+      "note": null
+     },
+     {
+      "count": 20,
+      "name": "Arrows",
+      "note": null
+     },
+     {
+      "count": 1,
+      "name": "Gaming Set",
+      "note": "same as above"
+     },
+     {
+      "count": 1,
+      "name": "Healer’s Kit",
+      "note": null
+     },
+     {
+      "count": 1,
+      "name": "Quiver",
+      "note": null
+     },
+     {
+      "count": 1,
+      "name": "Traveler’s Clothes",
+      "note": null
+     }
+    ],
+    "gp": 14
+   },
+   {
+    "label": "B",
+    "items": [],
+    "gp": 50
+   }
+  ]
+ }
+]

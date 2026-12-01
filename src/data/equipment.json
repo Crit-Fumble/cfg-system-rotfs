@@ -1,0 +1,1872 @@
+{
+ "weapons": [
+  {
+   "id": "club",
+   "name": "Club",
+   "category": "Simple",
+   "kind": "Melee",
+   "damage": "1d4",
+   "damageType": "Bludgeoning",
+   "properties": [
+    "Light"
+   ],
+   "mastery": "Slow",
+   "weight": "2 lb.",
+   "cost": "1 SP",
+   "page": 91
+  },
+  {
+   "id": "dagger",
+   "name": "Dagger",
+   "category": "Simple",
+   "kind": "Melee",
+   "damage": "1d4",
+   "damageType": "Piercing",
+   "properties": [
+    "Finesse",
+    "Light",
+    "Thrown (Range 20/60)"
+   ],
+   "mastery": "Nick",
+   "weight": "1 lb.",
+   "cost": "2 GP",
+   "page": 91
+  },
+  {
+   "id": "greatclub",
+   "name": "Greatclub",
+   "category": "Simple",
+   "kind": "Melee",
+   "damage": "1d8",
+   "damageType": "Bludgeoning",
+   "properties": [
+    "Two-Handed"
+   ],
+   "mastery": "Push",
+   "weight": "10 lb.",
+   "cost": "2 SP",
+   "page": 91
+  },
+  {
+   "id": "handaxe",
+   "name": "Handaxe",
+   "category": "Simple",
+   "kind": "Melee",
+   "damage": "1d6",
+   "damageType": "Slashing",
+   "properties": [
+    "Light",
+    "Thrown (Range 20/60)"
+   ],
+   "mastery": "Vex",
+   "weight": "2 lb.",
+   "cost": "5 GP",
+   "page": 91
+  },
+  {
+   "id": "javelin",
+   "name": "Javelin",
+   "category": "Simple",
+   "kind": "Melee",
+   "damage": "1d6",
+   "damageType": "Piercing",
+   "properties": [
+    "Thrown (Range 30/120)"
+   ],
+   "mastery": "Slow",
+   "weight": "2 lb.",
+   "cost": "5 SP",
+   "page": 91
+  },
+  {
+   "id": "light-hammer",
+   "name": "Light Hammer",
+   "category": "Simple",
+   "kind": "Melee",
+   "damage": "1d4",
+   "damageType": "Bludgeoning",
+   "properties": [
+    "Light",
+    "Thrown (Range 20/60)"
+   ],
+   "mastery": "Nick",
+   "weight": "2 lb.",
+   "cost": "2 GP",
+   "page": 91
+  },
+  {
+   "id": "mace",
+   "name": "Mace",
+   "category": "Simple",
+   "kind": "Melee",
+   "damage": "1d6",
+   "damageType": "Bludgeoning",
+   "properties": [],
+   "mastery": "Sap",
+   "weight": "4 lb.",
+   "cost": "5 GP",
+   "page": 91
+  },
+  {
+   "id": "quarterstaff",
+   "name": "Quarterstaff",
+   "category": "Simple",
+   "kind": "Melee",
+   "damage": "1d6",
+   "damageType": "Bludgeoning",
+   "properties": [
+    "Versatile (1d8)"
+   ],
+   "mastery": "Topple",
+   "weight": "4 lb.",
+   "cost": "2 SP",
+   "page": 91
+  },
+  {
+   "id": "sickle",
+   "name": "Sickle",
+   "category": "Simple",
+   "kind": "Melee",
+   "damage": "1d4",
+   "damageType": "Slashing",
+   "properties": [
+    "Light"
+   ],
+   "mastery": "Nick",
+   "weight": "2 lb.",
+   "cost": "1 GP",
+   "page": 91
+  },
+  {
+   "id": "spear",
+   "name": "Spear",
+   "category": "Simple",
+   "kind": "Melee",
+   "damage": "1d6",
+   "damageType": "Piercing",
+   "properties": [
+    "Thrown (Range 20/60)",
+    "Versatile (1d8)"
+   ],
+   "mastery": "Sap",
+   "weight": "3 lb.",
+   "cost": "1 GP",
+   "page": 91
+  },
+  {
+   "id": "dart",
+   "name": "Dart",
+   "category": "Simple",
+   "kind": "Ranged",
+   "damage": "1d4",
+   "damageType": "Piercing",
+   "properties": [
+    "Finesse",
+    "Thrown (Range 20/60)"
+   ],
+   "mastery": "Vex",
+   "weight": "1/4 lb.",
+   "cost": "5 CP",
+   "page": 91
+  },
+  {
+   "id": "light-crossbow",
+   "name": "Light Crossbow",
+   "category": "Simple",
+   "kind": "Ranged",
+   "damage": "1d8",
+   "damageType": "Piercing",
+   "properties": [
+    "Ammunition (Range 80/320; Bolt)",
+    "Loading",
+    "Two-Handed"
+   ],
+   "mastery": "Slow",
+   "weight": "5 lb.",
+   "cost": "25 GP",
+   "page": 91
+  },
+  {
+   "id": "shortbow",
+   "name": "Shortbow",
+   "category": "Simple",
+   "kind": "Ranged",
+   "damage": "1d6",
+   "damageType": "Piercing",
+   "properties": [
+    "Ammunition (Range 80/320; Arrow)",
+    "Two-Handed"
+   ],
+   "mastery": "Vex",
+   "weight": "2 lb.",
+   "cost": "25 GP",
+   "page": 91
+  },
+  {
+   "id": "sling",
+   "name": "Sling",
+   "category": "Simple",
+   "kind": "Ranged",
+   "damage": "1d4",
+   "damageType": "Bludgeoning",
+   "properties": [
+    "Ammunition (Range 30/120; Bullet)"
+   ],
+   "mastery": "Slow",
+   "weight": "—",
+   "cost": "1 SP",
+   "page": 91
+  },
+  {
+   "id": "battleaxe",
+   "name": "Battleaxe",
+   "category": "Martial",
+   "kind": "Melee",
+   "damage": "1d8",
+   "damageType": "Slashing",
+   "properties": [
+    "Versatile (1d10)"
+   ],
+   "mastery": "Topple",
+   "weight": "4 lb.",
+   "cost": "10 GP",
+   "page": 91
+  },
+  {
+   "id": "flail",
+   "name": "Flail",
+   "category": "Martial",
+   "kind": "Melee",
+   "damage": "1d8",
+   "damageType": "Bludgeoning",
+   "properties": [],
+   "mastery": "Sap",
+   "weight": "2 lb.",
+   "cost": "10 GP",
+   "page": 91
+  },
+  {
+   "id": "glaive",
+   "name": "Glaive",
+   "category": "Martial",
+   "kind": "Melee",
+   "damage": "1d10",
+   "damageType": "Slashing",
+   "properties": [
+    "Heavy",
+    "Reach",
+    "Two-Handed"
+   ],
+   "mastery": "Graze",
+   "weight": "6 lb.",
+   "cost": "20 GP",
+   "page": 91
+  },
+  {
+   "id": "greataxe",
+   "name": "Greataxe",
+   "category": "Martial",
+   "kind": "Melee",
+   "damage": "1d12",
+   "damageType": "Slashing",
+   "properties": [
+    "Heavy",
+    "Two-Handed"
+   ],
+   "mastery": "Cleave",
+   "weight": "7 lb.",
+   "cost": "30 GP",
+   "page": 91
+  },
+  {
+   "id": "greatsword",
+   "name": "Greatsword",
+   "category": "Martial",
+   "kind": "Melee",
+   "damage": "2d6",
+   "damageType": "Slashing",
+   "properties": [
+    "Heavy",
+    "Two-Handed"
+   ],
+   "mastery": "Graze",
+   "weight": "6 lb.",
+   "cost": "50 GP",
+   "page": 91
+  },
+  {
+   "id": "halberd",
+   "name": "Halberd",
+   "category": "Martial",
+   "kind": "Melee",
+   "damage": "1d10",
+   "damageType": "Slashing",
+   "properties": [
+    "Heavy",
+    "Reach",
+    "Two-Handed"
+   ],
+   "mastery": "Cleave",
+   "weight": "6 lb.",
+   "cost": "20 GP",
+   "page": 91
+  },
+  {
+   "id": "lance",
+   "name": "Lance",
+   "category": "Martial",
+   "kind": "Melee",
+   "damage": "1d10",
+   "damageType": "Piercing",
+   "properties": [
+    "Heavy",
+    "Reach",
+    "Two-Handed (unless mounted)"
+   ],
+   "mastery": "Topple",
+   "weight": "6 lb.",
+   "cost": "10 GP",
+   "page": 91
+  },
+  {
+   "id": "longsword",
+   "name": "Longsword",
+   "category": "Martial",
+   "kind": "Melee",
+   "damage": "1d8",
+   "damageType": "Slashing",
+   "properties": [
+    "Versatile (1d10)"
+   ],
+   "mastery": "Sap",
+   "weight": "3 lb.",
+   "cost": "15 GP",
+   "page": 91
+  },
+  {
+   "id": "maul",
+   "name": "Maul",
+   "category": "Martial",
+   "kind": "Melee",
+   "damage": "2d6",
+   "damageType": "Bludgeoning",
+   "properties": [
+    "Heavy",
+    "Two-Handed"
+   ],
+   "mastery": "Topple",
+   "weight": "10 lb.",
+   "cost": "10 GP",
+   "page": 91
+  },
+  {
+   "id": "morningstar",
+   "name": "Morningstar",
+   "category": "Martial",
+   "kind": "Melee",
+   "damage": "1d8",
+   "damageType": "Piercing",
+   "properties": [],
+   "mastery": "Sap",
+   "weight": "4 lb.",
+   "cost": "15 GP",
+   "page": 91
+  },
+  {
+   "id": "pike",
+   "name": "Pike",
+   "category": "Martial",
+   "kind": "Melee",
+   "damage": "1d10",
+   "damageType": "Piercing",
+   "properties": [
+    "Heavy",
+    "Reach",
+    "Two-Handed"
+   ],
+   "mastery": "Push",
+   "weight": "18 lb.",
+   "cost": "5 GP",
+   "page": 91
+  },
+  {
+   "id": "rapier",
+   "name": "Rapier",
+   "category": "Martial",
+   "kind": "Melee",
+   "damage": "1d8",
+   "damageType": "Piercing",
+   "properties": [
+    "Finesse"
+   ],
+   "mastery": "Vex",
+   "weight": "2 lb.",
+   "cost": "25 GP",
+   "page": 91
+  },
+  {
+   "id": "scimitar",
+   "name": "Scimitar",
+   "category": "Martial",
+   "kind": "Melee",
+   "damage": "1d6",
+   "damageType": "Slashing",
+   "properties": [
+    "Finesse",
+    "Light"
+   ],
+   "mastery": "Nick",
+   "weight": "3 lb.",
+   "cost": "25 GP",
+   "page": 91
+  },
+  {
+   "id": "shortsword",
+   "name": "Shortsword",
+   "category": "Martial",
+   "kind": "Melee",
+   "damage": "1d6",
+   "damageType": "Piercing",
+   "properties": [
+    "Finesse",
+    "Light"
+   ],
+   "mastery": "Vex",
+   "weight": "2 lb.",
+   "cost": "10 GP",
+   "page": 91
+  },
+  {
+   "id": "trident",
+   "name": "Trident",
+   "category": "Martial",
+   "kind": "Melee",
+   "damage": "1d8",
+   "damageType": "Piercing",
+   "properties": [
+    "Thrown (Range 20/60)",
+    "Versatile (1d10)"
+   ],
+   "mastery": "Topple",
+   "weight": "4 lb.",
+   "cost": "5 GP",
+   "page": 91
+  },
+  {
+   "id": "warhammer",
+   "name": "Warhammer",
+   "category": "Martial",
+   "kind": "Melee",
+   "damage": "1d8",
+   "damageType": "Bludgeoning",
+   "properties": [
+    "Versatile (1d10)"
+   ],
+   "mastery": "Push",
+   "weight": "5 lb.",
+   "cost": "15 GP",
+   "page": 91
+  },
+  {
+   "id": "war-pick",
+   "name": "War Pick",
+   "category": "Martial",
+   "kind": "Melee",
+   "damage": "1d8",
+   "damageType": "Piercing",
+   "properties": [
+    "Versatile (1d10)"
+   ],
+   "mastery": "Sap",
+   "weight": "2 lb.",
+   "cost": "5 GP",
+   "page": 91
+  },
+  {
+   "id": "whip",
+   "name": "Whip",
+   "category": "Martial",
+   "kind": "Melee",
+   "damage": "1d4",
+   "damageType": "Slashing",
+   "properties": [
+    "Finesse",
+    "Reach"
+   ],
+   "mastery": "Slow",
+   "weight": "3 lb.",
+   "cost": "2 GP",
+   "page": 91
+  },
+  {
+   "id": "blowgun",
+   "name": "Blowgun",
+   "category": "Martial",
+   "kind": "Ranged",
+   "damage": "1",
+   "damageType": "Piercing",
+   "properties": [
+    "Ammunition (Range 25/100; Needle)",
+    "Loading"
+   ],
+   "mastery": "Vex",
+   "weight": "1 lb.",
+   "cost": "10 GP",
+   "page": 91
+  },
+  {
+   "id": "hand-crossbow",
+   "name": "Hand Crossbow",
+   "category": "Martial",
+   "kind": "Ranged",
+   "damage": "1d6",
+   "damageType": "Piercing",
+   "properties": [
+    "Ammunition (Range 30/120; Bolt)",
+    "Light",
+    "Loading"
+   ],
+   "mastery": "Vex",
+   "weight": "3 lb.",
+   "cost": "75 GP",
+   "page": 91
+  },
+  {
+   "id": "heavy-crossbow",
+   "name": "Heavy Crossbow",
+   "category": "Martial",
+   "kind": "Ranged",
+   "damage": "1d10",
+   "damageType": "Piercing",
+   "properties": [
+    "Ammunition (Range 100/400; Bolt)",
+    "Heavy",
+    "Loading",
+    "Two-Handed"
+   ],
+   "mastery": "Push",
+   "weight": "18 lb.",
+   "cost": "50 GP",
+   "page": 91
+  },
+  {
+   "id": "longbow",
+   "name": "Longbow",
+   "category": "Martial",
+   "kind": "Ranged",
+   "damage": "1d8",
+   "damageType": "Piercing",
+   "properties": [
+    "Ammunition (Range 150/600; Arrow)",
+    "Heavy",
+    "Two-Handed"
+   ],
+   "mastery": "Slow",
+   "weight": "2 lb.",
+   "cost": "50 GP",
+   "page": 91
+  },
+  {
+   "id": "musket",
+   "name": "Musket",
+   "category": "Martial",
+   "kind": "Ranged",
+   "damage": "1d12",
+   "damageType": "Piercing",
+   "properties": [
+    "Ammunition (Range 40/120; Bullet)",
+    "Loading",
+    "Two-Handed"
+   ],
+   "mastery": "Slow",
+   "weight": "10 lb.",
+   "cost": "500 GP",
+   "page": 91
+  },
+  {
+   "id": "pistol",
+   "name": "Pistol",
+   "category": "Martial",
+   "kind": "Ranged",
+   "damage": "1d10",
+   "damageType": "Piercing",
+   "properties": [
+    "Ammunition (Range 30/90; Bullet)",
+    "Loading"
+   ],
+   "mastery": "Vex",
+   "weight": "3 lb.",
+   "cost": "250 GP",
+   "page": 91
+  }
+ ],
+ "armor": [
+  {
+   "id": "padded-armor",
+   "name": "Padded Armor",
+   "category": "Light",
+   "armorClass": "11 + Dex modifier",
+   "strength": "—",
+   "stealth": "Disadvantage",
+   "weight": "8 lb.",
+   "cost": "5 GP",
+   "page": 92
+  },
+  {
+   "id": "leather-armor",
+   "name": "Leather Armor",
+   "category": "Light",
+   "armorClass": "11 + Dex modifier",
+   "strength": "—",
+   "stealth": "—",
+   "weight": "10 lb.",
+   "cost": "10 GP",
+   "page": 92
+  },
+  {
+   "id": "studded-leather-armor",
+   "name": "Studded Leather Armor",
+   "category": "Light",
+   "armorClass": "12 + Dex modifier",
+   "strength": "—",
+   "stealth": "—",
+   "weight": "13 lb.",
+   "cost": "45 GP",
+   "page": 92
+  },
+  {
+   "id": "hide-armor",
+   "name": "Hide Armor",
+   "category": "Medium",
+   "armorClass": "12 + Dex modifier (max 2)",
+   "strength": "—",
+   "stealth": "—",
+   "weight": "12 lb.",
+   "cost": "10 GP",
+   "page": 92
+  },
+  {
+   "id": "chain-shirt",
+   "name": "Chain Shirt",
+   "category": "Medium",
+   "armorClass": "13 + Dex modifier (max 2)",
+   "strength": "—",
+   "stealth": "—",
+   "weight": "20 lb.",
+   "cost": "50 GP",
+   "page": 92
+  },
+  {
+   "id": "scale-mail",
+   "name": "Scale Mail",
+   "category": "Medium",
+   "armorClass": "14 + Dex modifier (max 2)",
+   "strength": "—",
+   "stealth": "Disadvantage",
+   "weight": "45 lb.",
+   "cost": "50 GP",
+   "page": 92
+  },
+  {
+   "id": "breastplate",
+   "name": "Breastplate",
+   "category": "Medium",
+   "armorClass": "14 + Dex modifier (max 2)",
+   "strength": "—",
+   "stealth": "—",
+   "weight": "20 lb.",
+   "cost": "400 GP",
+   "page": 92
+  },
+  {
+   "id": "half-plate-armor",
+   "name": "Half Plate Armor",
+   "category": "Medium",
+   "armorClass": "15 + Dex modifier (max 2)",
+   "strength": "—",
+   "stealth": "Disadvantage",
+   "weight": "40 lb.",
+   "cost": "750 GP",
+   "page": 92
+  },
+  {
+   "id": "ring-mail",
+   "name": "Ring Mail",
+   "category": "Heavy",
+   "armorClass": "14",
+   "strength": "—",
+   "stealth": "Disadvantage",
+   "weight": "40 lb.",
+   "cost": "30 GP",
+   "page": 92
+  },
+  {
+   "id": "chain-mail",
+   "name": "Chain Mail",
+   "category": "Heavy",
+   "armorClass": "16",
+   "strength": "Str 13",
+   "stealth": "Disadvantage",
+   "weight": "55 lb.",
+   "cost": "75 GP",
+   "page": 92
+  },
+  {
+   "id": "splint-armor",
+   "name": "Splint Armor",
+   "category": "Heavy",
+   "armorClass": "17",
+   "strength": "Str 15",
+   "stealth": "Disadvantage",
+   "weight": "60 lb.",
+   "cost": "200 GP",
+   "page": 92
+  },
+  {
+   "id": "plate-armor",
+   "name": "Plate Armor",
+   "category": "Heavy",
+   "armorClass": "18",
+   "strength": "Str 15",
+   "stealth": "Disadvantage",
+   "weight": "65 lb.",
+   "cost": "1,500 GP",
+   "page": 92
+  },
+  {
+   "id": "shield",
+   "name": "Shield",
+   "category": "Shield",
+   "armorClass": "+2",
+   "strength": "—",
+   "stealth": "—",
+   "weight": "6 lb.",
+   "cost": "10 GP",
+   "page": 92
+  }
+ ],
+ "tools": [
+  {
+   "id": "alchemists-supplies",
+   "name": "Alchemist’s Supplies",
+   "cost": "50 GP",
+   "page": 93,
+   "ability": "Intelligence",
+   "weight": "8 lb.",
+   "text": [
+    "**Utilize:** Identify a substance (DC 15), or start a fire (DC 15)",
+    "**Craft:** Acid, Alchemist’s Fire, Component Pouch, Oil, Paper, Perfume"
+   ]
+  },
+  {
+   "id": "brewers-supplies",
+   "name": "Brewer’s Supplies",
+   "cost": "20 GP",
+   "page": 93,
+   "ability": "Intelligence",
+   "weight": "9 lb.",
+   "text": [
+    "**Utilize:** Detect poisoned drink (DC 15), or identify alcohol (DC 10)",
+    "**Craft:** Antitoxin"
+   ]
+  },
+  {
+   "id": "calligraphers-supplies",
+   "name": "Calligrapher’s Supplies",
+   "cost": "10 GP",
+   "page": 93,
+   "ability": "Dexterity",
+   "weight": "5 lb.",
+   "text": [
+    "**Utilize:** Write text with impressive flourishes that guard against forgery (DC 15)",
+    "**Craft:** Ink, _Spell Scroll_"
+   ]
+  },
+  {
+   "id": "carpenters-tools",
+   "name": "Carpenter’s Tools",
+   "cost": "8 GP",
+   "page": 93,
+   "ability": "Strength",
+   "weight": "6 lb.",
+   "text": [
+    "**Utilize:** Seal or pry open a door or container (DC 20)",
+    "**Craft:** Club, Greatclub, Quarterstaff, Barrel, Chest, Ladder, Pole, Portable Ram, Torch"
+   ]
+  },
+  {
+   "id": "cartographers-tools",
+   "name": "Cartographer’s Tools",
+   "cost": "15 GP",
+   "page": 93,
+   "ability": "Wisdom",
+   "weight": "6 lb.",
+   "text": [
+    "**Utilize:** Draft a map of a small area (DC 15)",
+    "**Craft:** Map"
+   ]
+  },
+  {
+   "id": "cobblers-tools",
+   "name": "Cobbler’s Tools",
+   "cost": "5 GP",
+   "page": 93,
+   "ability": "Dexterity",
+   "weight": "5 lb.",
+   "text": [
+    "**Utilize:** Modify footwear to give Advantage on the wearer’s next Dexterity (Acrobatics) check (DC 10)",
+    "**Craft:** Climber’s Kit"
+   ]
+  },
+  {
+   "id": "cooks-utensils",
+   "name": "Cook’s Utensils",
+   "cost": "1 GP",
+   "page": 93,
+   "ability": "Wisdom",
+   "weight": "8 lb.",
+   "text": [
+    "**Utilize:** Improve food’s flavor (DC 10), or detect spoiled or poisoned food (DC 15)",
+    "**Craft:** Rations"
+   ]
+  },
+  {
+   "id": "glassblowers-tools",
+   "name": "Glassblower’s Tools",
+   "cost": "30 GP",
+   "page": 93,
+   "ability": "Intelligence",
+   "weight": "5 lb.",
+   "text": [
+    "**Utilize:** Discern what a glass object held in the past 24 hours (DC 15)",
+    "**Craft:** Glass Bottle, Magnifying Glass, Spyglass, Vial"
+   ]
+  },
+  {
+   "id": "jewelers-tools",
+   "name": "Jeweler’s Tools",
+   "cost": "25 GP",
+   "page": 93,
+   "ability": "Intelligence",
+   "weight": "2 lb.",
+   "text": [
+    "**Utilize:** Discern a gem’s value (DC 15)",
+    "**Craft:** Arcane Focus, Holy Symbol"
+   ]
+  },
+  {
+   "id": "leatherworkers-tools",
+   "name": "Leatherworker’s Tools",
+   "cost": "5 GP",
+   "page": 93,
+   "ability": "Dexterity",
+   "weight": "5 lb.",
+   "text": [
+    "**Utilize:** Add a design to a leather item (DC 10)",
+    "**Craft:** Sling, Whip, Hide Armor, Leather Armor, Studded Leather Armor, Backpack, Crossbow Bolt Case, Map or Scroll Case, Parchment, Pouch, Quiver, Waterskin"
+   ]
+  },
+  {
+   "id": "masons-tools",
+   "name": "Mason’s Tools",
+   "cost": "10 GP",
+   "page": 93,
+   "ability": "Strength",
+   "weight": "8 lb.",
+   "text": [
+    "**Utilize:** Chisel a symbol or hole in stone (DC 10)",
+    "**Craft:** Block and Tackle"
+   ]
+  },
+  {
+   "id": "painters-supplies",
+   "name": "Painter’s Supplies",
+   "cost": "10 GP",
+   "page": 93,
+   "ability": "Wisdom",
+   "weight": "5 lb.",
+   "text": [
+    "**Utilize:** Paint a recognizable image of something you’ve seen (DC 10)",
+    "**Craft:** Druidic Focus, Holy Symbol"
+   ]
+  },
+  {
+   "id": "potters-tools",
+   "name": "Potter’s Tools",
+   "cost": "10 GP",
+   "page": 93,
+   "ability": "Intelligence",
+   "weight": "3 lb.",
+   "text": [
+    "**Utilize:** Discern what a ceramic object held in the past 24 hours (DC 15)",
+    "**Craft:** Jug, Lamp"
+   ]
+  },
+  {
+   "id": "smiths-tools",
+   "name": "Smith’s Tools",
+   "cost": "20 GP",
+   "page": 93,
+   "ability": "Strength",
+   "weight": "8 lb.",
+   "text": [
+    "**Utilize:** Pry open a door or container (DC 20)",
+    "**Craft:** Any Melee weapon (except Club, Greatclub, Quarterstaff, and Whip), Medium armor (except Hide), Heavy armor, Ball Bearings, Bucket, Caltrops, Chain, Crowbar, Firearm Bullets, Grappling Hook, Iron Pot, Iron Spikes, Sling Bullets"
+   ]
+  },
+  {
+   "id": "tinkers-tools",
+   "name": "Tinker’s Tools",
+   "cost": "50 GP",
+   "page": 94,
+   "ability": "Dexterity",
+   "weight": "10 lb.",
+   "text": [
+    "**Utilize:** Assemble a Tiny item composed of scrap, which falls apart in 1 minute (DC 20)",
+    "**Craft:** Musket, Pistol, Bell, Bullseye Lantern, Flask, Hooded Lantern, Hunting Trap, Lock, Manacles, Mirror, Shovel, Signal Whistle, Tinderbox"
+   ]
+  },
+  {
+   "id": "weavers-tools",
+   "name": "Weaver’s Tools",
+   "cost": "1 GP",
+   "page": 94,
+   "ability": "Dexterity",
+   "weight": "5 lb.",
+   "text": [
+    "**Utilize:** Mend a tear in clothing (DC 10), or sew a Tiny design (DC 10)",
+    "**Craft:** Padded Armor, Basket, Bedroll, Blanket, Fine Clothes, Net, Robe, Rope, Sack, String, Tent, Traveler’s Clothes"
+   ]
+  },
+  {
+   "id": "woodcarvers-tools",
+   "name": "Woodcarver’s Tools",
+   "cost": "1 GP",
+   "page": 94,
+   "ability": "Dexterity",
+   "weight": "5 lb.",
+   "text": [
+    "**Utilize:** Carve a pattern in wood (DC 10)",
+    "**Craft:** Club, Greatclub, Quarterstaff, Ranged weapons (except Pistol, Musket, and Sling), Arcane Focus, Arrows, Bolts, Druidic Focus, Ink Pen, Needles"
+   ]
+  },
+  {
+   "id": "disguise-kit",
+   "name": "Disguise Kit",
+   "cost": "25 GP",
+   "page": 94,
+   "ability": "Charisma",
+   "weight": "3 lb.",
+   "text": [
+    "**Utilize:** Apply makeup (DC 10)",
+    "**Craft:** Costume"
+   ]
+  },
+  {
+   "id": "forgery-kit",
+   "name": "Forgery Kit",
+   "cost": "15 GP",
+   "page": 94,
+   "ability": "Dexterity",
+   "weight": "5 lb.",
+   "text": [
+    "**Utilize:** Mimic 10 or fewer words of someone else’s handwriting (DC 15), or duplicate a wax seal (DC 20)"
+   ]
+  },
+  {
+   "id": "gaming-set",
+   "name": "Gaming Set",
+   "cost": "Varies",
+   "page": 94,
+   "ability": "Wisdom",
+   "weight": "—",
+   "text": [
+    "**Utilize:** Discern whether someone is cheating (DC 10), or win the game (DC 20)",
+    "**Variants:** Dice (1 SP), dragonchess (1 GP), playing cards (5 SP), three-dragon ante (1 GP)"
+   ]
+  },
+  {
+   "id": "herbalism-kit",
+   "name": "Herbalism Kit",
+   "cost": "5 GP",
+   "page": 94,
+   "ability": "Intelligence",
+   "weight": "3 lb.",
+   "text": [
+    "**Utilize:** Identify a plant (DC 10)",
+    "**Craft:** Antitoxin, Candle, Healer’s Kit, _Potion of Healing_"
+   ]
+  },
+  {
+   "id": "musical-instrument",
+   "name": "Musical Instrument",
+   "cost": "Varies",
+   "page": 94,
+   "ability": "Charisma",
+   "weight": "Varies",
+   "text": [
+    "**Utilize:** Play a known tune (DC 10), or improvise a song (DC 15)",
+    "**Variants:** Bagpipes (30 GP, 6 lb.), drum (6 GP, 3 lb.), dulcimer (25 GP, 10 lb.), flute (2 GP, 1 lb.), horn (3 GP, 2 lb.), lute (35 GP, 2 lb.), lyre (30 GP, 2 lb.), pan flute (12 GP, 2 lb.), shawm (2 GP, 1 lb.), viol (30 GP, 1 lb.)"
+   ]
+  },
+  {
+   "id": "navigators-tools",
+   "name": "Navigator’s Tools",
+   "cost": "25 GP",
+   "page": 94,
+   "ability": "Wisdom",
+   "weight": "2 lb.",
+   "text": [
+    "**Utilize:** Plot a course (DC 10), or determine position by stargazing (DC 15)"
+   ]
+  },
+  {
+   "id": "poisoners-kit",
+   "name": "Poisoner’s Kit",
+   "cost": "50 GP",
+   "page": 94,
+   "ability": "Intelligence",
+   "weight": "2 lb.",
+   "text": [
+    "**Utilize:** Detect a poisoned object (DC 10)",
+    "**Craft:** Basic Poison"
+   ]
+  },
+  {
+   "id": "thieves-tools",
+   "name": "Thieves’ Tools",
+   "cost": "25 GP",
+   "page": 94,
+   "ability": "Dexterity",
+   "weight": "1 lb.",
+   "text": [
+    "**Utilize:** Pick a lock (DC 15), or disarm a trap (DC 15)"
+   ]
+  }
+ ],
+ "gear": [
+  {
+   "id": "acid",
+   "name": "Acid",
+   "weight": "1 lb.",
+   "cost": "25 GP",
+   "page": 95,
+   "text": [
+    "When you take the Attack action, you can replace one of your attacks with throwing a vial of Acid. Target one creature or object you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 2d6 Acid damage."
+   ]
+  },
+  {
+   "id": "alchemists-fire",
+   "name": "Alchemist’s Fire",
+   "weight": "1 lb.",
+   "cost": "50 GP",
+   "page": 95,
+   "text": [
+    "When you take the Attack action, you can replace one of your attacks with throwing a flask of Alchemist’s Fire. Target one creature or object you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 1d4 Fire damage and start burning (see “Rules Glossary”)."
+   ]
+  },
+  {
+   "id": "ammunition",
+   "name": "Ammunition",
+   "weight": "Varies",
+   "cost": "Varies",
+   "page": 95,
+   "text": [
+    "Ammunition is required by a weapon that has the Ammunition property. A weapon’s description specifies the type of ammunition used by the weapon. The Ammunition table lists the different types and the amount you get when you buy them. The table also lists the item that is typically used to store each type; storage must be bought separately."
+   ]
+  },
+  {
+   "id": "antitoxin",
+   "name": "Antitoxin",
+   "weight": "—",
+   "cost": "50 GP",
+   "page": 95,
+   "text": [
+    "As a Bonus Action, you can drink a vial of Antitoxin to gain Advantage on saving throws to avoid or end the Poisoned condition for 1 hour."
+   ]
+  },
+  {
+   "id": "arcane-focus",
+   "name": "Arcane Focus",
+   "weight": "Varies",
+   "cost": "Varies",
+   "page": 95,
+   "text": [
+    "An Arcane Focus takes one of the forms in the Arcane Focuses table and is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus."
+   ]
+  },
+  {
+   "id": "backpack",
+   "name": "Backpack",
+   "weight": "5 lb.",
+   "cost": "2 GP",
+   "page": 95,
+   "text": [
+    "A Backpack holds up to 30 pounds within 1 cubic foot. It can also serve as a saddlebag."
+   ]
+  },
+  {
+   "id": "ball-bearings",
+   "name": "Ball Bearings",
+   "weight": "2 lb.",
+   "cost": "1 GP",
+   "page": 95,
+   "text": [
+    "As a Utilize action, you can spill Ball Bearings from their pouch. They spread to cover a level, 10-footsquare area within 10 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 10 Dexterity saving throw or have the Prone condition. It takes 10 minutes to recover the Ball Bearings."
+   ]
+  },
+  {
+   "id": "barrel",
+   "name": "Barrel",
+   "weight": "70 lb.",
+   "cost": "2 GP",
+   "page": 95,
+   "text": [
+    "A Barrel holds up to 40 gallons of liquid or up to 4 cubic feet of dry goods."
+   ]
+  },
+  {
+   "id": "basket",
+   "name": "Basket",
+   "weight": "2 lb.",
+   "cost": "4 SP",
+   "page": 95,
+   "text": [
+    "A Basket holds up to 40 pounds within 2 cubic feet."
+   ]
+  },
+  {
+   "id": "bedroll",
+   "name": "Bedroll",
+   "weight": "7 lb.",
+   "cost": "1 GP",
+   "page": 95,
+   "text": [
+    "A Bedroll sleeps one Small or Medium creature. While in a Bedroll, you automatically succeed on saving throws against extreme cold (see “Gameplay Toolbox”)."
+   ]
+  },
+  {
+   "id": "bell",
+   "name": "Bell",
+   "weight": "—",
+   "cost": "1 GP",
+   "page": 95,
+   "text": [
+    "When rung as a Utilize action, a Bell produces a sound that can be heard up to 60 feet away."
+   ]
+  },
+  {
+   "id": "blanket",
+   "name": "Blanket",
+   "weight": "3 lb.",
+   "cost": "5 SP",
+   "page": 95,
+   "text": [
+    "While wrapped in a blanket, you have Advantage on saving throws against extreme cold (see “Gameplay Toolbox”)."
+   ]
+  },
+  {
+   "id": "block-and-tackle",
+   "name": "Block and Tackle",
+   "weight": "5 lb.",
+   "cost": "1 GP",
+   "page": 95,
+   "text": [
+    "A Block and Tackle allows you to hoist up to four times the weight you can normally lift."
+   ]
+  },
+  {
+   "id": "book",
+   "name": "Book",
+   "weight": "5 lb.",
+   "cost": "25 GP",
+   "page": 95,
+   "text": [
+    "A Book contains fiction or nonfiction. If you consult an accurate nonfiction Book about its topic, you gain a +5 bonus to Intelligence (Arcana, History, Nature, or Religion) checks you make about that topic."
+   ]
+  },
+  {
+   "id": "bottle-glass",
+   "name": "Bottle, Glass",
+   "weight": "2 lb.",
+   "cost": "2 GP",
+   "page": 95,
+   "text": [
+    "A Glass Bottle holds up to 11/2 pints."
+   ]
+  },
+  {
+   "id": "bucket",
+   "name": "Bucket",
+   "weight": "2 lb.",
+   "cost": "5 CP",
+   "page": 95,
+   "text": [
+    "A Bucket holds up to half a cubic foot of contents."
+   ]
+  },
+  {
+   "id": "burglars-pack",
+   "name": "Burglar’s Pack",
+   "weight": "42 lb.",
+   "cost": "16 GP",
+   "page": 95,
+   "text": [
+    "A Burglar’s Pack contains the following items: Backpack, Ball Bearings, Bell, 10 Candles, Crowbar, Hooded Lantern, 7 flasks of Oil, 5 days of Rations, Rope, Tinderbox, and Waterskin."
+   ]
+  },
+  {
+   "id": "caltrops",
+   "name": "Caltrops",
+   "weight": "2 lb.",
+   "cost": "1 GP",
+   "page": 95,
+   "text": [
+    "As a Utilize action, you can spread Caltrops from their bag to cover a 5-foot-square area within 5 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 15 Dexterity saving throw or take 1 Piercing damage and have its Speed reduced to 0 until the start of its next turn. It takes 10 minutes to recover the Caltrops."
+   ]
+  },
+  {
+   "id": "candle",
+   "name": "Candle",
+   "weight": "—",
+   "cost": "1 CP",
+   "page": 95,
+   "text": [
+    "For 1 hour, a lit Candle sheds Bright Light in a 5-foot radius and Dim Light for an additional 5 feet."
+   ]
+  },
+  {
+   "id": "case-crossbow-bolt",
+   "name": "Case, Crossbow Bolt",
+   "weight": "1 lb.",
+   "cost": "1 GP",
+   "page": 95,
+   "text": [
+    "A Crossbow Bolt Case holds up to 20 Bolts."
+   ]
+  },
+  {
+   "id": "case-map-or-scroll",
+   "name": "Case, Map or Scroll",
+   "weight": "1 lb.",
+   "cost": "1 GP",
+   "page": 95,
+   "text": [
+    "A Map or Scroll Case holds up to 10 sheets of paper or 5 sheets of parchment."
+   ]
+  },
+  {
+   "id": "chain",
+   "name": "Chain",
+   "weight": "10 lb.",
+   "cost": "5 GP",
+   "page": 95,
+   "text": [
+    "As a Utilize action, you can wrap a Chain around an unwilling creature within 5 feet of yourself that has the Grappled, Incapacitated, or Restrained condition if you succeed on a DC 13 Strength (Athletics) check. If the creature’s legs are bound, the creature has the Restrained condition until it escapes. Escaping the Chain requires the creature to make a successful DC 18 Dexterity (Acrobatics) check as an action. Bursting the Chain requires a successful DC 20 Strength (Athletics) check as an action."
+   ]
+  },
+  {
+   "id": "chest",
+   "name": "Chest",
+   "weight": "25 lb.",
+   "cost": "5 GP",
+   "page": 95,
+   "text": [
+    "A Chest holds up to 12 cubic feet of contents."
+   ]
+  },
+  {
+   "id": "climbers-kit",
+   "name": "Climber’s Kit",
+   "weight": "12 lb.",
+   "cost": "25 GP",
+   "page": 95,
+   "text": [
+    "A Climber’s Kit includes boot tips, gloves, pitons, and a harness. As a Utilize action, you can use the Climber’s Kit to anchor yourself; when you do, you can’t fall more than 25 feet from the anchor point, and you can’t move more than 25 feet from there without undoing the anchor as a Bonus Action."
+   ]
+  },
+  {
+   "id": "clothes-fine",
+   "name": "Clothes, Fine",
+   "weight": "6 lb.",
+   "cost": "15 GP",
+   "page": 95,
+   "text": [
+    "Fine Clothes are made of expensive fabrics and adorned with expertly crafted details. Some events and locations admit only people wearing these clothes."
+   ]
+  },
+  {
+   "id": "clothes-travelers",
+   "name": "Clothes, Traveler’s",
+   "weight": "4 lb.",
+   "cost": "2 GP",
+   "page": 95,
+   "text": [
+    "Traveler’s Clothes are resilient garments designed for travel in various environments."
+   ]
+  },
+  {
+   "id": "component-pouch",
+   "name": "Component Pouch",
+   "weight": "2 lb.",
+   "cost": "25 GP",
+   "page": 95,
+   "text": [
+    "A Component Pouch is watertight and filled with compartments that hold all the free Material components of your spells."
+   ]
+  },
+  {
+   "id": "costume",
+   "name": "Costume",
+   "weight": "4 lb.",
+   "cost": "5 GP",
+   "page": 95,
+   "text": [
+    "While wearing a Costume, you have Advantage on any ability check you make to impersonate the person or type of person it represents."
+   ]
+  },
+  {
+   "id": "crowbar",
+   "name": "Crowbar",
+   "weight": "5 lb.",
+   "cost": "2 GP",
+   "page": 95,
+   "text": [
+    "Using a Crowbar gives you Advantage on Strength checks where the Crowbar’s leverage can be applied."
+   ]
+  },
+  {
+   "id": "diplomats-pack",
+   "name": "Diplomat’s Pack",
+   "weight": "39 lb.",
+   "cost": "39 GP",
+   "page": 95,
+   "text": [
+    "A Diplomat’s Pack contains the following items: Chest, Fine Clothes, Ink, 5 Ink Pens, Lamp, 2 Map or Scroll Cases, 4 flasks of Oil, 5 sheets of Paper, 5 sheets of Parchment, Perfume, and Tinderbox."
+   ]
+  },
+  {
+   "id": "druidic-focus",
+   "name": "Druidic Focus",
+   "weight": "Varies",
+   "cost": "Varies",
+   "page": 95,
+   "text": [
+    "A Druidic Focus takes one of the forms in the Druidic Focuses table and is carved, tied with ribbon, or painted to channel primal magic. A Druid or Ranger can use such an object as a Spellcasting Focus."
+   ]
+  },
+  {
+   "id": "dungeoneers-pack",
+   "name": "Dungeoneer’s Pack",
+   "weight": "55 lb.",
+   "cost": "12 GP",
+   "page": 95,
+   "text": [
+    "A Dungeoneer’s Pack contains the following items: Backpack, Caltrops, Crowbar, 2 flasks of Oil, 10 days of Rations, Rope, Tinderbox, 10 Torches, and Waterskin."
+   ]
+  },
+  {
+   "id": "entertainers-pack",
+   "name": "Entertainer’s Pack",
+   "weight": "58½ lb.",
+   "cost": "40 GP",
+   "page": 95,
+   "text": [
+    "An Entertainer’s Pack contains the following items: Backpack, Bedroll, Bell, Bullseye Lantern, 3 Costumes, Mirror, 8 flasks of Oil, 9 days of Rations, Tinderbox, and Waterskin."
+   ]
+  },
+  {
+   "id": "explorers-pack",
+   "name": "Explorer’s Pack",
+   "weight": "55 lb.",
+   "cost": "10 GP",
+   "page": 95,
+   "text": [
+    "An Explorer’s Pack contains the following items: Backpack, Bedroll, 2 flasks of Oil, 10 days of Rations, Rope, Tinderbox, 10 Torches, and Waterskin."
+   ]
+  },
+  {
+   "id": "flask",
+   "name": "Flask",
+   "weight": "1 lb.",
+   "cost": "2 CP",
+   "page": 95,
+   "text": [
+    "A Flask holds up to 1 pint."
+   ]
+  },
+  {
+   "id": "grappling-hook",
+   "name": "Grappling Hook",
+   "weight": "4 lb.",
+   "cost": "2 GP",
+   "page": 95,
+   "text": [
+    "As a Utilize action, you can throw the Grappling Hook at a railing, a ledge, or another catch within 50 feet of yourself, and the hook catches on if you succeed on a DC 13 Dexterity (Acrobatics) check. If you tied a Rope to the hook, you can then climb it."
+   ]
+  },
+  {
+   "id": "healers-kit",
+   "name": "Healer’s Kit",
+   "weight": "3 lb.",
+   "cost": "5 GP",
+   "page": 95,
+   "text": [
+    "A Healer’s Kit has ten uses. As a Utilize action, you can expend one of its uses to stabilize an Unconscious creature that has 0 Hit Points without needing to make a Wisdom (Medicine) check."
+   ]
+  },
+  {
+   "id": "holy-symbol",
+   "name": "Holy Symbol",
+   "weight": "Varies",
+   "cost": "Varies",
+   "page": 95,
+   "text": [
+    "A Holy Symbol takes one of the forms in the Holy Symbol table and is bejeweled or painted to channel divine magic. A Cleric or Paladin can use a Holy Symbol as a Spellcasting Focus.",
+    "The table indicates whether a Holy Symbol needs to be held, worn, or borne on fabric (such as a tabard or banner) or a Shield."
+   ]
+  },
+  {
+   "id": "holy-water",
+   "name": "Holy Water",
+   "weight": "1 lb.",
+   "cost": "25 GP",
+   "page": 95,
+   "text": [
+    "When you take the Attack action, you can replace one of your attacks with throwing a flask of Holy Water. Target one creature you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 2d8 Radiant damage if it is a Fiend or an Undead."
+   ]
+  },
+  {
+   "id": "hunting-trap",
+   "name": "Hunting Trap",
+   "weight": "25 lb.",
+   "cost": "5 GP",
+   "page": 95,
+   "text": [
+    "As a Utilize action, you can set a Hunting Trap, which is a sawtooth steel ring that snaps shut when a creature steps on a pressure plate in the center. The trap is affixed by a heavy chain to an immobile object, such as a tree or a spike driven into the ground. A creature that steps on the plate must succeed on a DC 13 Dexterity saving throw or take 1d4 Piercing damage and have its Speed reduced to 0 until the start of its next turn. Thereafter, until the creature breaks free of the trap, its movement is limited by the length of the chain (typically 3 feet). A creature can use its action to make a DC 13 Strength (Athletics) check, freeing itself or another creature within its reach on a success. Each failed check deals 1 Piercing damage to the trapped creature."
+   ]
+  },
+  {
+   "id": "ink",
+   "name": "Ink",
+   "weight": "—",
+   "cost": "10 GP",
+   "page": 95,
+   "text": [
+    "Ink comes in a 1-ounce bottle, which provides enough ink to write about 500 pages."
+   ]
+  },
+  {
+   "id": "ink-pen",
+   "name": "Ink Pen",
+   "weight": "—",
+   "cost": "2 CP",
+   "page": 95,
+   "text": [
+    "Using Ink, an Ink Pen is used to write or draw."
+   ]
+  },
+  {
+   "id": "jug",
+   "name": "Jug",
+   "weight": "4 lb.",
+   "cost": "2 CP",
+   "page": 95,
+   "text": [
+    "A Jug holds up to 1 gallon."
+   ]
+  },
+  {
+   "id": "ladder",
+   "name": "Ladder",
+   "weight": "25 lb.",
+   "cost": "1 SP",
+   "page": 95,
+   "text": [
+    "A Ladder is 10 feet tall. You must climb to move up or down it."
+   ]
+  },
+  {
+   "id": "lamp",
+   "name": "Lamp",
+   "weight": "1 lb.",
+   "cost": "5 SP",
+   "page": 95,
+   "text": [
+    "A Lamp burns Oil as fuel to cast Bright Light in a 15-foot radius and Dim Light for an additional 30 feet."
+   ]
+  },
+  {
+   "id": "lantern-bullseye",
+   "name": "Lantern, Bullseye",
+   "weight": "2 lb.",
+   "cost": "10 GP",
+   "page": 95,
+   "text": [
+    "A Bullseye Lantern burns Oil as fuel to cast Bright Light in a 60-foot Cone and Dim Light for an additional 60 feet."
+   ]
+  },
+  {
+   "id": "lantern-hooded",
+   "name": "Lantern, Hooded",
+   "weight": "2 lb.",
+   "cost": "5 GP",
+   "page": 95,
+   "text": [
+    "A Hooded Lantern burns Oil as fuel to cast Bright Light in a 30-foot radius and Dim Light for an additional 30 feet. As a Bonus Action, you can lower the hood, reducing the light to Dim Light in a 5-foot radius, or raise it again."
+   ]
+  },
+  {
+   "id": "lock",
+   "name": "Lock",
+   "weight": "1 lb.",
+   "cost": "10 GP",
+   "page": 95,
+   "text": [
+    "A Lock comes with a key. Without the key, a creature can use Thieves’ Tools to pick this Lock with a successful DC 15 Dexterity (Sleight of Hand) check."
+   ]
+  },
+  {
+   "id": "magnifying-glass",
+   "name": "Magnifying Glass",
+   "weight": "—",
+   "cost": "100 GP",
+   "page": 95,
+   "text": [
+    "A Magnifying Glass grants Advantage on any ability check made to appraise or inspect a highly detailed item. Lighting a fire with a Magnifying Glass requires light as bright as sunlight to focus, tinder to ignite, and about 5 minutes for the fire to ignite."
+   ]
+  },
+  {
+   "id": "manacles",
+   "name": "Manacles",
+   "weight": "6 lb.",
+   "cost": "2 GP",
+   "page": 95,
+   "text": [
+    "As a Utilize action, you can use Manacles to bind an unwilling Small or Medium creature within 5 feet of yourself that has the Grappled, Incapacitated, or Restrained condition if you succeed on a DC 13 Dexterity (Sleight of Hand) check. While bound, a creature has Disadvantage on attack rolls, and the creature is Restrained if the Manacles are attached to a chain or hook that is fixed in place. Escaping the Manacles requires a successful DC 20 Dexterity (Sleight of Hand) check as an action. Bursting them requires a successful DC 25 Strength (Athletics) check as an action.",
+    "Each set of Manacles comes with a key. Without the key, a creature can use Thieves’ Tools to pick the Manacles’ lock with a successful DC 15 Dexterity (Sleight of Hand) check."
+   ]
+  },
+  {
+   "id": "map",
+   "name": "Map",
+   "weight": "—",
+   "cost": "1 GP",
+   "page": 95,
+   "text": [
+    "If you consult an accurate Map, you gain a +5 bonus to Wisdom (Survival) checks you make to find your way in the place represented on it."
+   ]
+  },
+  {
+   "id": "mirror",
+   "name": "Mirror",
+   "weight": "1/2 lb.",
+   "cost": "5 GP",
+   "page": 95,
+   "text": [
+    "A handheld steel Mirror is useful for personal cosmetics but also for peeking around corners and reflecting light as a signal."
+   ]
+  },
+  {
+   "id": "net",
+   "name": "Net",
+   "weight": "3 lb.",
+   "cost": "1 GP",
+   "page": 95,
+   "text": [
+    "When you take the Attack action, you can replace one of your attacks with throwing a Net. Target a creature you can see within 15 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or have the Restrained condition until it escapes. The target succeeds automatically if it is Huge or larger.",
+    "To escape, the target or a creature within 5 feet of it must take an action to make a DC 10 Strength (Athletics) check, freeing the Restrained creature on a success. Destroying the Net (AC 10; 5 HP; Immunity to Bludgeoning, Poison, and Psychic damage) also frees the target, ending the effect."
+   ]
+  },
+  {
+   "id": "oil",
+   "name": "Oil",
+   "weight": "1 lb.",
+   "cost": "1 SP",
+   "page": 95,
+   "text": [
+    "You can douse a creature, object, or space with Oil or use it as fuel, as detailed below.",
+    "***Dousing a Creature or an Object.*** When you take the Attack action, you can replace one of your attacks with throwing an Oil flask. Target one creature or object within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or be covered in oil. If the target takes Fire damage before the oil dries (after 1 minute), the target takes an extra 5 Fire damage from burning oil.",
+    "***Dousing a Space.*** You can take the Utilize action to pour an Oil flask on level ground to cover a 5-foot-square area within 5 feet of yourself. If lit, the oil burns until the end of the turn 2 rounds from when the oil was lit (or 12 seconds) and deals 5 Fire damage to any creature that enters the area or ends its turn there. A creature can take this damage only once per turn.",
+    "***Fuel.*** Oil serves as fuel for Lamps and Lanterns. Once lit, a flask of Oil burns for 6 hours in a Lamp or Lantern. That duration doesn’t need to be consecutive; you can extinguish the burning Oil (as a Utilize action) and rekindle it again until it has burned for a total of 6 hours."
+   ]
+  },
+  {
+   "id": "paper",
+   "name": "Paper",
+   "weight": "—",
+   "cost": "2 SP",
+   "page": 95,
+   "text": [
+    "One sheet of Paper can hold about 250 handwritten words."
+   ]
+  },
+  {
+   "id": "parchment",
+   "name": "Parchment",
+   "weight": "—",
+   "cost": "1 SP",
+   "page": 95,
+   "text": [
+    "One sheet of Parchment can hold about 250 handwritten words."
+   ]
+  },
+  {
+   "id": "perfume",
+   "name": "Perfume",
+   "weight": "—",
+   "cost": "5 GP",
+   "page": 95,
+   "text": [
+    "Perfume comes in a 4-ounce vial. For 1 hour after applying Perfume to yourself, you have Advantage on Charisma (Persuasion) checks made to influence an Indifferent Humanoid within 5 feet of yourself."
+   ]
+  },
+  {
+   "id": "poison-basic",
+   "name": "Poison, Basic",
+   "weight": "—",
+   "cost": "100 GP",
+   "page": 95,
+   "text": [
+    "As a Bonus Action, you can use a vial of Basic Poison to coat one weapon or up to three pieces of ammunition. A creature that takes Piercing or Slashing damage from the poisoned weapon or ammunition takes an extra 1d4 Poison damage. Once applied, the poison retains potency for 1 minute or until its damage is dealt, whichever comes first."
+   ]
+  },
+  {
+   "id": "pole",
+   "name": "Pole",
+   "weight": "7 lb.",
+   "cost": "5 CP",
+   "page": 95,
+   "text": [
+    "A Pole is 10 feet long. You can use it to touch something up to 10 feet away. If you must make a Strength (Athletics) check as part of a High or Long Jump, you can use the Pole to vault, giving yourself Advantage on the check."
+   ]
+  },
+  {
+   "id": "pot-iron",
+   "name": "Pot, Iron",
+   "weight": "10 lb.",
+   "cost": "2 GP",
+   "page": 95,
+   "text": [
+    "An Iron Pot holds up to 1 gallon."
+   ]
+  },
+  {
+   "id": "potion-of-healing",
+   "name": "Potion of Healing",
+   "weight": "1/2 lb.",
+   "cost": "50 GP",
+   "page": 95,
+   "text": [
+    "This potion is a magic item. As a Bonus Action, you can drink it or administer it to another creature within 5 feet of yourself. The creature that drinks the magical red fluid in this vial regains 2d4 + 2 Hit Points."
+   ]
+  },
+  {
+   "id": "pouch",
+   "name": "Pouch",
+   "weight": "1 lb.",
+   "cost": "5 SP",
+   "page": 95,
+   "text": [
+    "A Pouch holds up to 6 pounds within one-fifth of a cubic foot."
+   ]
+  },
+  {
+   "id": "priests-pack",
+   "name": "Priest’s Pack",
+   "weight": "29 lb.",
+   "cost": "33 GP",
+   "page": 95,
+   "text": [
+    "A Priest’s Pack contains the following items: Backpack, Blanket, Holy Water, Lamp, 7 days of Rations, Robe, and Tinderbox."
+   ]
+  },
+  {
+   "id": "quiver",
+   "name": "Quiver",
+   "weight": "1 lb.",
+   "cost": "1 GP",
+   "page": 95,
+   "text": [
+    "A Quiver holds up to 20 Arrows."
+   ]
+  },
+  {
+   "id": "ram-portable",
+   "name": "Ram, Portable",
+   "weight": "35 lb.",
+   "cost": "4 GP",
+   "page": 95,
+   "text": [
+    "You can use a Portable Ram to break down doors. When doing so, you gain a +4 bonus to the Strength check. One other character can help you use the ram, giving you Advantage on this check."
+   ]
+  },
+  {
+   "id": "rations",
+   "name": "Rations",
+   "weight": "2 lb.",
+   "cost": "5 SP",
+   "page": 95,
+   "text": [
+    "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See “Malnutrition” in “Rules Glossary” for the risks of not eating."
+   ]
+  },
+  {
+   "id": "robe",
+   "name": "Robe",
+   "weight": "4 lb.",
+   "cost": "1 GP",
+   "page": 95,
+   "text": [
+    "A Robe has vocational or ceremonial significance. Some events and locations admit only people wearing a Robe bearing certain colors or symbols."
+   ]
+  },
+  {
+   "id": "rope",
+   "name": "Rope",
+   "weight": "5 lb.",
+   "cost": "1 GP",
+   "page": 95,
+   "text": [
+    "As a Utilize action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check. The Rope can be burst with a successful DC 20 Strength (Athletics) check.",
+    "You can bind an unwilling creature with the Rope only if the creature has the Grappled, Incapacitated, or Restrained condition. If the creature’s legs are bound, the creature has the Restrained condition until it escapes. Escaping the Rope requires the creature to make a successful DC 15 Dexterity (Acrobatics) check as an action."
+   ]
+  },
+  {
+   "id": "sack",
+   "name": "Sack",
+   "weight": "1/2 lb.",
+   "cost": "1 CP",
+   "page": 95,
+   "text": [
+    "A Sack holds up to 30 pounds within 1 cubic foot."
+   ]
+  },
+  {
+   "id": "scholars-pack",
+   "name": "Scholar’s Pack",
+   "weight": "22 lb.",
+   "cost": "40 GP",
+   "page": 95,
+   "text": [
+    "A Scholar’s Pack contains the following items: Backpack, Book, Ink, Ink Pen, Lamp, 10 flasks of Oil, 10 sheets of Parchment, and Tinderbox."
+   ]
+  },
+  {
+   "id": "shovel",
+   "name": "Shovel",
+   "weight": "5 lb.",
+   "cost": "2 GP",
+   "page": 95,
+   "text": [
+    "Working for 1 hour, you can use a Shovel to dig a hole that is 5 feet on each side in soil or similar material."
+   ]
+  },
+  {
+   "id": "signal-whistle",
+   "name": "Signal Whistle",
+   "weight": "—",
+   "cost": "5 CP",
+   "page": 95,
+   "text": [
+    "When blown as a Utilize action, a Signal Whistle produces a sound that can be heard up to 600 feet away."
+   ]
+  },
+  {
+   "id": "spell-scroll-cantrip",
+   "name": "Spell Scroll (Cantrip)",
+   "weight": "—",
+   "cost": "30 GP",
+   "page": 95,
+   "text": []
+  },
+  {
+   "id": "spell-scroll-level-1",
+   "name": "Spell Scroll (Level 1)",
+   "weight": "—",
+   "cost": "50 GP",
+   "page": 95,
+   "text": []
+  },
+  {
+   "id": "spikes-iron",
+   "name": "Spikes, Iron",
+   "weight": "5 lb.",
+   "cost": "1 GP",
+   "page": 95,
+   "text": [
+    "Iron Spikes come in bundles of ten. As a Utilize action, you can use a blunt object, such as a Light Hammer, to hammer a spike into wood, earth, or a similar material. You can do so to jam a door shut or to then tie a Rope or Chain to the Spike."
+   ]
+  },
+  {
+   "id": "spyglass",
+   "name": "Spyglass",
+   "weight": "1 lb.",
+   "cost": "1,000 GP",
+   "page": 95,
+   "text": [
+    "Objects viewed through a Spyglass are magnified to twice their size."
+   ]
+  },
+  {
+   "id": "string",
+   "name": "String",
+   "weight": "—",
+   "cost": "1 SP",
+   "page": 95,
+   "text": [
+    "String is 10 feet long. You can tie a knot in it as a Utilize action."
+   ]
+  },
+  {
+   "id": "tent",
+   "name": "Tent",
+   "weight": "20 lb.",
+   "cost": "2 GP",
+   "page": 95,
+   "text": [
+    "A Tent sleeps up to two Small or Medium creatures."
+   ]
+  },
+  {
+   "id": "tinderbox",
+   "name": "Tinderbox",
+   "weight": "1 lb.",
+   "cost": "5 SP",
+   "page": 95,
+   "text": [
+    "A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a Candle, Lamp, Lantern, or Torch—or anything else with exposed fuel—takes a Bonus Action. Lighting any other fire takes 1 minute."
+   ]
+  },
+  {
+   "id": "torch",
+   "name": "Torch",
+   "weight": "1 lb.",
+   "cost": "1 CP",
+   "page": 95,
+   "text": [
+    "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee weapon. On a hit, the target takes 1 Fire damage."
+   ]
+  },
+  {
+   "id": "vial",
+   "name": "Vial",
+   "weight": "—",
+   "cost": "1 GP",
+   "page": 95,
+   "text": [
+    "A Vial holds up to 4 ounces."
+   ]
+  },
+  {
+   "id": "waterskin",
+   "name": "Waterskin",
+   "weight": "5 lb. (full)",
+   "cost": "2 SP",
+   "page": 95,
+   "text": [
+    "A Waterskin holds up to 4 pints. If you don’t drink sufficient water, you risk dehydration (see “Rules Glossary”)."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+[
+ {
+  "id": "common",
+  "name": "Common",
+  "rarity": "Standard",
+  "page": 20,
+  "text": []
+ },
+ {
+  "id": "common-sign-language",
+  "name": "Common Sign Language",
+  "rarity": "Standard",
+  "page": 20,
+  "text": []
+ },
+ {
+  "id": "draconic",
+  "name": "Draconic",
+  "rarity": "Standard",
+  "page": 20,
+  "text": []
+ },
+ {
+  "id": "dwarvish",
+  "name": "Dwarvish",
+  "rarity": "Standard",
+  "page": 20,
+  "text": []
+ },
+ {
+  "id": "elvish",
+  "name": "Elvish",
+  "rarity": "Standard",
+  "page": 20,
+  "text": []
+ },
+ {
+  "id": "giant",
+  "name": "Giant",
+  "rarity": "Standard",
+  "page": 20,
+  "text": []
+ },
+ {
+  "id": "gnomish",
+  "name": "Gnomish",
+  "rarity": "Standard",
+  "page": 20,
+  "text": []
+ },
+ {
+  "id": "goblin",
+  "name": "Goblin",
+  "rarity": "Standard",
+  "page": 20,
+  "text": []
+ },
+ {
+  "id": "halfling",
+  "name": "Halfling",
+  "rarity": "Standard",
+  "page": 20,
+  "text": []
+ },
+ {
+  "id": "orc",
+  "name": "Orc",
+  "rarity": "Standard",
+  "page": 20,
+  "text": []
+ },
+ {
+  "id": "abyssal",
+  "name": "Abyssal",
+  "rarity": "Rare",
+  "page": 20,
+  "text": []
+ },
+ {
+  "id": "primordial",
+  "name": "Primordial",
+  "rarity": "Rare",
+  "page": 20,
+  "text": []
+ },
+ {
+  "id": "celestial",
+  "name": "Celestial",
+  "rarity": "Rare",
+  "page": 20,
+  "text": []
+ },
+ {
+  "id": "sylvan",
+  "name": "Sylvan",
+  "rarity": "Rare",
+  "page": 20,
+  "text": []
+ },
+ {
+  "id": "deep-speech",
+  "name": "Deep Speech",
+  "rarity": "Rare",
+  "page": 20,
+  "text": []
+ },
+ {
+  "id": "thieves-cant",
+  "name": "Thieves’ Cant",
+  "rarity": "Rare",
+  "page": 20,
+  "text": []
+ },
+ {
+  "id": "druidic",
+  "name": "Druidic",
+  "rarity": "Rare",
+  "page": 20,
+  "text": []
+ },
+ {
+  "id": "undercommon",
+  "name": "Undercommon",
+  "rarity": "Rare",
+  "page": 20,
+  "text": []
+ },
+ {
+  "id": "infernal",
+  "name": "Infernal",
+  "rarity": "Rare",
+  "page": 20,
+  "text": []
+ }
+]
