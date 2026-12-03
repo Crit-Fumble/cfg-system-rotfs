@@ -8,6 +8,7 @@
  * thing of its own. A feat, feature, spell or other Item PlayTable does not write stays as its owner left it.
  */
 import { createHash } from 'node:crypto'
+import { escapeHtml } from '@crit-fumble/core-engine/utils/text'
 import { bag, num, type Bag } from './actor-reading.ts'
 import { entryId, SPELLS } from './compendium.ts'
 import { fit, givenItem, SHIELD, type Carried } from './gear.ts'
@@ -41,7 +42,7 @@ const ARMOR_KEY: Readonly<Record<string, string>> = { Light: 'light', Medium: 'm
 const idOf = (type: string, name: string): string =>
   createHash('sha256').update(`${type}:${name}`).digest('base64').replace(/[^A-Za-z0-9]/g, '').slice(0, 16)
 
-const html = (lines: readonly string[]): string => lines.map(line => `<p>${line.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</p>`).join('')
+const html = (lines: readonly string[]): string => lines.map(line => `<p>${escapeHtml(line)}</p>`).join('')
 
 /** A gear Item for something carried, worn or in hand where `equipped`: a weapon, armor or a Shield, or anything else as loot. */
 function gearItem(item: Carried, equipped: boolean): EmbeddedItem {
