@@ -32,9 +32,9 @@
  *
  * Not played yet, and in the coverage ledger: Ritual Adept, and the Pact Invocations' boons.
  */
-import type { Verb } from '@crit-fumble/core-engine/models/actions'
-import type { Aimed, Logged, Outcome } from '@crit-fumble/core-engine/system'
-import type { Rng } from '@crit-fumble/core-engine/utils/dice'
+import type { Verb } from '@crit-fumble/core-engine/types/actions'
+import type { Aimed, Logged, Outcome } from '@crit-fumble/core-engine/types/system/actions'
+import type { Rng } from '@crit-fumble/core-engine/types/dice'
 import { rollKnown } from '@crit-fumble/core-engine/utils/formula'
 import { leaning, signed, type Edge } from './checks.ts'
 import { heal, statusOf } from './combat.ts'

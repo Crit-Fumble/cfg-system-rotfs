@@ -22,10 +22,10 @@
  * spells (with spells and areas), Cloud's Jaunt, Stone's Endurance and Storm's Thunder, Stonecunning,
  * and Alert's Initiative Swap. Darkvision is read with the senses (senses.ts).
  */
-import type { RollView } from '@crit-fumble/core-engine/models/protocol'
-import type { Verb } from '@crit-fumble/core-engine/models/actions'
-import type { Logged } from '@crit-fumble/core-engine/system'
-import type { Rng } from '@crit-fumble/core-engine/utils/dice'
+import type { RollView } from '@crit-fumble/core-engine/types/protocol/server'
+import type { Verb } from '@crit-fumble/core-engine/types/actions'
+import type { Logged } from '@crit-fumble/core-engine/types/system/actions'
+import type { Rng } from '@crit-fumble/core-engine/types/dice'
 import { rollKnown } from '@crit-fumble/core-engine/utils/formula'
 import { followed, type Taken } from './combat.ts'
 import type { ConditionId } from './conditions.ts'

@@ -4,7 +4,7 @@
  * the state keeps one; its proficiency bonus; each skill's total; its Hit Points, Armor Class and
  * Initiative bonus; and its level, a character's.
  */
-import type { RollData } from '@crit-fumble/core-engine/utils/formula'
+import type { RollData } from '@crit-fumble/core-engine/types/formula'
 import { SKILLS } from './compendium.ts'
 import { ABILITIES, type Ability } from './sources.ts'
 import type { State } from './state.ts'

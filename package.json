@@ -38,7 +38,7 @@
     "prepack": "npm run build"
   },
   "dependencies": {
-    "@crit-fumble/core-engine": "^0.3.1"
+    "@crit-fumble/core-engine": "^0.4.0"
   },
   "devDependencies": {
     "@types/node": "^24.10.1",

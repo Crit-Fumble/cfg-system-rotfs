@@ -1,8 +1,9 @@
 /**
  * The areas of effect the Realms of the Fifth System system lays on a grid of squares, as the squares each covers.
  */
-import type { Vec } from '@crit-fumble/core-engine/models/grid'
-import { centerOf, type Space } from '@crit-fumble/core-engine/utils/footprint'
+import type { Vec } from '@crit-fumble/core-engine/types/grid'
+import { centerOf } from '@crit-fumble/core-engine/utils/footprint'
+import type { Space } from '@crit-fumble/core-engine/types/footprint'
 
 /** A 15-foot cone pointing east and one pointing south-east, as offsets from its origin square. */
 const CONE_15FT_EAST: readonly Vec[] = [

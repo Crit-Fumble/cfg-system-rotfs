@@ -2,7 +2,7 @@
  * The Realms of the Fifth System game system, from the System Reference Document 5.2.1. Every rule the
  * server plays lives in this folder; nothing outside it knows one.
  */
-import type { GameSystem } from '@crit-fumble/core-engine/system'
+import type { GameSystem } from '@crit-fumble/core-engine/types/system/system'
 import { carry } from './carry.ts'
 import { COMPENDIUM } from './compendium.ts'
 import { creatures } from './creatures.ts'

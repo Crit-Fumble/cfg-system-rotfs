@@ -36,11 +36,11 @@
  * Not played: the skill a Help assists (any ability check takes it), dragging one grappled, what
  * Influence urges in words, and Three-Quarters Cover for Hide, which does not read cover yet.
  */
-import type { Verb } from '@crit-fumble/core-engine/models/actions'
-import type { Side } from '@crit-fumble/core-engine/models/encounter'
-import type { RollView } from '@crit-fumble/core-engine/models/protocol'
-import type { Aimed, Logged, Outcome, Situation } from '@crit-fumble/core-engine/system'
-import type { Rng } from '@crit-fumble/core-engine/utils/dice'
+import type { Verb } from '@crit-fumble/core-engine/types/actions'
+import type { Side } from '@crit-fumble/core-engine/types/encounter'
+import type { RollView } from '@crit-fumble/core-engine/types/protocol/server'
+import type { Aimed, Logged, Outcome, Situation } from '@crit-fumble/core-engine/types/system/actions'
+import type { Rng } from '@crit-fumble/core-engine/types/dice'
 import { abilityCheck, checkTwoWays, NO_EDGE } from './checks.ts'
 import { enemyOf } from './attacks.ts'
 import { martialArtsNow, stealthHindered } from './gear.ts'

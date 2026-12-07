@@ -7,7 +7,7 @@ import { environment } from '../src/environment.ts'
 import { attackIn, carriedOf } from '../src/gear.ts'
 import { mastered } from '../src/mastery.ts'
 import { newcomer, type Effect, type State } from '../src/state.ts'
-import { NOBODY_ABOUT } from '@crit-fumble/core-engine/system'
+import { NOBODY_ABOUT } from '@crit-fumble/core-engine/config/system'
 import { scriptedRng } from '@crit-fumble/core-engine/utils/dice'
 
 const bo = (more: Partial<State> = {}): State => ({ ...newcomer(), ac: 10, hp: { value: 30, max: 30 }, ...more })

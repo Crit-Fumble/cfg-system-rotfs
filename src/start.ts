@@ -6,7 +6,7 @@
  * background a choice of gear or coins; a scene may leave the choice to the player or make it.
  * The species, classes and backgrounds a scene allows join these with the SRD's data.
  */
-import type { OptionField } from '@crit-fumble/core-engine/models/system'
+import type { OptionField } from '@crit-fumble/core-engine/types/system/info'
 
 export const START_FIELDS: readonly OptionField[] = [
   {

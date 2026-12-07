@@ -3,7 +3,7 @@
  * list, the options a trait or feature offers, the weapons a class may use, a tool's variants,
  * and the items a starting kit names. The tables written here by hand cite their SRD sections.
  */
-import type { CreationChoice, ScoreMethod } from '@crit-fumble/core-engine/models/creation'
+import type { CreationChoice, ScoreMethod } from '@crit-fumble/core-engine/types/creation'
 import { CLASSES, EQUIPMENT, FEATS, LANGUAGES, SKILLS, SPELLS } from './compendium.ts'
 import { ABILITIES, type Ability, type ArmorData, type ClassData, type Item, type SpellData, type WeaponData } from './sources.ts'
 

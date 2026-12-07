@@ -5,7 +5,7 @@
  * (walking.ts), its spell slots spent, what lasts on it (actions.ts), and what it carries, holds and
  * wears (gear.ts). A long rest gives back what rest gives back.
  */
-import type { OwnSpeeds } from '@crit-fumble/core-engine/models/movement'
+import type { OwnSpeeds } from '@crit-fumble/core-engine/types/movement'
 import { carriedOf, fit, startOn, weaponOf, type Busy, type Carried, type Hands } from './gear.ts'
 import { resolveItem } from './choices.ts'
 import type { Pace } from './movement.ts'

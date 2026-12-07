@@ -6,7 +6,8 @@ import { creatures } from '../src/creatures.ts'
 import { carriedOf, fit } from '../src/gear.ts'
 import { newcomer, type State } from '../src/state.ts'
 import { speedOf } from '../src/walking.ts'
-import { NOBODY_ABOUT, type Situation } from '@crit-fumble/core-engine/system'
+import { NOBODY_ABOUT } from '@crit-fumble/core-engine/config/system'
+import type { Situation } from '@crit-fumble/core-engine/types/system/actions'
 import { scriptedRng } from '@crit-fumble/core-engine/utils/dice'
 
 const caster = (...spells: string[]): State => ({

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import type { CreationAnswers } from '@crit-fumble/core-engine/models/creation'
+import type { CreationAnswers } from '@crit-fumble/core-engine/types/creation'
 import { srd52 } from '../src/index.ts'
 import type { Sheet } from '../src/sheet.ts'
 import { FIGHTER_ANSWERS } from './fixtures.ts'

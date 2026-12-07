@@ -4,8 +4,9 @@
  * with both, neither (one d20). Exhaustion takes 2 a level off every D20 Test (Rules Glossary,
  * "Exhaustion"). Each roll comes back as the game log shows it.
  */
-import type { RollView } from '@crit-fumble/core-engine/models/protocol'
-import { rollDice, type Rng } from '@crit-fumble/core-engine/utils/dice'
+import type { RollView } from '@crit-fumble/core-engine/types/protocol/server'
+import { rollDice } from '@crit-fumble/core-engine/utils/dice'
+import type { Rng } from '@crit-fumble/core-engine/types/dice'
 import { rollKnown } from '@crit-fumble/core-engine/utils/formula'
 import { SKILLS } from './compendium.ts'
 import { TRAVEL_PACE, type PaceCheck } from './movement.ts'

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { SCALES } from '@crit-fumble/core-engine/constants/scale'
+import { SCALES } from '@crit-fumble/core-engine/config/scale'
 import {
   FEET_PER_SQUARE, GRID, ROUND_SECONDS, SIZES, SPACE_FEET, TERRAIN_MAX_PACE, TRAVEL_PACE, canPassThrough, extendedTravelDc, fastestPace, highJump, longJump,
   mountCost, movementCost, secondsToJourney, spaceIsDifficult, speedAfter, squaresAcross, squaresOf, standUpCost,

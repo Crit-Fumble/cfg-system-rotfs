@@ -5,7 +5,7 @@
  * A sheet is worked out again from its choices each time it is read, so a correction to the rules
  * data reaches characters already made.
  */
-import type { SheetView } from '@crit-fumble/core-engine/models/creation'
+import type { SheetView } from '@crit-fumble/core-engine/types/creation'
 import { castingAbility, featNamed, levelOne, modifier, proficientWith, resolveItem, signed, spellsNamedIn, trainedIn } from './choices.ts'
 import { INVOCATIONS, SKILLS } from './compendium.ts'
 import type { Choices } from './creation.ts'

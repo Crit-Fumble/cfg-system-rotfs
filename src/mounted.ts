@@ -4,8 +4,9 @@
  * Glossary") in an unoccupied space within 5 feet of the mount. While mounted, you must make the same save if you're knocked
  * Prone or the mount is." A rider knocked Prone that makes the save keeps its seat, Prone (owner, 2026-11-30).
  */
-import type { Rng } from '@crit-fumble/core-engine/utils/dice'
-import type { Logged, Unseating } from '@crit-fumble/core-engine/system'
+import type { Rng } from '@crit-fumble/core-engine/types/dice'
+import type { Logged } from '@crit-fumble/core-engine/types/system/actions'
+import type { Unseating } from '@crit-fumble/core-engine/types/system/movement'
 import { savingThrow } from './combat.ts'
 import type { State } from './state.ts'
 

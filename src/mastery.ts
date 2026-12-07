@@ -14,9 +14,9 @@
  *
  * Not played yet, and in the coverage ledger: Cleave, which wants a second creature beside the first.
  */
-import type { RollView } from '@crit-fumble/core-engine/models/protocol'
-import type { Outcome } from '@crit-fumble/core-engine/system'
-import type { Rng } from '@crit-fumble/core-engine/utils/dice'
+import type { RollView } from '@crit-fumble/core-engine/types/protocol/server'
+import type { Outcome } from '@crit-fumble/core-engine/types/system/actions'
+import type { Rng } from '@crit-fumble/core-engine/types/dice'
 import { followed, savingThrow, takeDamage } from './combat.ts'
 import { SIZES } from './movement.ts'
 import type { Attack, State } from './state.ts'

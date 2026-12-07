@@ -18,9 +18,9 @@
  *   and what lasts only turns ends; one dying makes its death saves until it is Stable, up or dead; armor being put on
  *   or off is done in its time; lit lights burn down.
  */
-import type { Verb } from '@crit-fumble/core-engine/models/actions'
-import type { Logged } from '@crit-fumble/core-engine/system'
-import type { Rng } from '@crit-fumble/core-engine/utils/dice'
+import type { Verb } from '@crit-fumble/core-engine/types/actions'
+import type { Logged } from '@crit-fumble/core-engine/types/system/actions'
+import type { Rng } from '@crit-fumble/core-engine/types/dice'
 import { rollKnown } from '@crit-fumble/core-engine/utils/formula'
 import { signed } from './checks.ts'
 import { deathSave, heal, statusOf } from './combat.ts'

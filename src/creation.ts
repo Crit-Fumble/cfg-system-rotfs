@@ -9,10 +9,8 @@
  *
  * The walk's result is the character's choices (Choices); sheet.ts works the sheet out of them.
  */
-import type {
-  CharacterPart, CreationAnswers, CreationChoice, CreationIssue, CreationQuestion, ScoresAnswer,
-} from '@crit-fumble/core-engine/models/creation'
-import type { Options } from '@crit-fumble/core-engine/models/system'
+import type { CharacterPart, CreationAnswers, CreationChoice, CreationIssue, CreationQuestion, ScoresAnswer } from '@crit-fumble/core-engine/types/creation'
+import type { Options } from '@crit-fumble/core-engine/types/system/info'
 import {
   abilityChoices, artisansTools, classSpells, classNamed, EXTRA_CANTRIP_ORDERS, LANGUAGES_CHOSEN, levelOne, languageChoices,
   masterable, masteries, optionsIn, plainChoice, SCORE_METHODS, SCORE_MOST, skillChoices, SPELLBOOK_SPELLS, spellChoice, toolVariants,

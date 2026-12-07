@@ -5,9 +5,9 @@
  * is there and says nothing of what is not, so a document from any version of that shape is shown as
  * far as it goes. A biography or a description is HTML, drawn only as the engine's safe HTML keeps it.
  */
-import type { SheetSection, SheetView } from '@crit-fumble/core-engine/models/creation'
-import type { Collection, WorldDocument } from '@crit-fumble/core-engine/models/documents'
-import type { DocumentRules } from '@crit-fumble/core-engine/system'
+import type { SheetSection, SheetView } from '@crit-fumble/core-engine/types/creation'
+import type { Collection, WorldDocument } from '@crit-fumble/core-engine/types/documents'
+import type { DocumentRules } from '@crit-fumble/core-engine/types/system/system'
 
 type Bag = Record<string, unknown>
 

@@ -6,7 +6,7 @@ import { CONDITION_IDS, conditionsOf } from '../src/conditions.ts'
 import { creatures } from '../src/creatures.ts'
 import { newcomer, type State } from '../src/state.ts'
 import { walking } from '../src/walking.ts'
-import { NOBODY_ABOUT } from '@crit-fumble/core-engine/system'
+import { NOBODY_ABOUT } from '@crit-fumble/core-engine/config/system'
 import { scriptedRng } from '@crit-fumble/core-engine/utils/dice'
 
 const goblin = (): State => creatures.state('goblin-warrior')

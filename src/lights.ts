@@ -13,8 +13,8 @@
  * Burn time runs down by the rounds of the table's game time, a turn or a rest at a time. A Torch or a
  * Candle put out early keeps what is left of its hour, as Oil does (owner, 2026-11-27).
  */
-import type { Verb } from '@crit-fumble/core-engine/models/actions'
-import type { Logged } from '@crit-fumble/core-engine/system'
+import type { Verb } from '@crit-fumble/core-engine/types/actions'
+import type { Logged } from '@crit-fumble/core-engine/types/system/actions'
 import type { State } from './state.ts'
 
 /** A light's Bright and Dim reach in feet, how long it burns in rounds (or on Oil), and a Bullseye's Cone. */

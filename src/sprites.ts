@@ -1,10 +1,10 @@
 /**
- * The 2D actor each stat block stands as by default (owner, 2026-11-30; @crit-fumble/core-engine/constants/sprites): its Dungeon Crawl Stone
+ * The 2D actor each stat block stands as by default (owner, 2026-11-30; @crit-fumble/core-engine/config/sprites): its Dungeon Crawl Stone
  * Soup tile, as dcss-monsters.json chooses one for each SRD monster (the same creature, or the closest look-alike); where DCSS
  * has none fit to show it, the 1-Bit Pack's sprite its name says (a Riding Horse a horse), else one for its creature type.
  */
 import { readFileSync } from 'node:fs'
-import { dcssMonster, spritePath } from '@crit-fumble/core-engine/constants/sprites'
+import { dcssMonster, spritePath } from '@crit-fumble/core-engine/config/sprites'
 
 /** Each SRD monster's DCSS tile, by its id: a path in the release's `mon/` folder, or null for none fit. */
 const DCSS: Readonly<Record<string, string | null>> = JSON.parse(readFileSync(new URL('./dcss-monsters.json', import.meta.url), 'utf8'))

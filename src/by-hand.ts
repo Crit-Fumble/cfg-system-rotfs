@@ -5,7 +5,7 @@
  * Unconscious and Prone, and a monster dies, as the SRD's 0 Hit Points do; set above 0, one down or
  * dead is up again.
  */
-import type { Logged } from '@crit-fumble/core-engine/system'
+import type { Logged } from '@crit-fumble/core-engine/types/system/actions'
 import { fit, givenItem } from './gear.ts'
 import type { State } from './state.ts'
 

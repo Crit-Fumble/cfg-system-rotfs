@@ -9,7 +9,7 @@
  * One hidden has the Invisible condition while hidden; the engine keeps who is hidden, and the attack
  * edges it gives follow from sight (attacks.ts).
  */
-import type { SenseRules } from '@crit-fumble/core-engine/system'
+import type { SenseRules } from '@crit-fumble/core-engine/types/system/system'
 import { SPECIES } from './compendium.ts'
 import { conditionsOf } from './conditions.ts'
 import { shedLight } from './lights.ts'

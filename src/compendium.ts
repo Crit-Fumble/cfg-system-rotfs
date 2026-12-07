@@ -3,8 +3,8 @@
  * engine's compendium: each kind's entries with their text and the fields read from it.
  */
 import { readFileSync } from 'node:fs'
-import type { CompendiumEntry, CompendiumKind } from '@crit-fumble/core-engine/models/system'
-import type { Compendium } from '@crit-fumble/core-engine/system'
+import type { CompendiumEntry, CompendiumKind } from '@crit-fumble/core-engine/types/system/info'
+import type { Compendium } from '@crit-fumble/core-engine/types/system/system'
 import { coverageOf } from './coverage.ts'
 import type {
   AlignmentData, BackgroundData, ClassData, EquipmentData, FeatData, GlossaryData, InvocationData, LanguageData, MagicItemData, MonsterData,

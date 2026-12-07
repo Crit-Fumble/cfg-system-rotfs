@@ -5,7 +5,7 @@
  * is still to build; PlayTable's `/lab/srd.html` shows it, and test/coverage.test.ts checks every
  * entry named exists and every file named for where it is played is there.
  */
-import type { Coverage } from '@crit-fumble/core-engine/models/system'
+import type { Coverage } from '@crit-fumble/core-engine/types/system/info'
 import { SPELL_EFFECTS } from './spell-effects.ts'
 
 const played = (where: string, note?: string): Coverage => ({ status: 'played', where, ...(note ? { note } : {}) })

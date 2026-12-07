@@ -25,8 +25,8 @@
  *   block's numbers, its first in hand; its other attacks (a Bite) need no hand. Its ammunition and
  *   thrown weapons are not counted.
  */
-import type { GearItemView, GearPlaceView, GearView } from '@crit-fumble/core-engine/models/gear'
-import type { Logged } from '@crit-fumble/core-engine/system'
+import type { GearItemView, GearPlaceView, GearView } from '@crit-fumble/core-engine/types/gear'
+import type { Logged } from '@crit-fumble/core-engine/types/system/actions'
 import { proficientByText, resolveItem, trainedByText, withoutNote } from './choices.ts'
 import { isLight, lit } from './lights.ts'
 import { EQUIPMENT } from './compendium.ts'

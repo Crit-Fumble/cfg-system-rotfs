@@ -25,10 +25,11 @@
  *
  * A sixth level of Exhaustion kills (Rules Glossary, "Exhaustion").
  */
-import type { RollView } from '@crit-fumble/core-engine/models/protocol'
-import type { Rng } from '@crit-fumble/core-engine/utils/dice'
+import type { RollView } from '@crit-fumble/core-engine/types/protocol/server'
+import type { Rng } from '@crit-fumble/core-engine/types/dice'
 import { rollFormula } from '@crit-fumble/core-engine/utils/formula'
-import type { EnvironmentRules, HazardAt, Logged } from '@crit-fumble/core-engine/system'
+import type { EnvironmentRules, HazardAt } from '@crit-fumble/core-engine/types/system/system'
+import type { Logged } from '@crit-fumble/core-engine/types/system/actions'
 import { NO_EDGE } from './checks.ts'
 import { followed, savingThrow, takeDamage } from './combat.ts'
 import { EQUIPMENT } from './compendium.ts'

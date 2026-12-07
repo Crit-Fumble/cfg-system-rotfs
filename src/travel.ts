@@ -5,7 +5,8 @@
  * end of each hour of travel beyond 8 since its last Long Rest, each character makes a Constitution saving throw, DC 10
  * plus 1 for each hour past 8, or gains a level of Exhaustion (owner, 2026-11-29: rolled by the system).
  */
-import type { Logged, TravelRules } from '@crit-fumble/core-engine/system'
+import type { Logged } from '@crit-fumble/core-engine/types/system/actions'
+import type { TravelRules } from '@crit-fumble/core-engine/types/system/system'
 import { exhausting } from './environment.ts'
 import { extendedTravelDc, fastestPace, PACES, secondsToJourney, TERRAIN_MAX_PACE, TRAVEL_HOURS_PER_DAY, type Pace, type TravelTerrain } from './movement.ts'
 import type { State } from './state.ts'

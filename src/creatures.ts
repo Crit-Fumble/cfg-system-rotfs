@@ -4,11 +4,11 @@
  * made from one, at its average Hit Points. A creature given none fights as the SRD's Commoner.
  */
 import { pictureOf } from './sprites.ts'
-import type { CreatureKind } from '@crit-fumble/core-engine/models/creature'
-import type { OwnSpeeds } from '@crit-fumble/core-engine/models/movement'
-import type { StatBlockSummary } from '@crit-fumble/core-engine/models/system'
+import type { CreatureKind } from '@crit-fumble/core-engine/types/creature'
+import type { OwnSpeeds } from '@crit-fumble/core-engine/types/movement'
+import type { StatBlockSummary } from '@crit-fumble/core-engine/types/system/info'
 import { rollKnown } from '@crit-fumble/core-engine/utils/formula'
-import type { CreatureRules } from '@crit-fumble/core-engine/system'
+import type { CreatureRules } from '@crit-fumble/core-engine/types/system/system'
 import { monsterUuid } from './actors.ts'
 import { MONSTERS } from './compendium.ts'
 import { setting, SRD52_SETTING } from './settings.ts'

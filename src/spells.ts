@@ -28,12 +28,13 @@
  *
  * A harmful cantrip is cast again each round while it stays selected, as an attack is; any other spell once.
  */
-import type { Verb } from '@crit-fumble/core-engine/models/actions'
-import type { RollView } from '@crit-fumble/core-engine/models/protocol'
-import { OPEN, type Cover } from '@crit-fumble/core-engine/utils/cover'
+import type { Verb } from '@crit-fumble/core-engine/types/actions'
+import type { RollView } from '@crit-fumble/core-engine/types/protocol/server'
+import { OPEN } from '@crit-fumble/core-engine/utils/cover'
+import type { Cover } from '@crit-fumble/core-engine/types/cover'
 import { listed } from '@crit-fumble/core-engine/utils/text'
-import type { Aimed, Logged, Outcome, Situation } from '@crit-fumble/core-engine/system'
-import type { Rng } from '@crit-fumble/core-engine/utils/dice'
+import type { Aimed, Logged, Outcome, Situation } from '@crit-fumble/core-engine/types/system/actions'
+import type { Rng } from '@crit-fumble/core-engine/types/dice'
 import { rollKnown } from '@crit-fumble/core-engine/utils/formula'
 import { dodges, edgeOf, spendEdges, strikeWith } from './attacks.ts'
 import { giantBoon } from './species.ts'

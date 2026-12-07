@@ -1,11 +1,13 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { actions } from '../src/actions.ts'
-import { OPEN, type Cover } from '@crit-fumble/core-engine/utils/cover'
+import { OPEN } from '@crit-fumble/core-engine/utils/cover'
+import type { Cover } from '@crit-fumble/core-engine/types/cover'
 import { coverOf } from '../src/cover.ts'
 import { creatures } from '../src/creatures.ts'
 import { newcomer, type State } from '../src/state.ts'
-import { NOBODY_ABOUT, type Situation } from '@crit-fumble/core-engine/system'
+import { NOBODY_ABOUT } from '@crit-fumble/core-engine/config/system'
+import type { Situation } from '@crit-fumble/core-engine/types/system/actions'
 import { scriptedRng } from '@crit-fumble/core-engine/utils/dice'
 
 const goblin = (): State => creatures.state('goblin-warrior')

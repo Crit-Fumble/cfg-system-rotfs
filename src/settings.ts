@@ -1,5 +1,5 @@
 /**
- * The Realms of the Fifth System system's world settings (@crit-fumble/core-engine/models/settings), on its own tab of World
+ * The Realms of the Fifth System system's world settings (@crit-fumble/core-engine/types/settings), on its own tab of World
  * Settings, as dnd5e's are under its namespace in Foundry: the options the SRD 5.2.1 names, and what
  * it leaves to the Game Master. A rule the SRD states is played, with no setting to turn it off; a
  * variant from outside the SRD is not offered.
@@ -12,7 +12,7 @@
  * - How many creatures share a 5-foot square while exploring, by size (walking.ts).
  * - A low obstacle in a Long Jump: a DC 10 Strength (Athletics) check to clear it, at the Game Master's option (jumping.ts).
  */
-import type { SettingField } from '@crit-fumble/core-engine/models/settings'
+import type { SettingField } from '@crit-fumble/core-engine/types/settings'
 import { settingOf } from '@crit-fumble/core-engine/utils/settings'
 import { SIZES, type Size } from './movement.ts'
 

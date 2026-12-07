@@ -4,10 +4,10 @@
  * Rating, type, size, skills and defenses, its stat block's words as its biography, and a prototype token
  * as large as it is. Its stat block's id stays with it under `flags.playtable`, which the rules play it by.
  */
-import type { WorldDocument } from '@crit-fumble/core-engine/models/documents'
+import type { WorldDocument } from '@crit-fumble/core-engine/types/documents'
 import { escapeHtml } from '@crit-fumble/core-engine/utils/text'
 import { stableId } from '@crit-fumble/core-engine/utils/ids'
-import type { DocumentPack } from '@crit-fumble/core-engine/system'
+import type { DocumentPack } from '@crit-fumble/core-engine/types/system/system'
 import { MONSTERS } from './compendium.ts'
 import type { MonsterAction, MonsterData } from './sources.ts'
 

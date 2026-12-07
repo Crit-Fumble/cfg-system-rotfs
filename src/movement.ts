@@ -7,9 +7,9 @@
  * One rule here has no number to it: a creature can't willingly end a move in a space another
  * creature occupies.
  */
-import { SCALE_ORDER, SCALES } from '@crit-fumble/core-engine/constants/scale'
-import type { GridPreset } from '@crit-fumble/core-engine/models/scale'
-import type { GridRules } from '@crit-fumble/core-engine/models/system'
+import { SCALE_ORDER, SCALES } from '@crit-fumble/core-engine/config/scale'
+import type { GridPreset } from '@crit-fumble/core-engine/types/scale'
+import type { GridRules } from '@crit-fumble/core-engine/types/system/info'
 import { gridOf } from '@crit-fumble/core-engine/utils/scale'
 
 /** Playing on a Grid: each square represents 5 feet. */
@@ -45,7 +45,7 @@ export const GRID: GridRules = {
 
 /**
  * The grids a scene of the Realms of the Fifth System system starts from: 5-foot squares, as Playing on a Grid has them, and the larger
- * scales a world is laid out at (@crit-fumble/core-engine/constants/scale), hexes from a mile across up, as journeys are told in miles.
+ * scales a world is laid out at (@crit-fumble/core-engine/config/scale), hexes from a mile across up, as journeys are told in miles.
  */
 export const GRID_PRESETS: readonly GridPreset[] = SCALE_ORDER.map(id => ({
   id, label: `${SCALES[id].label}, ${SCALES[id].cellLabel}`, grid: gridOf(SCALES[id]), use: SCALES[id].use,

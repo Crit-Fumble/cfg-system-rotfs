@@ -11,9 +11,9 @@
  * its Strength); and the Jump spell, by which a creature may once on each of its turns jump up to 30 feet by spending 10 feet of
  * movement. Out of a fight, each round is each of its turns.
  */
-import type { JumpReach } from '@crit-fumble/core-engine/models/movement'
-import type { Logged } from '@crit-fumble/core-engine/system'
-import type { Rng } from '@crit-fumble/core-engine/utils/dice'
+import type { JumpReach } from '@crit-fumble/core-engine/types/movement'
+import type { Logged } from '@crit-fumble/core-engine/types/system/actions'
+import type { Rng } from '@crit-fumble/core-engine/types/dice'
 import { abilityCheck } from './checks.ts'
 import { highJump, longJump } from './movement.ts'
 import { setting, SRD52_SETTING } from './settings.ts'

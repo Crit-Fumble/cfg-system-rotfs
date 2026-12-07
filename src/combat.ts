@@ -24,12 +24,12 @@
  * - An Unarmed Strike hits for 1 plus the Strength modifier, Bludgeoning, at the Strength modifier
  *   plus the Proficiency Bonus.
  */
-import type { FighterStatus } from '@crit-fumble/core-engine/models/actions'
-import type { RollView } from '@crit-fumble/core-engine/models/protocol'
-import type { TokenBar } from '@crit-fumble/core-engine/models/creation'
-import type { Rng } from '@crit-fumble/core-engine/utils/dice'
+import type { FighterStatus } from '@crit-fumble/core-engine/types/actions'
+import type { RollView } from '@crit-fumble/core-engine/types/protocol/server'
+import type { TokenBar } from '@crit-fumble/core-engine/types/creation'
+import type { Rng } from '@crit-fumble/core-engine/types/dice'
 import { rollKnown } from '@crit-fumble/core-engine/utils/formula'
-import type { Logged } from '@crit-fumble/core-engine/system'
+import type { Logged } from '@crit-fumble/core-engine/types/system/actions'
 import { againFormula, armorDisadvantage, d20, edgeText, exhaustionPenalty, NO_EDGE, rerollOne, signed, test, type Edge } from './checks.ts'
 import { criticalWithin5, failsSave, resistsAll, saveDisadvantages, type ConditionId } from './conditions.ts'
 import { chooses } from './prompts.ts'

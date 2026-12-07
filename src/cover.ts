@@ -7,7 +7,7 @@
  * example has a creature give (owner, 2026-11-28). A Game Master's token HUD sets any degree instead, as dnd5e's cover
  * status effects, whatever the way.
  */
-import type { Cover } from '@crit-fumble/core-engine/utils/cover'
+import type { Cover } from '@crit-fumble/core-engine/types/cover'
 import type { State } from './state.ts'
 
 export const COVER_IDS = ['half-cover', 'three-quarters-cover', 'total-cover'] as const

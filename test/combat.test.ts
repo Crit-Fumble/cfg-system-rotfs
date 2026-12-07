@@ -5,7 +5,7 @@ import { attackWith, deathSave, harm, savingThrow, statusOf, unarmedStrike } fro
 import { creatures } from '../src/creatures.ts'
 import { walking } from '../src/walking.ts'
 import { diceOf, newcomer, type State } from '../src/state.ts'
-import { NOBODY_ABOUT } from '@crit-fumble/core-engine/system'
+import { NOBODY_ABOUT } from '@crit-fumble/core-engine/config/system'
 import { scriptedRng } from '@crit-fumble/core-engine/utils/dice'
 
 /** A turn started with no one else about. */

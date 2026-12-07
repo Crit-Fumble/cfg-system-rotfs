@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { NOBODY_ABOUT, type Situation } from '@crit-fumble/core-engine/system'
+import { NOBODY_ABOUT } from '@crit-fumble/core-engine/config/system'
+import type { Situation } from '@crit-fumble/core-engine/types/system/actions'
 import { actions } from '../src/actions.ts'
 import { creatures } from '../src/creatures.ts'
 import { walking } from '../src/walking.ts'

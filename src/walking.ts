@@ -23,10 +23,11 @@
  * One down, Grappled (Speed 0), or putting on or taking off armor does not move; one Prone crawls,
  * each square taking twice as long; Heavy armor it lacks the Strength for costs 10 feet (gear.ts).
  */
-import { SQUARE_PLACES } from '@crit-fumble/core-engine/constants/map'
-import { MOVEMENT_NAME, type MovementAction } from '@crit-fumble/core-engine/models/movement'
+import { SQUARE_PLACES } from '@crit-fumble/core-engine/config/map'
+import { MOVEMENT_NAME } from '@crit-fumble/core-engine/config/movement'
+import type { MovementAction } from '@crit-fumble/core-engine/types/movement'
 import { rollKnown } from '@crit-fumble/core-engine/utils/formula'
-import type { MovementRules } from '@crit-fumble/core-engine/system'
+import type { MovementRules } from '@crit-fumble/core-engine/types/system/movement'
 import { followed, statusOf, takeDamage } from './combat.ts'
 import { incapacitated, speedZero } from './conditions.ts'
 import { clearsObstacle, jumpOf, jumpsOf, landedIn } from './jumping.ts'

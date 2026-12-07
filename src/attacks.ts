@@ -11,9 +11,10 @@
  *   the attacker further than beside it; the attacker is Prone, or Grappled and attacking anyone but
  *   its grappler.
  */
-import type { Verb } from '@crit-fumble/core-engine/models/actions'
-import { NOBODY_ABOUT, type Aimed, type Logged, type Outcome, type Situation } from '@crit-fumble/core-engine/system'
-import type { Rng } from '@crit-fumble/core-engine/utils/dice'
+import type { Verb } from '@crit-fumble/core-engine/types/actions'
+import { NOBODY_ABOUT } from '@crit-fumble/core-engine/config/system'
+import type { Aimed, Logged, Outcome, Situation } from '@crit-fumble/core-engine/types/system/actions'
+import type { Rng } from '@crit-fumble/core-engine/types/dice'
 import type { Edge } from './checks.ts'
 import { attackWith, statusOf, takeDamage, unarmedStrike } from './combat.ts'
 import { conditionsOf, edgesOf, incapacitated, speedZero } from './conditions.ts'

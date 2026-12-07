@@ -5,9 +5,9 @@
  * this game's own characters, built from SRD 5.2.1 rules alone. Each takes a starter doll as its portrait, its
  * token the portrait, standing on a pawn.
  */
-import { dollPicture } from '@crit-fumble/core-engine/constants/dolls'
-import type { CreationAnswers } from '@crit-fumble/core-engine/models/creation'
-import type { Pregen } from '@crit-fumble/core-engine/system'
+import { dollPicture } from '@crit-fumble/core-engine/config/dolls'
+import type { CreationAnswers } from '@crit-fumble/core-engine/types/creation'
+import type { Pregen } from '@crit-fumble/core-engine/types/system/system'
 
 /** A pregen drawn as a starter doll (owner, 2026-11-30: Dungeon Crawl Stone Soup's player tiles), as its portrait and its token. */
 const look = (doll: string): CreationAnswers => ({ 'look-portrait': dollPicture(doll), 'look-token': 'same', 'look-figure': ['pawn'] })
