@@ -40,7 +40,8 @@ types  <  config  <  utils  <  rules  <  index.ts
 ```
 
 A file imports its own layer and the layers below it. A type-only import counts: it is still a dependency on the layer it
-names. Code two layers share belongs in the lower one. The domains of `rules/` import one another.
+names. Code two layers share belongs in the lower one. The domains of `rules/` import one another. A test or a fixture is
+in the layer of the file beside it, and imports what that file may.
 
 Import by a relative path with its `.ts` ending (`../combat/checks.ts`); the build writes each as `.js`. Import the engine
 by the module that holds a name (`@crit-fumble/core-engine/utils/dice`). A comment names a file by its path from `src/`
@@ -55,12 +56,38 @@ A module exports only what it holds, never a name from another module, so each n
 
 ## Tests
 
-A test sits beside the file it tests: `foo.ts` is tested by `foo.test.ts`, and by `foo.<aspect>.test.ts` when it has more
-than one. A fixture several tests share sits beside the file it stands for, as `foo.fixture.ts` (or `.json`). The parsers'
-test is `tools/srd/parse.test.ts`.
+Each kind of test has one home, and reaches only as far as its home allows.
 
-`npm test` runs `node --test` over `src/**/*.test.ts` and `tools/**/*.test.ts`. The build leaves every test and fixture
-out of `dist/`, so none is published.
+- **A unit test** proves one file. It sits beside it: `foo.ts` is tested by `foo.test.ts`, and by `foo.<aspect>.test.ts`
+  when it has more than one. It imports what `foo.ts` may import, its own layer and the layers below, so a rule's test
+  plays through other rules and builds a character with `rules/character/characters.ts`, never through the package root.
+- **An integration test** proves several files together, through the highest of them. It sits beside that file, named
+  `foo.integration.test.ts` (or `foo.<aspect>.integration.test.ts`); one that plays the whole system through `index.ts`
+  sits beside `index.ts`.
+- **End-to-end tests** drive a running process as its user does. The system runs in no process of its own: a game that
+  plays it tests it end to end.
+- **A fixture** several tests share sits beside the file it stands for, as `foo.fixture.ts` (or `.json`).
+
+The parsers' test is `tools/srd/parse.test.ts`, and the layout check's sits beside it in `scripts/`. `npm test` runs the
+layout check (below), then `node --test` over `src/**/*.test.ts`, integration tests included (they need nothing outside the
+process), `tools/**/*.test.ts` and the check's own test. The build leaves every test and fixture out of `dist/`, so none
+is published.
+
+## How it is enforced
+
+- `scripts/check-layer-order.mjs` reads every file in `src/` and fails on:
+  - an import that points up a layer, a test's included;
+  - a util that does I/O, uses the network or the page, imports above `utils/` or holds module state;
+  - a `process.env` read anywhere;
+  - a module that exports a name another module holds;
+  - an `index.ts` but the package root;
+  - a file over 400 lines, and any over 800;
+  - a test or a fixture whose name does not start with the name of the file beside it;
+  - a module that imports a test or a fixture.
+
+  It also fails on a top-level entry of `src/` that its layer list does not name, and on an import it cannot resolve.
+- `scripts/check-layer-order.test.mjs` shows the check failing on each break.
+- Every rule holds at zero: there is no list of exceptions. `npm test` runs the check first, in CI as well.
 
 ## Moving a file
 

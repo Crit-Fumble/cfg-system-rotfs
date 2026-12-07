@@ -32,7 +32,7 @@
   "scripts": {
     "build": "rm -rf dist && tsc -p tsconfig.build.json && cp -R src/config/data dist/config/data && cp src/config/dcss-monsters.json dist/config/",
     "typecheck": "tsc -p tsconfig.json",
-    "test": "node --test \"src/**/*.test.ts\" \"tools/**/*.test.ts\"",
+    "test": "node scripts/check-layer-order.mjs && node --test \"src/**/*.test.ts\" \"tools/**/*.test.ts\" \"scripts/*.test.mjs\"",
     "srd:extract": "node tools/srd/extract.ts",
     "srd:parse": "node tools/srd/parse.ts",
     "prepack": "npm run build"
