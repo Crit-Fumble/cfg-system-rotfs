@@ -69,12 +69,18 @@ export const spellsNamedIn = (text: readonly string[]): SpellData[] => {
   return SPELLS.filter(spell => named.has(spell.name))
 }
 
+/** A name without the note in parentheses that ends it: "Dagger (silvered)" is "Dagger". */
+export function withoutNote(name: string): string {
+  const open = name.indexOf('(')
+  return open >= 0 && name.endsWith(')') ? name.slice(0, open).trimEnd() : name
+}
+
 /** A tool's variants, from its "**Variants:**" line: "Dice (1 SP), dragonchess (1 GP)". */
 export function toolVariants(name: string): string[] {
   const tool = EQUIPMENT.tools.find(each => each.name === name)
   const line = tool?.text.find(each => each.startsWith('**Variants:**'))
   if (!line) return []
-  return line.replace('**Variants:**', '').split(/,\s*(?![^(]*\))/).map(each => each.replace(/\s*\(.*\)\s*$/, '').trim())
+  return line.replace('**Variants:**', '').split(/,\s*(?![^(]*\))/).map(each => withoutNote(each.trim()))
     .map(each => each.charAt(0).toUpperCase() + each.slice(1)).filter(Boolean)
 }
 
@@ -100,8 +106,11 @@ export const proficientWith = (classData: ClassData, weapon: WeaponData): boolea
 export function proficientByText(text: string, weapon: WeaponData): boolean {
   if (weapon.category === 'Simple') return /Simple/.test(text)
   if (!/Martial/.test(text)) return false
-  const only = /Martial weapons that have the (.+) property/.exec(text)?.[1]
-  if (!only) return true
+  const lead = 'Martial weapons that have the '
+  const from = text.indexOf(lead)
+  const to = from < 0 ? -1 : text.indexOf(' property', from + lead.length)
+  if (to < 0) return true
+  const only = text.slice(from + lead.length, to)
   const properties = only.split(/ or /).map(each => each.trim())
   return weapon.properties.some(property => properties.some(wanted => property.startsWith(wanted)))
 }

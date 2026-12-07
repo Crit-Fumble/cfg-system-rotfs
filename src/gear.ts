@@ -27,7 +27,7 @@
  */
 import type { GearItemView, GearPlaceView, GearView } from '@crit-fumble/core-engine/models/gear'
 import type { Logged } from '@crit-fumble/core-engine/system'
-import { proficientByText, resolveItem, trainedByText } from './choices.ts'
+import { proficientByText, resolveItem, trainedByText, withoutNote } from './choices.ts'
 import { isLight, lit } from './lights.ts'
 import { EQUIPMENT } from './compendium.ts'
 import type { ArmorData, WeaponData } from './sources.ts'
@@ -122,7 +122,7 @@ export function carriedOf(equipment: readonly { name: string; count: number }[],
       kept.count += count
       continue
     }
-    const found = resolveItem({ name: name.replace(/\s*\(.*\)$/, ''), count, note: null })
+    const found = resolveItem({ name: withoutNote(name), count, note: null })
     byName.set(name, {
       name, count,
       ...(found && 'weapon' in found ? { weapon: weaponOf(found.weapon, proficientByText(weapons, found.weapon)) } : {}),
@@ -138,7 +138,7 @@ export function carriedOf(equipment: readonly { name: string; count: number }[],
  */
 export function givenItem(name: string, count: number, training: { weapons: string; armor: string } | null): Carried {
   if (training) return carriedOf([{ name, count }], training.weapons, training.armor)[0]!
-  const found = resolveItem({ name: name.replace(/\s*\(.*\)$/, ''), count, note: null })
+  const found = resolveItem({ name: withoutNote(name), count, note: null })
   return {
     name, count,
     ...(found && 'weapon' in found ? { weapon: weaponOf(found.weapon, true) } : {}),
