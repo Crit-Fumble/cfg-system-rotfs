@@ -15,7 +15,7 @@ import { usesOf } from './features.ts'
 import { jumpingOf, type Jumping } from './jumping.ts'
 import { sensesIn, sheetSenses } from './senses.ts'
 import { speciesUses } from './species.ts'
-import { ABILITIES, type Ability, type MonsterData } from './sources.ts'
+import { ABILITIES, type Ability, type MonsterData } from './types/sources.ts'
 import type { Sheet } from './sheet.ts'
 
 /**

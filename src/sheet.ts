@@ -9,7 +9,7 @@ import type { SheetView } from '@crit-fumble/core-engine/types/creation'
 import { castingAbility, featNamed, levelOne, modifier, proficientWith, resolveItem, signed, spellsNamedIn, trainedIn } from './choices.ts'
 import { INVOCATIONS, SKILLS } from './compendium.ts'
 import type { Choices } from './creation.ts'
-import { ABILITIES, type Ability, type Item } from './sources.ts'
+import { ABILITIES, type Ability, type Item } from './types/sources.ts'
 
 export type Sheet = {
   level: 1

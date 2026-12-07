@@ -11,7 +11,7 @@
  * ledger: a Charmed creature's charmer, a Frightened one's source (its Disadvantage applies wherever
  * the source is), and checks that need sight or hearing.
  */
-import type { Ability } from './sources.ts'
+import type { Ability } from './types/sources.ts'
 import type { State } from './state.ts'
 
 export const CONDITION_IDS = [

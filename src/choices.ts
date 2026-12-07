@@ -5,7 +5,7 @@
  */
 import type { CreationChoice, ScoreMethod } from '@crit-fumble/core-engine/types/creation'
 import { CLASSES, EQUIPMENT, FEATS, LANGUAGES, SKILLS, SPELLS } from './compendium.ts'
-import { ABILITIES, type Ability, type ArmorData, type ClassData, type Item, type SpellData, type WeaponData } from './sources.ts'
+import { ABILITIES, type Ability, type ArmorData, type ClassData, type Item, type SpellData, type WeaponData } from './types/sources.ts'
 
 /** "Character Creation", Step 3, Generate Your Scores: the Standard Array, and the Point Cost's 27 points and costs. */
 export const SCORE_METHODS: Readonly<Record<string, ScoreMethod>> = {

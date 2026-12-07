@@ -8,7 +8,7 @@
  * are taken from the caster, or round the target, as each says (shared/utils/areas.ts).
  */
 import type { ConditionId } from './conditions.ts'
-import type { Ability } from './sources.ts'
+import type { Ability } from './types/sources.ts'
 import type { Effect } from './state.ts'
 
 /** What a hit or a failed save does beyond its damage. */

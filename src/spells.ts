@@ -45,7 +45,7 @@ import { SPELLS } from './compendium.ts'
 import { empowered, FEATURE_SPELLS, raging } from './features.ts'
 import { armorStopsSpells, attackIn, fit } from './gear.ts'
 import { interruptRest } from './rests.ts'
-import { ABILITIES, type Ability, type SpellData } from './sources.ts'
+import { ABILITIES, type Ability, type SpellData } from './types/sources.ts'
 import { SPELL_EFFECTS, type Rider, type SpellEffect } from './spell-effects.ts'
 import type { Effect, State } from './state.ts'
 

@@ -7,7 +7,7 @@ import { applyFixes, type Fix } from './text.ts'
 import type {
   BackgroundData, ClassData, EquipmentData, FeatData, GlossaryData, MagicItemData, MonsterData,
   RulesSectionData, SkillData, SpeciesData, SpellData, SubclassData,
-} from '../../src/sources.ts'
+} from '../../src/types/sources.ts'
 
 const parsed = parseAll()
 const committed = (kind: string): unknown => JSON.parse(readFileSync(resolve(DATA_DIR, `${kind}.json`), 'utf8'))

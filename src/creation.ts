@@ -16,7 +16,7 @@ import {
   masterable, masteries, optionsIn, plainChoice, SCORE_METHODS, SCORE_MOST, skillChoices, SPELLBOOK_SPELLS, spellChoice, toolVariants,
 } from './choices.ts'
 import { ALIGNMENTS, BACKGROUNDS, CLASSES, FEATS, INVOCATIONS, SPECIES } from './compendium.ts'
-import { ABILITIES, type Ability, type BackgroundData, type ClassData, type SpeciesData, type StartingEquipment } from './sources.ts'
+import { ABILITIES, type Ability, type BackgroundData, type ClassData, type SpeciesData, type StartingEquipment } from './types/sources.ts'
 
 /** An Origin feat a character takes, where from, and the choices it asks for. */
 type FeatChoice = { name: string; from: string; list: string | null; cantrips: string[]; spell: string | null; ability: Ability | null; picks: string[] }

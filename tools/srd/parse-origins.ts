@@ -4,7 +4,7 @@
 import {
   ABILITIES, FEAT_CATEGORIES, type Ability, type AlignmentData, type BackgroundData, type FeatData, type Item, type LanguageData, type SpeciesData,
   type StartingEquipment, type Trait,
-} from '../../src/sources.ts'
+} from '../../src/types/sources.ts'
 import { idOf, joinLines, paragraphs, plain, sectionAt, sectionsOf, tablesOf, type Line } from './text.ts'
 
 /**

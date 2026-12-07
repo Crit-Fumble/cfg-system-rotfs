@@ -9,7 +9,7 @@ import { escapeHtml } from '@crit-fumble/core-engine/utils/text'
 import { stableId } from '@crit-fumble/core-engine/utils/ids'
 import type { DocumentPack } from '@crit-fumble/core-engine/types/system/system'
 import { MONSTERS } from './compendium.ts'
-import type { MonsterAction, MonsterData } from './sources.ts'
+import type { MonsterAction, MonsterData } from './types/sources.ts'
 
 const MONSTERS_PACK_ID = 'srd52.monsters'
 

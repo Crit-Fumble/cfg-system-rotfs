@@ -31,7 +31,7 @@ import { followed, type Taken } from './combat.ts'
 import type { ConditionId } from './conditions.ts'
 import { SIZES } from './movement.ts'
 import { chooses } from './prompts.ts'
-import type { Ability } from './sources.ts'
+import type { Ability } from './types/sources.ts'
 import type { State } from './state.ts'
 
 export const ADRENALINE_RUSH = 'adrenaline-rush'

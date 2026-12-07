@@ -30,7 +30,7 @@ import type { Logged } from '@crit-fumble/core-engine/types/system/actions'
 import { proficientByText, resolveItem, trainedByText, withoutNote } from './choices.ts'
 import { isLight, lit } from './lights.ts'
 import { EQUIPMENT } from './compendium.ts'
-import type { ArmorData, WeaponData } from './sources.ts'
+import type { ArmorData, WeaponData } from './types/sources.ts'
 import { diceOf, type Attack, type State } from './state.ts'
 
 type Range = { normal: number; long: number }

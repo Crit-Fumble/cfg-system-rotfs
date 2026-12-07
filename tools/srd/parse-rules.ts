@@ -5,7 +5,7 @@
  * Magic Items and Monsters), each at the size of its own heading, with the tables printed in it; the classes' subclasses with their
  * features; and the magic items, each with its category, rarity and whether it needs attunement.
  */
-import type { GlossaryData, MagicItemData, RulesSectionData, SubclassData } from '../../src/sources.ts'
+import type { GlossaryData, MagicItemData, RulesSectionData, SubclassData } from '../../src/types/sources.ts'
 import { headingOf, idOf, paragraphs, plain, sectionAt, sectionsOf, tablesOf, type Line } from './text.ts'
 
 /** Two headings of one size with nothing between them are one, its title wrapped onto a second line. */

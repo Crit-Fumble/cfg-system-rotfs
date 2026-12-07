@@ -13,7 +13,7 @@ import { bag, num, type Bag } from './actor-reading.ts'
 import { entryId, SPELLS } from './compendium.ts'
 import { fit, givenItem, SHIELD, type Carried } from './gear.ts'
 import type { Sheet } from './sheet.ts'
-import type { Ability } from './sources.ts'
+import type { Ability } from './types/sources.ts'
 import { PLAYED_SPELLS } from './spells.ts'
 import { COINS, type State } from './state.ts'
 

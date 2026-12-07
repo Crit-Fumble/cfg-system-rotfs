@@ -4,7 +4,7 @@
  * (its ability and DC), how often it may be used ("Recharge 5–6", "3/Day"), and a Multiattack's
  * attacks by name and count. Anything else stays text for a Game Master.
  */
-import type { MonsterAction, MonsterAttack } from '../../src/sources.ts'
+import type { MonsterAction, MonsterAttack } from '../../src/types/sources.ts'
 
 const COUNTS: Readonly<Record<string, number>> = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6 }
 const ATTACK = /^(Melee or Ranged|Melee|Ranged) Attack Roll: ([+−-]\d+)(?: to hit)?(?: \([^)]*\))?,/

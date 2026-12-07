@@ -37,7 +37,7 @@ import { heroicReroll, relentless, speciesSaveEdge } from './species.ts'
 import { inspiration, rageResists, raging } from './features.ts'
 import { martialArtsNow } from './gear.ts'
 import { interruptRest } from './rests.ts'
-import type { Ability } from './sources.ts'
+import type { Ability } from './types/sources.ts'
 import type { Attack, Effect, State } from './state.ts'
 
 const DEATH_SAVE_DC = 10

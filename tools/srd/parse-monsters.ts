@@ -5,7 +5,7 @@
  * and its traits, actions, bonus actions, reactions and legendary actions, an attack or a save read
  * out of each where its text has one (parse-monster-actions.ts).
  */
-import type { MonsterAction, MonsterData } from '../../src/sources.ts'
+import type { MonsterAction, MonsterData } from '../../src/types/sources.ts'
 import { actionOf, multiattackOf } from './parse-monster-actions.ts'
 import { headingOf, idOf, joinLines, plain, sectionAt, sectionsOf, type Line } from './text.ts'
 

@@ -6,7 +6,7 @@
  */
 import type { RollData } from '@crit-fumble/core-engine/types/formula'
 import { SKILLS } from './compendium.ts'
-import { ABILITIES, type Ability } from './sources.ts'
+import { ABILITIES, type Ability } from './types/sources.ts'
 import type { State } from './state.ts'
 
 /** dnd5e's three-letter keys for the abilities and the skills. */

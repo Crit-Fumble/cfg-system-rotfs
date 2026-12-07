@@ -2,7 +2,7 @@
  * The SRD's spells, from "Spell Descriptions": each spell's level, school and classes, its casting
  * time, range, components and duration, and its text.
  */
-import type { SpellData } from '../../src/sources.ts'
+import type { SpellData } from '../../src/types/sources.ts'
 import { idOf, joinLines, paragraphs, plain, sectionAt, sectionsOf, type Line } from './text.ts'
 
 /** The value of "**Label:**" among a spell's opening lines, wrapped lines joined. Some spells say "Component" for "Components". */

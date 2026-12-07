@@ -10,7 +10,7 @@
 import { bag, num, type Bag } from './actor-reading.ts'
 import { SKILLS } from './compendium.ts'
 import { fit } from './gear.ts'
-import { ABILITIES, type Ability } from './sources.ts'
+import { ABILITIES, type Ability } from './types/sources.ts'
 import type { State } from './state.ts'
 
 /** The lowest and highest an ability score is (SRD 5.2.1: "a score from 1 to 20, although some monsters have a score as high as 30"). */

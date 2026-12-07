@@ -2,7 +2,7 @@
  * The SRD's equipment, from "Equipment": the weapons and armor tables (each printed in two halves,
  * a column of the page apiece, joined here row by row), the tools, and the adventuring gear.
  */
-import type { ArmorData, EquipmentData, GearData, ToolData, WeaponData } from '../../src/sources.ts'
+import type { ArmorData, EquipmentData, GearData, ToolData, WeaponData } from '../../src/types/sources.ts'
 import { idOf, paragraphs, plain, sectionAt, sectionsOf, tablesOf, type Line, type Table } from './text.ts'
 
 const isGroup = (row: readonly string[]): boolean => row.length === 1 && /^_[^_]+_$/.test(row[0]!)

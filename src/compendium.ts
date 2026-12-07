@@ -9,7 +9,7 @@ import { coverageOf } from './coverage.ts'
 import type {
   AlignmentData, BackgroundData, ClassData, EquipmentData, FeatData, GlossaryData, InvocationData, LanguageData, MagicItemData, MonsterData,
   RulesSectionData, SkillData, SpeciesData, SpellData, SubclassData,
-} from './sources.ts'
+} from './types/sources.ts'
 
 const read = <T>(kind: string): T => JSON.parse(readFileSync(new URL(`./data/${kind}.json`, import.meta.url), 'utf8')) as T
 
