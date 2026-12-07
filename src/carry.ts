@@ -13,7 +13,7 @@
  *   that changed its gear starts it as the new gear does.
  */
 import { fit } from './gear.ts'
-import type { State } from './state.ts'
+import type { State } from './types/state.ts'
 
 /** What play changes of a state and the sheet never gives: these carry over as they are. */
 const PLAYED = [

@@ -7,7 +7,7 @@
  * none deciding, each is used. Luck and Relentless Endurance are used unasked unless the player says
  * otherwise.
  */
-import type { State } from './state.ts'
+import type { State } from './types/state.ts'
 
 /** Each choice: its id, what its prompt says, and whether it is used unasked unless its player says to be asked. */
 export const CHOICES = [

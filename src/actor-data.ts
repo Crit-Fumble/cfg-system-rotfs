@@ -7,11 +7,13 @@
  * its size and the damage types and conditions it shrugs. Its Armor Class is written as dnd5e's flat value and not read:
  * it follows what it wears. Its embedded Items, its build and what it carries, are actor-items.ts's.
  */
-import { bag, num, type Bag } from './actor-reading.ts'
+import type { Bag } from './types/documents.ts'
+import type { State } from './types/state.ts'
+import { bag, num } from './actor-reading.ts'
 import { SKILLS } from './compendium.ts'
 import { fit } from './gear.ts'
-import { ABILITIES, type Ability } from './types/sources.ts'
-import type { State } from './state.ts'
+import { ABILITIES } from './config/abilities.ts'
+import type { Ability } from './types/sources.ts'
 
 /** The lowest and highest an ability score is (SRD 5.2.1: "a score from 1 to 20, although some monsters have a score as high as 30"). */
 const SCORE = { least: 1, most: 30 }

@@ -3,7 +3,7 @@ import { test } from 'node:test'
 import { defaultOptions } from '@crit-fumble/core-engine/utils/options'
 import { effectId, effectsOf, stateWithEffects } from './actor-effects.ts'
 import { srd52 } from './index.ts'
-import type { State } from './state.ts'
+import type { State } from './types/state.ts'
 import { FIGHTER_ANSWERS } from './creation.fixture.ts'
 
 function fighter(): State {

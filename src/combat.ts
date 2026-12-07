@@ -30,15 +30,16 @@ import type { TokenBar } from '@crit-fumble/core-engine/types/creation'
 import type { Rng } from '@crit-fumble/core-engine/types/dice'
 import { rollKnown } from '@crit-fumble/core-engine/utils/formula'
 import type { Logged } from '@crit-fumble/core-engine/types/system/actions'
-import { againFormula, armorDisadvantage, d20, edgeText, exhaustionPenalty, NO_EDGE, rerollOne, signed, test, type Edge } from './checks.ts'
-import { criticalWithin5, failsSave, resistsAll, saveDisadvantages, type ConditionId } from './conditions.ts'
+import type { ConditionId, Edge, Taken } from './types/combat.ts'
+import type { Attack, Effect, State } from './types/state.ts'
+import { againFormula, armorDisadvantage, d20, edgeText, exhaustionPenalty, NO_EDGE, rerollOne, signed, test } from './checks.ts'
+import { criticalWithin5, failsSave, resistsAll, saveDisadvantages } from './conditions.ts'
 import { chooses } from './prompts.ts'
 import { heroicReroll, relentless, speciesSaveEdge } from './species.ts'
 import { inspiration, rageResists, raging } from './features.ts'
 import { martialArtsNow } from './gear.ts'
 import { interruptRest } from './rests.ts'
 import type { Ability } from './types/sources.ts'
-import type { Attack, Effect, State } from './state.ts'
 
 const DEATH_SAVE_DC = 10
 const CONCENTRATION_LEAST_DC = 10
@@ -107,9 +108,6 @@ const d20Die = (state: State): string | undefined => {
 
 /** Damage of a type dealt to one. */
 type Dealt = { amount: number; type: string }
-
-/** What damage taken came to: how much, after its defenses; what followed, each in words to follow its name; and the rolls it took. */
-export type Taken = { taken: number; after: string[]; rolls: RollView[] }
 
 /**
  * Takes damage, as the rules weigh it ("Order of Application"): each type's total by itself, the Resistance cantrip's die off

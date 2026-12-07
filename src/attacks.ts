@@ -15,7 +15,8 @@ import type { Verb } from '@crit-fumble/core-engine/types/actions'
 import { NOBODY_ABOUT } from '@crit-fumble/core-engine/config/system'
 import type { Aimed, Logged, Outcome, Situation } from '@crit-fumble/core-engine/types/system/actions'
 import type { Rng } from '@crit-fumble/core-engine/types/dice'
-import type { Edge } from './checks.ts'
+import type { Edge } from './types/combat.ts'
+import type { Attack, State } from './types/state.ts'
 import { attackWith, statusOf, takeDamage, unarmedStrike } from './combat.ts'
 import { conditionsOf, edgesOf, incapacitated, speedZero } from './conditions.ts'
 import { empowered } from './features.ts'
@@ -23,7 +24,6 @@ import { coverBonus, coverOf } from './cover.ts'
 import { ATTACK, attackIn, outOf, untrainedArmor, weaponIn, weaponReach } from './gear.ts'
 import { mastered } from './mastery.ts'
 import { giantBoon } from './species.ts'
-import type { Attack, State } from './state.ts'
 
 const FEET_PER_SQUARE = 5
 /** Everyone reaches 5 feet, with an Unarmed Strike if nothing else. */

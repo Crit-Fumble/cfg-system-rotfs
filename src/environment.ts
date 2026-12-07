@@ -34,8 +34,9 @@ import { NO_EDGE } from './checks.ts'
 import { followed, savingThrow, takeDamage } from './combat.ts'
 import { EQUIPMENT } from './compendium.ts'
 import { exhaust, setCondition } from './conditions.ts'
-import { ABILITIES, type Ability } from './types/sources.ts'
-import type { State } from './state.ts'
+import { ABILITIES } from './config/abilities.ts'
+import type { Ability } from './types/sources.ts'
+import type { State } from './types/state.ts'
 
 const ROUNDS_A_MINUTE = 10
 const ROUNDS_AN_HOUR = 600

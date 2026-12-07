@@ -3,7 +3,7 @@ import { test } from 'node:test'
 import { actions } from './actions.ts'
 import { srd52 } from './index.ts'
 import { PREGENS } from './pregens.ts'
-import type { State } from './state.ts'
+import type { State } from './types/state.ts'
 import { defaultOptions } from '@crit-fumble/core-engine/utils/options'
 
 /** Tamsin Vale, a Fighter at level 1 with 12 Hit Points, trained in Martial weapons. */

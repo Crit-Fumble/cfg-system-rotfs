@@ -1,9 +1,10 @@
 /**
  * The SRD's backgrounds, species and feats, from "Character Origins" and "Feats".
  */
-import {
-  ABILITIES, FEAT_CATEGORIES, type Ability, type AlignmentData, type BackgroundData, type FeatData, type Item, type LanguageData, type SpeciesData,
-  type StartingEquipment, type Trait,
+import type { EveryOf } from '@crit-fumble/core-engine/types/lists'
+import { ABILITIES } from '../../src/config/abilities.ts'
+import type {
+  Ability, AlignmentData, BackgroundData, FeatCategory, FeatData, Item, LanguageData, SpeciesData, StartingEquipment, Trait,
 } from '../../src/types/sources.ts'
 import { idOf, joinLines, paragraphs, plain, sectionAt, sectionsOf, tablesOf, type Line } from './text.ts'
 
@@ -113,6 +114,10 @@ export function species(lines: readonly Line[]): SpeciesData[] {
     }
   })
 }
+
+/** The feat categories, in the order of their sections in "Feats". */
+const featCategories = ['Origin', 'General', 'Fighting Style', 'Epic Boon'] as const
+const FEAT_CATEGORIES: EveryOf<FeatCategory, typeof featCategories> = featCategories
 
 export function feats(lines: readonly Line[]): FeatData[] {
   const found: FeatData[] = []

@@ -5,7 +5,8 @@ import type { Situation } from '@crit-fumble/core-engine/types/system/actions'
 import { actions } from './actions.ts'
 import { creatures } from './creatures.ts'
 import { walking } from './walking.ts'
-import { newcomer, type State } from './state.ts'
+import type { State } from './types/state.ts'
+import { newcomer } from './state.ts'
 import { scriptedRng } from '@crit-fumble/core-engine/utils/dice'
 
 /** A turn started with no one else about. */

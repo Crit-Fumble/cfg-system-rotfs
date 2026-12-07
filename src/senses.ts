@@ -13,8 +13,8 @@ import type { SenseRules } from '@crit-fumble/core-engine/types/system/system'
 import { SPECIES } from './compendium.ts'
 import { conditionsOf } from './conditions.ts'
 import { shedLight } from './lights.ts'
-import type { Sheet } from './sheet.ts'
-import type { State } from './state.ts'
+import type { Sheet } from './types/character.ts'
+import type { State } from './types/state.ts'
 
 type Ranges = { darkvision: number; blindsight: number; truesight: number }
 

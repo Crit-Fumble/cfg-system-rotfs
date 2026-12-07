@@ -9,13 +9,16 @@
  */
 import { createHash } from 'node:crypto'
 import { escapeHtml } from '@crit-fumble/core-engine/utils/text'
-import { bag, num, type Bag } from './actor-reading.ts'
+import type { Bag } from './types/documents.ts'
+import type { Carried } from './types/equipment.ts'
+import type { Sheet } from './types/character.ts'
+import type { State } from './types/state.ts'
+import { bag, num } from './actor-reading.ts'
 import { entryId, SPELLS } from './compendium.ts'
-import { fit, givenItem, SHIELD, type Carried } from './gear.ts'
-import type { Sheet } from './sheet.ts'
+import { fit, givenItem, SHIELD } from './gear.ts'
 import type { Ability } from './types/sources.ts'
 import { PLAYED_SPELLS } from './spells.ts'
-import { COINS, type State } from './state.ts'
+import { COINS } from './state.ts'
 
 /** An Item as a dnd5e Actor embeds it: its id, name, kind and data, and whatever else Foundry keeps on it. */
 export type EmbeddedItem = { _id: string; name: string; type: string; system: Bag; [field: string]: unknown }

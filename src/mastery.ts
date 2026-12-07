@@ -19,7 +19,7 @@ import type { Outcome } from '@crit-fumble/core-engine/types/system/actions'
 import type { Rng } from '@crit-fumble/core-engine/types/dice'
 import { followed, savingThrow, takeDamage } from './combat.ts'
 import { SIZES } from './movement.ts'
-import type { Attack, State } from './state.ts'
+import type { Attack, State } from './types/state.ts'
 
 const VEX_TURNS = 2
 const PUSH_FEET = 10

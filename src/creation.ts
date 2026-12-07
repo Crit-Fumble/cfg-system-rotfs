@@ -16,40 +16,9 @@ import {
   masterable, masteries, optionsIn, plainChoice, SCORE_METHODS, SCORE_MOST, skillChoices, SPELLBOOK_SPELLS, spellChoice, toolVariants,
 } from './choices.ts'
 import { ALIGNMENTS, BACKGROUNDS, CLASSES, FEATS, INVOCATIONS, SPECIES } from './compendium.ts'
-import { ABILITIES, type Ability, type BackgroundData, type ClassData, type SpeciesData, type StartingEquipment } from './types/sources.ts'
-
-/** An Origin feat a character takes, where from, and the choices it asks for. */
-type FeatChoice = { name: string; from: string; list: string | null; cantrips: string[]; spell: string | null; ability: Ability | null; picks: string[] }
-
-/** Everything a character's answers chose, as the sheet is worked out from. */
-export type Choices = {
-  classData: ClassData
-  classSkills: string[]
-  classKit: StartingEquipment[number]
-  masteries: string[]
-  fightingStyle: string | null
-  order: string | null
-  expertise: string[]
-  classLanguages: string[]
-  classTools: string[]
-  invocations: string[]
-  cantrips: string[]
-  prepared: string[]
-  spellbook: string[]
-  background: BackgroundData
-  increases: Partial<Record<Ability, number>>
-  backgroundKit: StartingEquipment[number]
-  backgroundTool: string
-  feats: FeatChoice[]
-  species: SpeciesData
-  size: string
-  lineage: { name: string; text: string[]; ability: Ability | null } | null
-  speciesSkills: string[]
-  languages: string[]
-  scores: Record<Ability, number>
-  alignment: string
-  backstory: string
-}
+import { ABILITIES } from './config/abilities.ts'
+import type { Ability, StartingEquipment } from './types/sources.ts'
+import type { Choices, FeatChoice } from './types/character.ts'
 
 const BACKSTORY_MAX = 2000
 const MAGIC_INITIATE_LISTS = ['Cleric', 'Druid', 'Wizard']

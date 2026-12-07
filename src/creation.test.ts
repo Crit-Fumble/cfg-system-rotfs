@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import type { CreationAnswers } from '@crit-fumble/core-engine/types/creation'
 import { srd52 } from './index.ts'
-import type { Sheet } from './sheet.ts'
+import type { Sheet } from './types/character.ts'
 import { FIGHTER_ANSWERS } from './creation.fixture.ts'
 
 const OPTIONS = { scores: ['standard-array', 'point-cost'], level: '1', equipment: 'choice' }

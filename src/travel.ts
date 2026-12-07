@@ -8,8 +8,9 @@
 import type { Logged } from '@crit-fumble/core-engine/types/system/actions'
 import type { TravelRules } from '@crit-fumble/core-engine/types/system/system'
 import { exhausting } from './environment.ts'
-import { extendedTravelDc, fastestPace, PACES, secondsToJourney, TERRAIN_MAX_PACE, TRAVEL_HOURS_PER_DAY, type Pace, type TravelTerrain } from './movement.ts'
-import type { State } from './state.ts'
+import type { Pace, TravelTerrain } from './types/movement.ts'
+import type { State } from './types/state.ts'
+import { extendedTravelDc, fastestPace, PACES, secondsToJourney, TERRAIN_MAX_PACE, TRAVEL_HOURS_PER_DAY } from './movement.ts'
 import { speedOf } from './walking.ts'
 
 const HOUR = 3600

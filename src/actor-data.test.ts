@@ -4,8 +4,8 @@ import { test } from 'node:test'
 import { defaultOptions } from '@crit-fumble/core-engine/utils/options'
 import { stateWith, systemOf } from './actor-data.ts'
 import { srd52 } from './index.ts'
-import type { Sheet } from './sheet.ts'
-import type { State } from './state.ts'
+import type { Sheet } from './types/character.ts'
+import type { State } from './types/state.ts'
 import { FIGHTER_ANSWERS } from './creation.fixture.ts'
 
 type Bag = Record<string, Record<string, unknown>>

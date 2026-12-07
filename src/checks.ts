@@ -9,16 +9,15 @@ import { rollDice } from '@crit-fumble/core-engine/utils/dice'
 import type { Rng } from '@crit-fumble/core-engine/types/dice'
 import { rollKnown } from '@crit-fumble/core-engine/utils/formula'
 import { SKILLS } from './compendium.ts'
-import { TRAVEL_PACE, type PaceCheck } from './movement.ts'
+import type { PaceCheck } from './types/movement.ts'
+import type { State } from './types/state.ts'
+import { TRAVEL_PACE } from './movement.ts'
 import { edgesOf } from './conditions.ts'
 import { inspiration, raging } from './features.ts'
 import { untrainedArmor } from './gear.ts'
 import { chooses } from './prompts.ts'
 import { heroicReroll, lucky } from './species.ts'
-import type { State } from './state.ts'
-
-/** Why a roll has Advantage, and why Disadvantage: each a short reason ("Help", "long range"). */
-export type Edge = { advantage: string[]; disadvantage: string[] }
+import type { Edge } from './types/combat.ts'
 
 export const NO_EDGE: Edge = { advantage: [], disadvantage: [] }
 const D20 = 20

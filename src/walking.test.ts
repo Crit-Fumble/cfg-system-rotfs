@@ -4,7 +4,8 @@ import { scriptedRng } from '@crit-fumble/core-engine/utils/dice'
 import { abilityCheck } from './checks.ts'
 import { travel } from './travel.ts'
 import { walking } from './walking.ts'
-import { newcomer, type State } from './state.ts'
+import type { State } from './types/state.ts'
+import { newcomer } from './state.ts'
 
 const DASH = ['dash']
 const BOTH = ['dash', 'dash-bonus']

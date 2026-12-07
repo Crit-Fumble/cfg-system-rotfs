@@ -11,14 +11,16 @@
  * ledger: a Charmed creature's charmer, a Frightened one's source (its Disadvantage applies wherever
  * the source is), and checks that need sight or hearing.
  */
+import type { EveryOf } from '@crit-fumble/core-engine/types/lists'
 import type { Ability } from './types/sources.ts'
-import type { State } from './state.ts'
+import type { State } from './types/state.ts'
+import type { ConditionId } from './types/combat.ts'
 
-export const CONDITION_IDS = [
+const conditionIds = [
   'blinded', 'charmed', 'deafened', 'exhaustion', 'frightened', 'grappled', 'incapacitated', 'invisible', 'paralyzed', 'petrified',
   'poisoned', 'prone', 'restrained', 'stunned', 'unconscious',
 ] as const
-export type ConditionId = (typeof CONDITION_IDS)[number]
+export const CONDITION_IDS: EveryOf<ConditionId, typeof conditionIds> = conditionIds
 
 type Edge = 'advantage' | 'disadvantage'
 

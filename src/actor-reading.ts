@@ -3,7 +3,8 @@
  * documents API: an object, or none; and a number, as play may use it: finite, within plus or minus 99,999, and to four
  * places, so a formula built from it reads (no exponent, as 1e+22 would print).
  */
-export type Bag = Record<string, unknown>
+
+import type { Bag } from './types/documents.ts'
 
 /** The most a number read from an Actor may be, either way. */
 const MOST_READ = 99_999

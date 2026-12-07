@@ -3,7 +3,8 @@ import { test } from 'node:test'
 import { actions } from './actions.ts'
 import { carriedOf } from './gear.ts'
 import { senses } from './senses.ts'
-import { newcomer, type State } from './state.ts'
+import type { State } from './types/state.ts'
+import { newcomer } from './state.ts'
 import { scriptedRng } from '@crit-fumble/core-engine/utils/dice'
 
 const carrying = (...items: [string, number][]): State => ({ ...newcomer(), gear: carriedOf(items.map(([name, count]) => ({ name, count })), '', '') })

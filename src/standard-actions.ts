@@ -47,7 +47,7 @@ import { martialArtsNow, stealthHindered } from './gear.ts'
 import { speedZero } from './conditions.ts'
 import { SIZES, standUpCost } from './movement.ts'
 import { savingThrow, stabilize, statusOf } from './combat.ts'
-import type { State } from './state.ts'
+import type { State } from './types/state.ts'
 import { speedOf, walking } from './walking.ts'
 
 const HIDE_DC = 15

@@ -8,10 +8,12 @@
  * status effects, whatever the way.
  */
 import type { Cover } from '@crit-fumble/core-engine/types/cover'
-import type { State } from './state.ts'
+import type { EveryOf } from '@crit-fumble/core-engine/types/lists'
+import type { State } from './types/state.ts'
+import type { CoverId } from './types/combat.ts'
 
-export const COVER_IDS = ['half-cover', 'three-quarters-cover', 'total-cover'] as const
-export type CoverId = (typeof COVER_IDS)[number]
+const coverIds = ['half-cover', 'three-quarters-cover', 'total-cover'] as const
+export const COVER_IDS: EveryOf<CoverId, typeof coverIds> = coverIds
 
 /** Each degree: its name, its token HUD button's Board Game Icons name, and what it adds to AC and Dexterity saving throws. */
 export const COVER: Readonly<Record<CoverId, { name: string; icon: string; bonus: number }>> = {

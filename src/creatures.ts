@@ -12,7 +12,8 @@ import type { CreatureRules } from '@crit-fumble/core-engine/types/system/system
 import { monsterUuid } from './actors.ts'
 import { MONSTERS } from './compendium.ts'
 import { setting, SRD52_SETTING } from './settings.ts'
-import { creatureStateOf, type State } from './state.ts'
+import type { State } from './types/state.ts'
+import { creatureStateOf } from './state.ts'
 
 const OWN_WAYS = ['climb', 'swim', 'fly', 'burrow'] as const
 const DEFAULT_BLOCK = 'commoner'

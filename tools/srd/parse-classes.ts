@@ -6,7 +6,8 @@
  * other columns are named by EXTRA_COLUMNS below, which says what the SRD's table headings say for
  * each class.
  */
-import { ABILITIES, type Ability, type ClassData, type ClassLevel, type InvocationData, type SkillData } from '../../src/types/sources.ts'
+import { ABILITIES } from '../../src/config/abilities.ts'
+import type { Ability, ClassData, ClassLevel, InvocationData, SkillData } from '../../src/types/sources.ts'
 import { field, startingEquipment } from './parse-origins.ts'
 import { idOf, paragraphs, plain, sectionAt, sectionsOf, tablesOf, type Line } from './text.ts'
 

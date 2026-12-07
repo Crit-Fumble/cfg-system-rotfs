@@ -8,9 +8,11 @@
  * creature occupies.
  */
 import { SCALE_ORDER, SCALES } from '@crit-fumble/core-engine/config/scale'
+import type { EveryOf } from '@crit-fumble/core-engine/types/lists'
 import type { GridPreset } from '@crit-fumble/core-engine/types/scale'
 import type { GridRules } from '@crit-fumble/core-engine/types/system/info'
 import { gridOf } from '@crit-fumble/core-engine/utils/scale'
+import type { Movement, Other, Pace, PaceCheck, Size, TravelTerrain } from './types/movement.ts'
 
 /** Playing on a Grid: each square represents 5 feet. */
 export const FEET_PER_SQUARE = 5
@@ -57,16 +59,14 @@ export const ROUND_SECONDS = 6
 /** A Speed in squares: the Speed divided by 5. */
 export const squaresOf = (feet: number): number => Math.floor(feet / FEET_PER_SQUARE)
 
-export const SIZES = ['Tiny', 'Small', 'Medium', 'Large', 'Huge', 'Gargantuan'] as const
-export type Size = (typeof SIZES)[number]
+const sizes = ['Tiny', 'Small', 'Medium', 'Large', 'Huge', 'Gargantuan'] as const
+export const SIZES: EveryOf<Size, typeof sizes> = sizes
 
 /** Creature Size and Space: the side, in feet, of the square space a creature of each size occupies. */
 export const SPACE_FEET: Record<Size, number> = { Tiny: 2.5, Small: 5, Medium: 5, Large: 10, Huge: 15, Gargantuan: 20 }
 
 /** The squares along one side of a creature's space. A Tiny creature takes a square too, and shares it four to a square. */
 export const squaresAcross = (size: Size): number => Math.max(1, SPACE_FEET[size] / FEET_PER_SQUARE)
-
-export type Movement = 'walking' | 'climbing' | 'swimming' | 'crawling'
 
 /**
  * The feet of movement it costs to move `feet`. Every foot in Difficult Terrain costs 1 extra
@@ -95,9 +95,6 @@ export const standUpCost = (speed: number): number => Math.floor(speed / 2)
 /** Mounting and Dismounting: either costs movement equal to half your Speed. */
 export const mountCost = (speed: number): number => Math.floor(speed / 2)
 
-/** Another creature, as one moving around it sees it. */
-export type Other = { size: Size; ally: boolean; incapacitated: boolean }
-
 /**
  * Moving around Other Creatures: a creature can pass through the space of an ally, of an
  * Incapacitated creature, of a Tiny creature, or of one two sizes larger or smaller than itself.
@@ -119,9 +116,8 @@ export function highJump(strengthModifier: number, runningStart: boolean): numbe
   return runningStart ? running : Math.floor(running / 2)
 }
 
-export const PACES = ['slow', 'normal', 'fast'] as const
-export type Pace = (typeof PACES)[number]
-export type PaceCheck = 'Perception' | 'Survival' | 'Stealth'
+const paces = ['slow', 'normal', 'fast'] as const
+export const PACES: EveryOf<Pace, typeof paces> = paces
 
 /**
  * Travel Pace: how far a group moves outside combat, and what the pace does to its Wisdom
@@ -154,8 +150,7 @@ export const secondsToJourney = (miles: number, pace: Pace): number => (miles / 
 export const TERRAIN_MAX_PACE = {
   Arctic: 'fast', Coastal: 'normal', Desert: 'normal', Forest: 'normal', Grassland: 'fast', Hill: 'normal', Mountain: 'slow', Swamp: 'slow',
   Underdark: 'normal', Urban: 'normal',
-} as const satisfies Record<string, Pace>
-export type TravelTerrain = keyof typeof TERRAIN_MAX_PACE
+} as const satisfies Readonly<Record<TravelTerrain, Pace>>
 
 /**
  * The fastest pace a group can keep on a journey: the terrain's, one step faster on a good

@@ -44,8 +44,9 @@ import { speciesVerbs, takeSpecies } from './species.ts'
 import { cast, castingDone, effectsTurn, effectsTurnEnd, spellVerbs, verbal } from './spells.ts'
 import { standardVerbs, takeStandard } from './standard-actions.ts'
 import { SKILLS } from './compendium.ts'
-import { ABILITIES, type Ability } from './types/sources.ts'
-import type { State } from './state.ts'
+import { ABILITIES } from './config/abilities.ts'
+import type { Ability } from './types/sources.ts'
+import type { State } from './types/state.ts'
 
 export { PLAYED_SPELLS, roundsOf } from './spells.ts'
 

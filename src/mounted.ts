@@ -8,7 +8,7 @@ import type { Rng } from '@crit-fumble/core-engine/types/dice'
 import type { Logged } from '@crit-fumble/core-engine/types/system/actions'
 import type { Unseating } from '@crit-fumble/core-engine/types/system/movement'
 import { savingThrow } from './combat.ts'
-import type { State } from './state.ts'
+import type { State } from './types/state.ts'
 
 const STAY_ON_DC = 10
 

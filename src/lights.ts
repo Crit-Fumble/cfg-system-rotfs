@@ -15,7 +15,7 @@
  */
 import type { Verb } from '@crit-fumble/core-engine/types/actions'
 import type { Logged } from '@crit-fumble/core-engine/types/system/actions'
-import type { State } from './state.ts'
+import type { State } from './types/state.ts'
 
 /** A light's Bright and Dim reach in feet, how long it burns in rounds (or on Oil), and a Bullseye's Cone. */
 type LightKind = { bright: number; dim: number; burns: number | 'oil'; cone?: true; hood?: true }

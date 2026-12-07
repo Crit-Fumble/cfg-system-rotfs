@@ -28,7 +28,7 @@ import { fit, gearRound } from './gear.ts'
 import { burnLights } from './lights.ts'
 import { castingDone } from './spells.ts'
 import { longRested, shortRested } from './features.ts'
-import type { State } from './state.ts'
+import type { State } from './types/state.ts'
 
 export const RESTS = [{ id: 'short', label: 'Short rest' }, { id: 'long', label: 'Long rest' }] as const
 

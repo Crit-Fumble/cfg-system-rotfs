@@ -4,8 +4,9 @@
  * as dnd5e's staticID pads it), so Foundry's token HUD shows it lit. Grappled is written as play holds it, by whom, and not
  * read; Exhaustion is the Actor's level, not an effect. An effect PlayTable does not write stays as it was.
  */
-import { CONDITIONS, setCondition, SETTABLE, type ConditionId } from './conditions.ts'
-import type { State } from './state.ts'
+import type { ConditionId } from './types/combat.ts'
+import type { State } from './types/state.ts'
+import { CONDITIONS, setCondition, SETTABLE } from './conditions.ts'
 
 type Bag = Record<string, unknown>
 const bag = (value: unknown): Bag => (value && typeof value === 'object' && !Array.isArray(value) ? (value as Bag) : {})

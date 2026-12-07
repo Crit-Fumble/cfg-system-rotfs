@@ -17,24 +17,13 @@ import type { Rng } from '@crit-fumble/core-engine/types/dice'
 import { abilityCheck } from './checks.ts'
 import { highJump, longJump } from './movement.ts'
 import { setting, SRD52_SETTING } from './settings.ts'
-import type { State } from './state.ts'
+import type { State } from './types/state.ts'
+import type { Jumping } from './types/movement.ts'
 
 /** Long Jump: the DC of the Dexterity (Acrobatics) check landing in Difficult Terrain, and of the Strength (Athletics) check clearing a low obstacle. */
 const LANDING_DC = 10
 const OBSTACLE_DC = 10
 const BONUS_ACTION = 'bonus'
-
-/** A stat block's jumping traits and Bonus Actions, as their words give them. */
-export type Jumping = {
-  /** Standing Leap: its Long Jump and High Jump, with or without a running start. */
-  standing?: { long: number; high: number }
-  /** Running Leap: its Long Jump with a running start. */
-  running?: number
-  /** Leap, a Bonus Action: it jumps up to `feet` by spending `cost` feet of movement. */
-  leap?: { feet: number; cost: number }
-  /** Jumper: its jump distance by its Dexterity rather than its Strength. */
-  byDexterity?: true
-}
 
 type Said = { name: string; text: string }
 

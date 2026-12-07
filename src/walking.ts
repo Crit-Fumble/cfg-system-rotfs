@@ -34,12 +34,14 @@ import { clearsObstacle, jumpOf, jumpsOf, landedIn } from './jumping.ts'
 import { unseated } from './mounted.ts'
 import { ADRENALINE_RUSH } from './species.ts'
 import { castId } from './spells.ts'
+import type { Movement, Size } from './types/movement.ts'
+import type { State } from './types/state.ts'
 import {
-  canPassThrough, FEET_PER_SQUARE, mountCost, movementCost, ROUND_SECONDS, SIZES, SPACE_FEET, spaceIsDifficult, speedAfter, squaresAcross, type Movement,
-  standUpCost, type Size,
+  canPassThrough, FEET_PER_SQUARE, mountCost, movementCost, ROUND_SECONDS, SIZES, SPACE_FEET, spaceIsDifficult, speedAfter, squaresAcross,
+  standUpCost,
 } from './movement.ts'
 import { LARGER, setting, squareShareKey } from './settings.ts'
-import { newcomer, type State } from './state.ts'
+import { newcomer } from './state.ts'
 
 
 /** How large a Small or Tiny creature stands on the map beside a Medium one (owner, 2026-11-30); larger than true scale, to be seen. */

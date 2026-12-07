@@ -14,7 +14,8 @@
  */
 import type { SettingField } from '@crit-fumble/core-engine/types/settings'
 import { settingOf } from '@crit-fumble/core-engine/utils/settings'
-import { SIZES, type Size } from './movement.ts'
+import type { Size } from './types/movement.ts'
+import { SIZES } from './movement.ts'
 
 export const SRD52_SETTING = {
   monsterHitPoints: 'srd52.monsterHitPoints',

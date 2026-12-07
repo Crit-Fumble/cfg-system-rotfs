@@ -7,7 +7,7 @@
  */
 import type { Logged } from '@crit-fumble/core-engine/types/system/actions'
 import { fit, givenItem } from './gear.ts'
-import type { State } from './state.ts'
+import type { State } from './types/state.ts'
 
 /** The pools a Game Master sets by hand, by the short names of their bars. */
 export const BY_HAND = [{ short: 'HP', label: 'Hit Points' }, { short: 'Temp', label: 'Temporary Hit Points' }] as const

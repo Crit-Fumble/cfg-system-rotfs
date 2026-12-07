@@ -6,8 +6,7 @@
  * on; the fields beside it are what the parsers read out of that text.
  */
 
-export const ABILITIES = ['Strength', 'Dexterity', 'Constitution', 'Intelligence', 'Wisdom', 'Charisma'] as const
-export type Ability = (typeof ABILITIES)[number]
+export type Ability = 'Strength' | 'Dexterity' | 'Constitution' | 'Intelligence' | 'Wisdom' | 'Charisma'
 
 /** What every entry has. */
 export type Entry = { id: string; name: string; page: number; text: string[] }
@@ -56,9 +55,10 @@ export type SpeciesData = Entry & {
   tables: Table[]
 }
 
-export const FEAT_CATEGORIES = ['Origin', 'General', 'Fighting Style', 'Epic Boon'] as const
+export type FeatCategory = 'Origin' | 'General' | 'Fighting Style' | 'Epic Boon'
+
 export type FeatData = Entry & {
-  category: (typeof FEAT_CATEGORIES)[number]
+  category: FeatCategory
   prerequisite: string | null
   repeatable: boolean
   benefits: Trait[]
