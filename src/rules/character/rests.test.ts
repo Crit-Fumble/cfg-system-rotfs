@@ -2,7 +2,8 @@ import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { actions } from '../combat/actions.ts'
 import { harm } from '../combat/combat.ts'
-import { srd52 } from '../../index.ts'
+import { characters } from './characters.ts'
+import { START_FIELDS } from '../../config/start.ts'
 import { PREGENS } from '../../config/pregens.ts'
 import type { State } from '../../types/state.ts'
 import { newcomer } from './state.ts'
@@ -11,9 +12,9 @@ import { defaultOptions } from '@crit-fumble/core-engine/utils/options'
 
 /** A Fighter at level 1, its Constitution modifier +2, a d10 for its Hit Point Die. */
 function fighter(): State {
-  const built = srd52.characters.build(defaultOptions(srd52.startFields), PREGENS.find(pregen => pregen.id === 'tamsin-vale')!.answers)
+  const built = characters.build(defaultOptions(START_FIELDS), PREGENS.find(pregen => pregen.id === 'tamsin-vale')!.answers)
   assert.ok('sheet' in built)
-  return srd52.characters.state(built.sheet)
+  return characters.state(built.sheet)
 }
 const take = (state: State, verb: string, faces: number[] = []) => {
   const done = actions.take(state, verb, null, scriptedRng(faces))

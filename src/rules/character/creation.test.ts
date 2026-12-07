@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import type { CreationAnswers } from '@crit-fumble/core-engine/types/creation'
-import { srd52 } from '../../index.ts'
+import { characters } from './characters.ts'
 import type { Sheet } from '../../types/character.ts'
 import { FIGHTER_ANSWERS } from './creation.fixture.ts'
 
@@ -12,7 +12,7 @@ const POINT_COST = { method: 'point-cost', scores: { Strength: 15, Dexterity: 14
 const FIGHTER: CreationAnswers = FIGHTER_ANSWERS
 
 function sheetOf(answers: CreationAnswers): Sheet {
-  const built = srd52.characters.build(OPTIONS, answers)
+  const built = characters.build(OPTIONS, answers)
   assert.ok('sheet' in built, `not built: ${JSON.stringify('issues' in built ? built.issues : null)}`)
   return built.sheet
 }
@@ -37,7 +37,7 @@ test('a Human Soldier Fighter by Point Cost: background increases, Hit Points, c
 })
 
 test('the form follows the answers: a class brings its skills and kits, a background its increases, a species its choices', () => {
-  const { parts } = srd52.characters.form(OPTIONS, { class: ['Wizard'], species: ['Elf'] })
+  const { parts } = characters.form(OPTIONS, { class: ['Wizard'], species: ['Elf'] })
   assert.deepEqual(parts.map(part => [part.id, part.choose, part.chosen]), [
     ['class', 'class', 'Wizard'], ['background', 'background', null], ['species', 'species', 'Elf'], ['abilities', null, null], ['details', null, null],
   ], 'Foundry\'s 5e parts: a class, a background and a species each chosen, then ability scores and details')
@@ -81,23 +81,23 @@ test('a Rogue\'s Expertise is two of its own skills, and a Monk\'s Unarmored Def
 
 test('broken answers are refused, each with its question: too few picks, the wrong array, too many points, a score past 20', () => {
   const issues = (answers: CreationAnswers): string[] => {
-    const built = srd52.characters.build(OPTIONS, answers)
+    const built = characters.build(OPTIONS, answers)
     return 'issues' in built ? built.issues.map(issue => issue.question) : []
   }
   assert.ok(issues({ ...FIGHTER, 'class-skills': ['Perception'] }).includes('class-skills'))
   assert.ok(issues({ ...FIGHTER, scores: { method: 'standard-array', scores: { ...POINT_COST.scores, Dexterity: 15 } } }).includes('scores'), 'two 15s')
   assert.ok(issues({ ...FIGHTER, scores: { method: 'point-cost', scores: { ...POINT_COST.scores, Intelligence: 15 } } }).includes('scores'))
   assert.deepEqual(issues({ ...FIGHTER, 'increase': ['one-each'] }), [], '+1 to each needs no more choices')
-  const narrowed = srd52.characters.build({ ...OPTIONS, scores: ['standard-array'] }, FIGHTER)
+  const narrowed = characters.build({ ...OPTIONS, scores: ['standard-array'] }, FIGHTER)
   assert.ok('issues' in narrowed && narrowed.issues.some(issue => issue.question === 'scores'),
     'a Starting Scene that allows the Standard Array alone refuses Point Cost')
-  const coins = srd52.characters.build({ ...OPTIONS, equipment: 'coins' }, { ...FIGHTER, 'class-kit': ['C'], 'background-kit': ['B'] })
+  const coins = characters.build({ ...OPTIONS, equipment: 'coins' }, { ...FIGHTER, 'class-kit': ['C'], 'background-kit': ['B'] })
   assert.ok('sheet' in coins && coins.sheet.gold === 155 + 50 && coins.sheet.equipment.length === 0, 'a coins-only scene leaves only the coins')
 })
 
 test('every pregen the system ships is a whole Level 1 character by the same answers a player gives, each of another class', () => {
-  const classes = srd52.characters.pregens.map(pregen => {
-    const built = srd52.characters.build(OPTIONS, pregen.answers)
+  const classes = characters.pregens.map(pregen => {
+    const built = characters.build(OPTIONS, pregen.answers)
     assert.ok('sheet' in built, `${pregen.name}: ${'issues' in built ? built.issues.map(issue => issue.text).join(' ') : ''}`)
     return built.sheet.className
   })

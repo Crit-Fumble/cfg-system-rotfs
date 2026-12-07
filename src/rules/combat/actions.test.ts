@@ -1,12 +1,15 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { srd52 } from '../../index.ts'
+import { characters } from '../character/characters.ts'
+import { START_FIELDS } from '../../config/start.ts'
+import { SRD52_SETTING } from '../../config/settings.ts'
 import { actions, COSTS } from './actions.ts'
 import { roundsOf } from '../magic/spells/entries.ts'
 import { OFF_HAND } from './attacks.ts'
 import { ATTACK } from '../equipment/gear.ts'
 import { PREGENS } from '../../config/pregens.ts'
 import { ADRENALINE_RUSH } from '../character/species.ts'
+import { creatures } from '../documents/creatures.ts'
 import { walking } from '../movement/walking.ts'
 import type { State } from '../../types/state.ts'
 import { newcomer } from '../character/state.ts'
@@ -139,10 +142,20 @@ test('a character\'s state from its sheet: its cantrips and prepared spells, eve
   const ilwen = PREGENS.find(pregen => pregen.id === 'ilwen-ashgrove')!
   const answers = { ...ilwen.answers, spellbook: ['Detect Magic', 'Expeditious Retreat', 'Longstrider', 'Mage Armor', 'Magic Missile', 'Shield'],
     prepared: ['Expeditious Retreat', 'Longstrider', 'Mage Armor', 'Magic Missile'] }
-  const built = srd52.characters.build(defaultOptions(srd52.startFields), answers)
+  const built = characters.build(defaultOptions(START_FIELDS), answers)
   assert.ok('sheet' in built)
-  const state = srd52.characters.state(built.sheet)
+  const state = characters.state(built.sheet)
   assert.deepEqual([state.spells, state.slots], [
     ['Fire Bolt', 'Mage Hand', 'Light', 'Expeditious Retreat', 'Longstrider', 'Mage Armor', 'Magic Missile'], { level: 1, most: 2, spent: 0 },
   ])
+})
+
+test('Initiative scores instead of rolls: a monster\'s, or everyone\'s, 10 and the modifier, 5 less for one surprised', () => {
+  const goblin = creatures.state('goblin-warrior')
+  const hero = { ...newcomer(), initiative: 3 }
+  const monsters = { [SRD52_SETTING.initiativeScores]: 'monsters' }
+  assert.deepEqual(actions.rollInitiative(goblin, scriptedRng([]), false, monsters), { total: 12, logged: { text: 'takes its Initiative score: 12.' } })
+  assert.equal(actions.rollInitiative(goblin, scriptedRng([]), true, monsters).total, 7, 'surprised: Disadvantage takes 5 off')
+  assert.equal(actions.rollInitiative(hero, scriptedRng([15]), false, monsters).total, 18, 'a character still rolls')
+  assert.equal(actions.rollInitiative(hero, scriptedRng([]), false, { [SRD52_SETTING.initiativeScores]: 'everyone' }).total, 13)
 })

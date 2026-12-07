@@ -2,7 +2,8 @@ import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { actions } from '../combat/actions.ts'
 import { attackWith, harm, savingThrow } from '../combat/combat.ts'
-import { srd52 } from '../../index.ts'
+import { characters } from './characters.ts'
+import { START_FIELDS } from '../../config/start.ts'
 import { PREGENS } from '../../config/pregens.ts'
 import type { State } from '../../types/state.ts'
 import { newcomer } from './state.ts'
@@ -15,9 +16,9 @@ const AS = { ...NOBODY_ABOUT, id: 'me', side: 'party' as const }
 const bo = (more: Partial<State> = {}): State => ({ ...newcomer(), ac: 10, hp: { value: 40, max: 40 }, ...more })
 const with_ = (...features: string[]): State => ({ ...newcomer(), features })
 function pregen(id: string): State {
-  const built = srd52.characters.build(defaultOptions(srd52.startFields), PREGENS.find(each => each.id === id)!.answers)
+  const built = characters.build(defaultOptions(START_FIELDS), PREGENS.find(each => each.id === id)!.answers)
   assert.ok('sheet' in built)
-  return srd52.characters.state(built.sheet)
+  return characters.state(built.sheet)
 }
 
 test('Gnomish Cunning: Advantage on mental saves; Fey Ancestry, Brave and Dwarven Resilience against their conditions', () => {

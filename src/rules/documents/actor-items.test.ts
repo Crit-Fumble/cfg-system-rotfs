@@ -2,15 +2,16 @@ import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { defaultOptions } from '@crit-fumble/core-engine/utils/options'
 import { currencyOf, itemsOf, stateWithItems, type EmbeddedItem } from './actor-items.ts'
-import { srd52 } from '../../index.ts'
+import { characters } from '../character/characters.ts'
+import { START_FIELDS } from '../../config/start.ts'
 import type { Sheet } from '../../types/character.ts'
 import type { State } from '../../types/state.ts'
 import { FIGHTER_ANSWERS } from '../character/creation.fixture.ts'
 
 function fighter(): { sheet: Sheet; state: State; items: EmbeddedItem[] } {
-  const built = srd52.characters.build(defaultOptions(srd52.startFields), FIGHTER_ANSWERS)
+  const built = characters.build(defaultOptions(START_FIELDS), FIGHTER_ANSWERS)
   assert.ok('sheet' in built)
-  const state = srd52.characters.state(built.sheet)
+  const state = characters.state(built.sheet)
   return { sheet: built.sheet, state, items: itemsOf(state, built.sheet) }
 }
 const named = (items: readonly EmbeddedItem[], name: string): EmbeddedItem => items.find(item => item.name === name)!

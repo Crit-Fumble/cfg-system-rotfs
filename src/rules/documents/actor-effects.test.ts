@@ -2,14 +2,15 @@ import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { defaultOptions } from '@crit-fumble/core-engine/utils/options'
 import { effectId, effectsOf, stateWithEffects } from './actor-effects.ts'
-import { srd52 } from '../../index.ts'
+import { characters } from '../character/characters.ts'
+import { START_FIELDS } from '../../config/start.ts'
 import type { State } from '../../types/state.ts'
 import { FIGHTER_ANSWERS } from '../character/creation.fixture.ts'
 
 function fighter(): State {
-  const built = srd52.characters.build(defaultOptions(srd52.startFields), FIGHTER_ANSWERS)
+  const built = characters.build(defaultOptions(START_FIELDS), FIGHTER_ANSWERS)
   assert.ok('sheet' in built)
-  return srd52.characters.state(built.sheet)
+  return characters.state(built.sheet)
 }
 
 test('conditions are written as the ActiveEffects dnd5e holds them by, its own ids, and read back as a Game Master sets them', () => {

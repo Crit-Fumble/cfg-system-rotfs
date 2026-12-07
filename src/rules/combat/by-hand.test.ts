@@ -1,16 +1,17 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { actions } from './actions.ts'
-import { srd52 } from '../../index.ts'
+import { characters } from '../character/characters.ts'
+import { START_FIELDS } from '../../config/start.ts'
 import { PREGENS } from '../../config/pregens.ts'
 import type { State } from '../../types/state.ts'
 import { defaultOptions } from '@crit-fumble/core-engine/utils/options'
 
 /** Tamsin Vale, a Fighter at level 1 with 12 Hit Points, trained in Martial weapons. */
 function fighter(): State {
-  const built = srd52.characters.build(defaultOptions(srd52.startFields), PREGENS.find(pregen => pregen.id === 'tamsin-vale')!.answers)
+  const built = characters.build(defaultOptions(START_FIELDS), PREGENS.find(pregen => pregen.id === 'tamsin-vale')!.answers)
   assert.ok('sheet' in built)
-  return srd52.characters.state(built.sheet)
+  return characters.state(built.sheet)
 }
 const said = (done: ReturnType<typeof actions.setBar>): string => ('logged' in done ? done.logged.map(line => line.text).join(' ') : done.refused)
 

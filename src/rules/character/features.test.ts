@@ -3,7 +3,8 @@ import { test } from 'node:test'
 import { actions } from '../combat/actions.ts'
 import { attackWith, savingThrow } from '../combat/combat.ts'
 import { creatures } from '../documents/creatures.ts'
-import { srd52 } from '../../index.ts'
+import { characters } from './characters.ts'
+import { START_FIELDS } from '../../config/start.ts'
 import { PREGENS } from '../../config/pregens.ts'
 import type { State } from '../../types/state.ts'
 import { newcomer } from './state.ts'
@@ -15,9 +16,9 @@ import { defaultOptions } from '@crit-fumble/core-engine/utils/options'
 
 /** A pregen's state in play, but for what rolls more dice for its origin (Savage Attacker, Heroic Inspiration), tested on its own. */
 function pregen(id: string, more: Record<string, string[]> = {}): State {
-  const built = srd52.characters.build(defaultOptions(srd52.startFields), { ...PREGENS.find(each => each.id === id)!.answers, ...more })
+  const built = characters.build(defaultOptions(START_FIELDS), { ...PREGENS.find(each => each.id === id)!.answers, ...more })
   assert.ok('sheet' in built, JSON.stringify(built))
-  const state = srd52.characters.state(built.sheet)
+  const state = characters.state(built.sheet)
   return { ...state, features: state.features.filter(name => name !== 'Savage Attacker'), heroic: false }
 }
 const AS = (id: string, more: Partial<Situation> = {}): Situation => ({ ...NOBODY_ABOUT, id, side: 'party', ...more })
@@ -130,12 +131,12 @@ test('weapon masteries: Graze on a miss, Sap, Topple, Vex; Nick makes the Light 
 
 test('Divine Order: Protector trains in Heavy armor and Martial weapons, Thaumaturge adds its Wisdom to Arcana and Religion; Invocations on the sheet', () => {
   const orsa = PREGENS.find(each => each.id === 'orsa-deepdelve')!
-  const built = srd52.characters.build(defaultOptions(srd52.startFields), orsa.answers)
+  const built = characters.build(defaultOptions(START_FIELDS), orsa.answers)
   assert.ok('sheet' in built)
   assert.match(built.sheet.armorTraining, /Heavy armor/)
   assert.match(built.sheet.weapons, /Martial weapons/)
   assert.ok(built.sheet.features.some(feature => feature.name === 'Protector'))
-  const thaumaturge = srd52.characters.build(defaultOptions(srd52.startFields), {
+  const thaumaturge = characters.build(defaultOptions(START_FIELDS), {
     ...orsa.answers, order: ['Thaumaturge'], cantrips: ['Guidance', 'Sacred Flame', 'Spare the Dying', 'Light'],
   })
   assert.ok('sheet' in thaumaturge, JSON.stringify(thaumaturge))

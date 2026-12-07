@@ -3,7 +3,9 @@ import { readFileSync } from 'node:fs'
 import { test } from 'node:test'
 import { defaultOptions } from '@crit-fumble/core-engine/utils/options'
 import { stateWith, systemOf } from './actor-data.ts'
-import { srd52 } from '../../index.ts'
+import { characters } from '../character/characters.ts'
+import { START_FIELDS } from '../../config/start.ts'
+import { actions } from '../combat/actions.ts'
 import type { Sheet } from '../../types/character.ts'
 import type { State } from '../../types/state.ts'
 import { FIGHTER_ANSWERS } from '../character/creation.fixture.ts'
@@ -11,9 +13,9 @@ import { FIGHTER_ANSWERS } from '../character/creation.fixture.ts'
 type Bag = Record<string, Record<string, unknown>>
 
 function fighter(): { sheet: Sheet; state: State } {
-  const built = srd52.characters.build(defaultOptions(srd52.startFields), FIGHTER_ANSWERS)
+  const built = characters.build(defaultOptions(START_FIELDS), FIGHTER_ANSWERS)
   assert.ok('sheet' in built)
-  return { sheet: built.sheet, state: srd52.characters.state(built.sheet) }
+  return { sheet: built.sheet, state: characters.state(built.sheet) }
 }
 
 test('a character is written as a dnd5e character Actor\'s data: scores, proficiencies, Hit Points, Speeds, slots and traits', () => {
@@ -36,7 +38,7 @@ test('what a member writes on an Actor is read within bounds: a score from 1 to 
   const read = stateWith(state, huge)
   assert.deepEqual([read.abilities?.Strength, read.abilities?.Constitution, read.mods.Strength], [30, 1, 10])
   assert.equal(read.initiative, read.mods.Dexterity, 'a sliver of a bonus is none')
-  const attack = srd52.actions.verbs(read).find(verb => verb.id === 'attack')
+  const attack = actions.verbs(read).find(verb => verb.id === 'attack')
   assert.ok(attack, 'the Fighter still attacks')
 })
 

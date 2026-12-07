@@ -2,7 +2,8 @@ import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { actions } from '../combat/actions.ts'
 import { creatures } from '../documents/creatures.ts'
-import { srd52 } from '../../index.ts'
+import { characters } from '../character/characters.ts'
+import { START_FIELDS } from '../../config/start.ts'
 import { PREGENS } from '../../config/pregens.ts'
 import { walking } from '../movement/walking.ts'
 import type { State } from '../../types/state.ts'
@@ -15,9 +16,9 @@ const ALONE = { id: 'self', others: [] }
 
 /** A pregen's state in play, as it comes in, but for what rolls more dice for its origin (Savage Attacker, Heroic Inspiration): its own tests have those. */
 function pregen(id: string): State {
-  const built = srd52.characters.build(defaultOptions(srd52.startFields), PREGENS.find(each => each.id === id)!.answers)
+  const built = characters.build(defaultOptions(START_FIELDS), PREGENS.find(each => each.id === id)!.answers)
   assert.ok('sheet' in built)
-  const state = srd52.characters.state(built.sheet)
+  const state = characters.state(built.sheet)
   return { ...state, features: state.features.filter(name => name !== 'Savage Attacker'), heroic: false }
 }
 const at = (state: State, name: string) => actions.gear(state).items.find(item => item.name === name)
