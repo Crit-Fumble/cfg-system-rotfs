@@ -48,8 +48,6 @@ import { ABILITIES } from '../../config/abilities.ts'
 import type { Ability } from '../../types/sources.ts'
 import type { State } from '../../types/state.ts'
 
-export { PLAYED_SPELLS, roundsOf } from '../magic/spells.ts'
-
 export const COSTS: readonly Cost[] = [
   { id: 'action', label: 'Action', tone: 'red' },
   { id: 'bonus', label: 'Bonus Action', tone: 'amber' },
