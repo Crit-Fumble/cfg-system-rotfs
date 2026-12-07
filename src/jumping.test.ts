@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { actions } from './actions.ts'
-import { MONSTERS } from './compendium.ts'
+import { MONSTERS } from './config/compendium.ts'
 import type { State } from './types/state.ts'
 import { newcomer, creatureStateOf } from './state.ts'
 import { walking } from './walking.ts'

@@ -4,7 +4,7 @@
  * and the items a starting kit names. The tables written here by hand cite their SRD sections.
  */
 import type { CreationChoice, ScoreMethod } from '@crit-fumble/core-engine/types/creation'
-import { CLASSES, EQUIPMENT, FEATS, LANGUAGES, SKILLS, SPELLS } from './compendium.ts'
+import { CLASSES, EQUIPMENT, FEATS, LANGUAGES, SKILLS, SPELLS } from './config/compendium.ts'
 import { ABILITIES } from './config/abilities.ts'
 import type { Ability, ArmorData, ClassData, Item, SpellData, WeaponData } from './types/sources.ts'
 

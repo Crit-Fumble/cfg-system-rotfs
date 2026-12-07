@@ -3,15 +3,15 @@
  * by its name and a line about it, its Speeds filling the creature's own; a creature's state in play
  * made from one, at its average Hit Points. A creature given none fights as the SRD's Commoner.
  */
-import { pictureOf } from './sprites.ts'
+import { pictureOf } from './config/sprites.ts'
 import type { CreatureKind } from '@crit-fumble/core-engine/types/creature'
 import type { OwnSpeeds } from '@crit-fumble/core-engine/types/movement'
 import type { StatBlockSummary } from '@crit-fumble/core-engine/types/system/info'
 import { rollKnown } from '@crit-fumble/core-engine/utils/formula'
 import type { CreatureRules } from '@crit-fumble/core-engine/types/system/system'
 import { monsterUuid } from './actors.ts'
-import { MONSTERS } from './compendium.ts'
-import { setting, SRD52_SETTING } from './settings.ts'
+import { MONSTERS } from './config/compendium.ts'
+import { setting, SRD52_SETTING } from './config/settings.ts'
 import type { State } from './types/state.ts'
 import { creatureStateOf } from './state.ts'
 

@@ -7,7 +7,7 @@
  * Damage is the cantrips' at character level 1; their upgrades come with leveling. Areas of effect
  * are taken from the caster, or round the target, as each says (shared/utils/areas.ts).
  */
-import type { SpellEffect } from './types/magic.ts'
+import type { SpellEffect } from '../types/magic.ts'
 
 /** The damage types a spell lets its caster choose among. */
 const ORB = ['Acid', 'Cold', 'Fire', 'Lightning', 'Poison', 'Thunder']

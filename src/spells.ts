@@ -44,13 +44,13 @@ import type { Effect, State } from './types/state.ts'
 import { NO_EDGE, signed } from './checks.ts'
 import { attackWith, followed, heal, saveAgain, savingThrow, stabilize, statusOf, takeDamage } from './combat.ts'
 import { coverBonus, coverOf } from './cover.ts'
-import { SPELLS } from './compendium.ts'
+import { SPELLS } from './config/compendium.ts'
 import { empowered, FEATURE_SPELLS, raging } from './features.ts'
 import { armorStopsSpells, attackIn, fit } from './gear.ts'
 import { interruptRest } from './rests.ts'
 import { ABILITIES } from './config/abilities.ts'
 import type { Ability, SpellData } from './types/sources.ts'
-import { SPELL_EFFECTS } from './spell-effects.ts'
+import { SPELL_EFFECTS } from './config/spell-effects.ts'
 
 const ROUNDS_PER_MINUTE = 10
 const FEET_PER_SQUARE = 5

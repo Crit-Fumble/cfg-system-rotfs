@@ -16,7 +16,7 @@ import type { Logged } from '@crit-fumble/core-engine/types/system/actions'
 import type { Rng } from '@crit-fumble/core-engine/types/dice'
 import { abilityCheck } from './checks.ts'
 import { highJump, longJump } from './movement.ts'
-import { setting, SRD52_SETTING } from './settings.ts'
+import { setting, SRD52_SETTING } from './config/settings.ts'
 import type { State } from './types/state.ts'
 import type { Jumping } from './types/movement.ts'
 

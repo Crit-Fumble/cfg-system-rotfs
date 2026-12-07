@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { actions } from './actions.ts'
 import { srd52 } from './index.ts'
-import { PREGENS } from './pregens.ts'
+import { PREGENS } from './config/pregens.ts'
 import type { State } from './types/state.ts'
 import { defaultOptions } from '@crit-fumble/core-engine/utils/options'
 

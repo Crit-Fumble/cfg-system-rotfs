@@ -12,6 +12,7 @@ import type { EveryOf } from '@crit-fumble/core-engine/types/lists'
 import type { GridPreset } from '@crit-fumble/core-engine/types/scale'
 import type { GridRules } from '@crit-fumble/core-engine/types/system/info'
 import { gridOf } from '@crit-fumble/core-engine/utils/scale'
+import { SIZES } from './config/sizes.ts'
 import type { Movement, Other, Pace, PaceCheck, Size, TravelTerrain } from './types/movement.ts'
 
 /** Playing on a Grid: each square represents 5 feet. */
@@ -58,9 +59,6 @@ export const ROUND_SECONDS = 6
 
 /** A Speed in squares: the Speed divided by 5. */
 export const squaresOf = (feet: number): number => Math.floor(feet / FEET_PER_SQUARE)
-
-const sizes = ['Tiny', 'Small', 'Medium', 'Large', 'Huge', 'Gargantuan'] as const
-export const SIZES: EveryOf<Size, typeof sizes> = sizes
 
 /** Creature Size and Space: the side, in feet, of the square space a creature of each size occupies. */
 export const SPACE_FEET: Record<Size, number> = { Tiny: 2.5, Small: 5, Medium: 5, Large: 10, Huge: 15, Gargantuan: 20 }

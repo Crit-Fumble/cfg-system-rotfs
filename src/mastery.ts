@@ -18,7 +18,7 @@ import type { RollView } from '@crit-fumble/core-engine/types/protocol/server'
 import type { Outcome } from '@crit-fumble/core-engine/types/system/actions'
 import type { Rng } from '@crit-fumble/core-engine/types/dice'
 import { followed, savingThrow, takeDamage } from './combat.ts'
-import { SIZES } from './movement.ts'
+import { SIZES } from './config/sizes.ts'
 import type { Attack, State } from './types/state.ts'
 
 const VEX_TURNS = 2

@@ -7,7 +7,7 @@
  */
 import type { SheetView } from '@crit-fumble/core-engine/types/creation'
 import { castingAbility, featNamed, levelOne, modifier, proficientWith, resolveItem, signed, spellsNamedIn, trainedIn } from './choices.ts'
-import { INVOCATIONS, SKILLS } from './compendium.ts'
+import { INVOCATIONS, SKILLS } from './config/compendium.ts'
 import type { Choices, Sheet } from './types/character.ts'
 import { ABILITIES } from './config/abilities.ts'
 import type { Ability, Item } from './types/sources.ts'

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { edgeOf } from './attacks.ts'
-import { MONSTERS } from './compendium.ts'
+import { MONSTERS } from './config/compendium.ts'
 import { senses, sensesIn, sheetSenses } from './senses.ts'
 import { creatureStateOf } from './state.ts'
 

@@ -5,7 +5,7 @@
  * Initiative bonus; and its level, a character's.
  */
 import type { RollData } from '@crit-fumble/core-engine/types/formula'
-import { SKILLS } from './compendium.ts'
+import { SKILLS } from './config/compendium.ts'
 import { ABILITIES } from './config/abilities.ts'
 import type { Ability } from './types/sources.ts'
 import type { State } from './types/state.ts'

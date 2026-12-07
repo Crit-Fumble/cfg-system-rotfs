@@ -29,7 +29,7 @@ import type { GearItemView, GearPlaceView, GearView } from '@crit-fumble/core-en
 import type { Logged } from '@crit-fumble/core-engine/types/system/actions'
 import { proficientByText, resolveItem, trainedByText, withoutNote } from './choices.ts'
 import { isLight, lit } from './lights.ts'
-import { EQUIPMENT } from './compendium.ts'
+import { EQUIPMENT } from './config/compendium.ts'
 import type { ArmorData, WeaponData } from './types/sources.ts'
 import type { Attack, State } from './types/state.ts'
 import { diceOf } from './state.ts'

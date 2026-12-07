@@ -15,7 +15,7 @@ import {
   abilityChoices, artisansTools, classSpells, classNamed, EXTRA_CANTRIP_ORDERS, LANGUAGES_CHOSEN, levelOne, languageChoices,
   masterable, masteries, optionsIn, plainChoice, SCORE_METHODS, SCORE_MOST, skillChoices, SPELLBOOK_SPELLS, spellChoice, toolVariants,
 } from './choices.ts'
-import { ALIGNMENTS, BACKGROUNDS, CLASSES, FEATS, INVOCATIONS, SPECIES } from './compendium.ts'
+import { ALIGNMENTS, BACKGROUNDS, CLASSES, FEATS, INVOCATIONS, SPECIES } from './config/compendium.ts'
 import { ABILITIES } from './config/abilities.ts'
 import type { Ability, StartingEquipment } from './types/sources.ts'
 import type { Choices, FeatChoice } from './types/character.ts'

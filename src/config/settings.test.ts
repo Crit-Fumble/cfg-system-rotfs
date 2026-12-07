@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { actions } from './actions.ts'
-import { creatures } from './creatures.ts'
+import { actions } from '../actions.ts'
+import { creatures } from '../creatures.ts'
 import { SETTINGS, SRD52_SETTING } from './settings.ts'
-import { newcomer } from './state.ts'
+import { newcomer } from '../state.ts'
 import { scriptedRng } from '@crit-fumble/core-engine/utils/dice'
 
 test('the 5e settings are each the SRD\'s own option, in its namespace, defaulting to the rule as printed', () => {

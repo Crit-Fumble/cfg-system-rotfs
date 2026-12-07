@@ -17,8 +17,8 @@ which asks for a GitHub login even for a public package (see cfg-core-engine's R
 
 The rules data is read from the SRD 5.2.1 itself. `npm run srd:extract -- <SRD_CC_v5.2.1.pdf>` writes its text to
 `tools/srd/srd.txt`; `npm run srd:parse` applies the hand corrections in `tools/srd/fixes.json` and writes one JSON file to
-each kind in `src/data/`. `tools/srd/parse.test.ts` checks the committed files are what the parsers write, so they are
-never edited by hand. `src/coverage.ts` is the ledger of which rules play, partly or as text only.
+each kind in `src/config/data/`. `tools/srd/parse.test.ts` checks the committed files are what the parsers write, so they
+are never edited by hand. `src/config/coverage.ts` is the ledger of which rules play, partly or as text only.
 
 ## Develop
 

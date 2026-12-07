@@ -32,7 +32,7 @@ import type { EnvironmentRules, HazardAt } from '@crit-fumble/core-engine/types/
 import type { Logged } from '@crit-fumble/core-engine/types/system/actions'
 import { NO_EDGE } from './checks.ts'
 import { followed, savingThrow, takeDamage } from './combat.ts'
-import { EQUIPMENT } from './compendium.ts'
+import { EQUIPMENT } from './config/compendium.ts'
 import { exhaust, setCondition } from './conditions.ts'
 import { ABILITIES } from './config/abilities.ts'
 import type { Ability } from './types/sources.ts'

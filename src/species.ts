@@ -30,7 +30,7 @@ import { rollKnown } from '@crit-fumble/core-engine/utils/formula'
 import type { ConditionId, Taken } from './types/combat.ts'
 import type { State } from './types/state.ts'
 import { followed } from './combat.ts'
-import { SIZES } from './movement.ts'
+import { SIZES } from './config/sizes.ts'
 import { chooses } from './prompts.ts'
 import type { Ability } from './types/sources.ts'
 

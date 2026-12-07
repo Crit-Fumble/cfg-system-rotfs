@@ -5,7 +5,7 @@ import { test } from 'node:test'
 import { COMPENDIUM } from './compendium.ts'
 import { KIND_DEFAULT, LEDGER_ENTRIES, coverageOf } from './coverage.ts'
 
-const SYSTEM_DIR = import.meta.dirname
+const SYSTEM_DIR = resolve(import.meta.dirname, '..')
 const kinds = COMPENDIUM.kinds.map(kind => kind.id)
 
 test('every entry the coverage ledger names is in the compendium, and every row but text only says where it plays', () => {

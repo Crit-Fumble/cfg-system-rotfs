@@ -10,7 +10,7 @@
 import type { Bag } from './types/documents.ts'
 import type { State } from './types/state.ts'
 import { bag, num } from './actor-reading.ts'
-import { SKILLS } from './compendium.ts'
+import { SKILLS } from './config/compendium.ts'
 import { fit } from './gear.ts'
 import { ABILITIES } from './config/abilities.ts'
 import type { Ability } from './types/sources.ts'

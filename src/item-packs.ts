@@ -7,7 +7,7 @@
 import type { WorldDocument } from '@crit-fumble/core-engine/types/documents'
 import type { DocumentPack } from '@crit-fumble/core-engine/types/system/system'
 import { packItem } from './actor-items.ts'
-import { COMPENDIUM } from './compendium.ts'
+import { COMPENDIUM } from './config/compendium.ts'
 
 const packed = (kind: 'gear' | 'spell', kinds: readonly string[]): WorldDocument[] =>
   kinds.flatMap(each => COMPENDIUM.entries(each)).map(entry => ({ ...packItem(kind, entry.name, entry.text), img: null, folder: null, sort: 0 }))

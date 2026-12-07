@@ -10,7 +10,7 @@
  * edges it gives follow from sight (attacks.ts).
  */
 import type { SenseRules } from '@crit-fumble/core-engine/types/system/system'
-import { SPECIES } from './compendium.ts'
+import { SPECIES } from './config/compendium.ts'
 import { conditionsOf } from './conditions.ts'
 import { shedLight } from './lights.ts'
 import type { Sheet } from './types/character.ts'

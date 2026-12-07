@@ -1,7 +1,7 @@
 /**
  * `node tools/srd/parse.ts`: reads tools/srd/srd.txt (extract.ts writes it from the PDF), makes the
  * fixes in tools/srd/fixes.json, and writes the SRD's data, one JSON file to each kind, to
- * src/data/. parse.test.ts checks the committed files are what
+ * src/config/data/. parse.test.ts checks the committed files are what
  * this writes, so they are never edited by hand.
  */
 import { mkdirSync, writeFileSync } from 'node:fs'
@@ -15,7 +15,7 @@ import { glossary, magicItems, rulesSections, subclasses } from './parse-rules.t
 import { spells } from './parse-spells.ts'
 import { readSrd, type Line } from './text.ts'
 
-export const DATA_DIR = resolve(import.meta.dirname, '../../src/data')
+export const DATA_DIR = resolve(import.meta.dirname, '../../src/config/data')
 
 /** Every kind of the SRD's data, by the name of its file. */
 export function parseAll(lines: readonly Line[] = readSrd()): Record<string, unknown> {

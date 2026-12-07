@@ -1,6 +1,6 @@
 /**
  * The shapes of the System Reference Document 5.2.1's data, as tools/srd/parse.ts writes it to
- * data/*.json from the SRD's own text. Nobody edits that JSON: a correction goes in
+ * config/data/*.json from the SRD's own text. Nobody edits that JSON: a correction goes in
  * tools/srd/fixes.json and the parsers run again. Every entry keeps its text as the SRD prints it,
  * paragraph by paragraph, with **bold**, ***bold italic*** and _italic_ marked, and the page it is
  * on; the fields beside it are what the parsers read out of that text.

@@ -36,11 +36,12 @@ import { ADRENALINE_RUSH } from './species.ts'
 import { castId } from './spells.ts'
 import type { Movement, Size } from './types/movement.ts'
 import type { State } from './types/state.ts'
+import { SIZES } from './config/sizes.ts'
 import {
-  canPassThrough, FEET_PER_SQUARE, mountCost, movementCost, ROUND_SECONDS, SIZES, SPACE_FEET, spaceIsDifficult, speedAfter, squaresAcross,
+  canPassThrough, FEET_PER_SQUARE, mountCost, movementCost, ROUND_SECONDS, SPACE_FEET, spaceIsDifficult, speedAfter, squaresAcross,
   standUpCost,
 } from './movement.ts'
-import { LARGER, setting, squareShareKey } from './settings.ts'
+import { LARGER, setting, squareShareKey } from './config/settings.ts'
 import { newcomer } from './state.ts'
 
 

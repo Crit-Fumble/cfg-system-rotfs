@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { scriptedRng } from '@crit-fumble/core-engine/utils/dice'
-import { MONSTERS } from './compendium.ts'
+import { MONSTERS } from './config/compendium.ts'
 import { environment } from './environment.ts'
 import { creatureStateOf } from './state.ts'
 
