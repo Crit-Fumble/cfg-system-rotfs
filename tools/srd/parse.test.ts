@@ -2,12 +2,12 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { test } from 'node:test'
-import { DATA_DIR, fileText, parseAll } from '../tools/srd/parse.ts'
-import { applyFixes, type Fix } from '../tools/srd/text.ts'
+import { DATA_DIR, fileText, parseAll } from './parse.ts'
+import { applyFixes, type Fix } from './text.ts'
 import type {
   BackgroundData, ClassData, EquipmentData, FeatData, GlossaryData, MagicItemData, MonsterData,
   RulesSectionData, SkillData, SpeciesData, SpellData, SubclassData,
-} from '../src/sources.ts'
+} from '../../src/sources.ts'
 
 const parsed = parseAll()
 const committed = (kind: string): unknown => JSON.parse(readFileSync(resolve(DATA_DIR, `${kind}.json`), 'utf8'))

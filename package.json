@@ -32,7 +32,7 @@
   "scripts": {
     "build": "rm -rf dist && tsc -p tsconfig.build.json && cp -R src/data dist/data && cp src/dcss-monsters.json dist/",
     "typecheck": "tsc -p tsconfig.json",
-    "test": "node --test \"test/**/*.test.ts\"",
+    "test": "node --test \"src/**/*.test.ts\" \"tools/**/*.test.ts\"",
     "srd:extract": "node tools/srd/extract.ts",
     "srd:parse": "node tools/srd/parse.ts",
     "prepack": "npm run build"

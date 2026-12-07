@@ -4,7 +4,7 @@ import { SCALES } from '@crit-fumble/core-engine/config/scale'
 import {
   FEET_PER_SQUARE, GRID, ROUND_SECONDS, SIZES, SPACE_FEET, TERRAIN_MAX_PACE, TRAVEL_PACE, canPassThrough, extendedTravelDc, fastestPace, highJump, longJump,
   mountCost, movementCost, secondsToJourney, spaceIsDifficult, speedAfter, squaresAcross, squaresOf, standUpCost,
-} from '../src/movement.ts'
+} from './movement.ts'
 
 const ally = { size: 'Medium', ally: true, incapacitated: false } as const
 const foe = { size: 'Medium', ally: false, incapacitated: false } as const

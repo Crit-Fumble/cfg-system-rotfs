@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { newcomer, type State } from '../src/state.ts'
-import { walking } from '../src/walking.ts'
+import { newcomer, type State } from './state.ts'
+import { walking } from './walking.ts'
 import { scriptedRng } from '@crit-fumble/core-engine/utils/dice'
 
 const rider = (): State => ({ ...newcomer(), saves: { ...newcomer().saves, Dexterity: 0 } })

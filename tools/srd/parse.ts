@@ -1,7 +1,7 @@
 /**
  * `node tools/srd/parse.ts`: reads tools/srd/srd.txt (extract.ts writes it from the PDF), makes the
  * fixes in tools/srd/fixes.json, and writes the SRD's data, one JSON file to each kind, to
- * src/data/. test/data.test.ts checks the committed files are what
+ * src/data/. parse.test.ts checks the committed files are what
  * this writes, so they are never edited by hand.
  */
 import { mkdirSync, writeFileSync } from 'node:fs'

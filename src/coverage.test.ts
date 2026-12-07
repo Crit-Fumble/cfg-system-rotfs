@@ -2,10 +2,10 @@ import assert from 'node:assert/strict'
 import { existsSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { test } from 'node:test'
-import { COMPENDIUM } from '../src/compendium.ts'
-import { KIND_DEFAULT, LEDGER_ENTRIES, coverageOf } from '../src/coverage.ts'
+import { COMPENDIUM } from './compendium.ts'
+import { KIND_DEFAULT, LEDGER_ENTRIES, coverageOf } from './coverage.ts'
 
-const SYSTEM_DIR = resolve(import.meta.dirname, '../src')
+const SYSTEM_DIR = import.meta.dirname
 const kinds = COMPENDIUM.kinds.map(kind => kind.id)
 
 test('every entry the coverage ledger names is in the compendium, and every row but text only says where it plays', () => {

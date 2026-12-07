@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { edgeOf } from '../src/attacks.ts'
-import { MONSTERS } from '../src/compendium.ts'
-import { senses, sensesIn, sheetSenses } from '../src/senses.ts'
-import { creatureStateOf } from '../src/state.ts'
+import { edgeOf } from './attacks.ts'
+import { MONSTERS } from './compendium.ts'
+import { senses, sensesIn, sheetSenses } from './senses.ts'
+import { creatureStateOf } from './state.ts'
 
 test('Darkvision, Blindsight and Truesight are read from a species trait or a stat block\'s Senses, and a lineage lengthens Darkvision', () => {
   assert.deepEqual(sensesIn('You have Darkvision with a range of 120 feet.'), { darkvision: 120, blindsight: 0, truesight: 0 })

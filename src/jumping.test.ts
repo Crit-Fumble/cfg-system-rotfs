@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { actions } from '../src/actions.ts'
-import { MONSTERS } from '../src/compendium.ts'
-import { newcomer, creatureStateOf, type State } from '../src/state.ts'
-import { walking } from '../src/walking.ts'
+import { actions } from './actions.ts'
+import { MONSTERS } from './compendium.ts'
+import { newcomer, creatureStateOf, type State } from './state.ts'
+import { walking } from './walking.ts'
 import { scriptedRng } from '@crit-fumble/core-engine/utils/dice'
 
 const strong = (): State => ({ ...newcomer(), strength: 3, scores: { strength: 16, dexterity: 10 } })

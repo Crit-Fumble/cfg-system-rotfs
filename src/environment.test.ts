@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { scriptedRng } from '@crit-fumble/core-engine/utils/dice'
-import { MONSTERS } from '../src/compendium.ts'
-import { environment } from '../src/environment.ts'
-import { creatureStateOf } from '../src/state.ts'
+import { MONSTERS } from './compendium.ts'
+import { environment } from './environment.ts'
+import { creatureStateOf } from './state.ts'
 
 const goblin = () => creatureStateOf(MONSTERS.find(each => each.id === 'goblin-warrior')!)
 /** A turn starting after so many rounds there, or coming into it with so many behind it. */

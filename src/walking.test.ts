@@ -1,10 +1,10 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { scriptedRng } from '@crit-fumble/core-engine/utils/dice'
-import { abilityCheck } from '../src/checks.ts'
-import { travel } from '../src/travel.ts'
-import { walking } from '../src/walking.ts'
-import { newcomer, type State } from '../src/state.ts'
+import { abilityCheck } from './checks.ts'
+import { travel } from './travel.ts'
+import { walking } from './walking.ts'
+import { newcomer, type State } from './state.ts'
 
 const DASH = ['dash']
 const BOTH = ['dash', 'dash-bonus']
@@ -102,14 +102,14 @@ test('exploring, how many creatures share a square is the Game Master\'s call by
 })
 
 test('a creature\'s space is as many squares across as the SRD\'s Creature Size table gives it in feet: Medium and smaller one, Large two', async () => {
-  const { creatures } = await import('../src/creatures.ts')
+  const { creatures } = await import('./creatures.ts')
   const across = ['imp', 'goblin-warrior', 'ogre', 'balor', 'ancient-black-dragon'].map(id => walking.space(creatures.state(id)))
   assert.deepEqual(across, [1, 1, 2, 3, 4], 'Tiny, Medium (or Small), Large, Huge, Gargantuan')
   assert.equal(walking.space(newcomer()), 1, 'a character, of a Small or Medium species')
 })
 
 test('on the map a Small creature stands at three quarters of a Medium one and a Tiny one at half, larger than true scale to be seen', async () => {
-  const { creatures } = await import('../src/creatures.ts')
+  const { creatures } = await import('./creatures.ts')
   const drawn = ['imp', 'goblin-warrior', 'ogre'].map(id => walking.drawnScale(creatures.state(id)))
   assert.deepEqual(drawn, [0.5, 0.75, 1], 'Tiny, Small, Large; a larger one is drawn by its space')
   assert.equal(walking.drawnScale({ ...newcomer(), size: 'Small' }), 0.75, 'a Small character, as a halfling or gnome')

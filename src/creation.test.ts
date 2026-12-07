@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import type { CreationAnswers } from '@crit-fumble/core-engine/types/creation'
-import { srd52 } from '../src/index.ts'
-import type { Sheet } from '../src/sheet.ts'
-import { FIGHTER_ANSWERS } from './fixtures.ts'
+import { srd52 } from './index.ts'
+import type { Sheet } from './sheet.ts'
+import { FIGHTER_ANSWERS } from './creation.fixture.ts'
 
 const OPTIONS = { scores: ['standard-array', 'point-cost'], level: '1', equipment: 'choice' }
 const POINT_COST = { method: 'point-cost', scores: { Strength: 15, Dexterity: 14, Constitution: 13, Intelligence: 8, Wisdom: 12, Charisma: 10 } }

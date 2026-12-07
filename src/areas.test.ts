@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { key, squares } from '@crit-fumble/core-engine/utils/grid'
-import { cones15ft } from '../src/areas.ts'
+import { cones15ft } from './areas.ts'
 
 test('a 15-foot cone is seven squares in each of eight directions, none of them the origin', () => {
   const cones = cones15ft({ x: 10, y: 10 })

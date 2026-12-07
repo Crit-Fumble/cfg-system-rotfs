@@ -1,11 +1,11 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { defaultOptions } from '@crit-fumble/core-engine/utils/options'
-import { currencyOf, itemsOf, stateWithItems, type EmbeddedItem } from '../src/actor-items.ts'
-import { srd52 } from '../src/index.ts'
-import type { Sheet } from '../src/sheet.ts'
-import type { State } from '../src/state.ts'
-import { FIGHTER_ANSWERS } from './fixtures.ts'
+import { currencyOf, itemsOf, stateWithItems, type EmbeddedItem } from './actor-items.ts'
+import { srd52 } from './index.ts'
+import type { Sheet } from './sheet.ts'
+import type { State } from './state.ts'
+import { FIGHTER_ANSWERS } from './creation.fixture.ts'
 
 function fighter(): { sheet: Sheet; state: State; items: EmbeddedItem[] } {
   const built = srd52.characters.build(defaultOptions(srd52.startFields), FIGHTER_ANSWERS)

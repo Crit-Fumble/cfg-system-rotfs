@@ -2,11 +2,11 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { test } from 'node:test'
 import { defaultOptions } from '@crit-fumble/core-engine/utils/options'
-import { stateWith, systemOf } from '../src/actor-data.ts'
-import { srd52 } from '../src/index.ts'
-import type { Sheet } from '../src/sheet.ts'
-import type { State } from '../src/state.ts'
-import { FIGHTER_ANSWERS } from './fixtures.ts'
+import { stateWith, systemOf } from './actor-data.ts'
+import { srd52 } from './index.ts'
+import type { Sheet } from './sheet.ts'
+import type { State } from './state.ts'
+import { FIGHTER_ANSWERS } from './creation.fixture.ts'
 
 type Bag = Record<string, Record<string, unknown>>
 
@@ -62,7 +62,7 @@ test('the Actor is the character: its owner\'s changes to its data are read over
 })
 
 test('a real dnd5e character\'s data as Foundry exports it is read: its scores, saves, skills and Speed', () => {
-  const exported = JSON.parse(readFileSync(new URL('./fixtures/dnd5e-character.json', import.meta.url), 'utf8')) as { system: Record<string, Bag> }
+  const exported = JSON.parse(readFileSync(new URL('./actor-data.fixture.json', import.meta.url), 'utf8')) as { system: Record<string, Bag> }
   const read = stateWith(fighter().state, exported.system)
   const score = (key: string): number => Number(exported.system.abilities![key]!.value)
   assert.equal(read.abilities?.Charisma, score('cha'))

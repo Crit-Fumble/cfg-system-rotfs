@@ -1,10 +1,10 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { defaultOptions } from '@crit-fumble/core-engine/utils/options'
-import { effectId, effectsOf, stateWithEffects } from '../src/actor-effects.ts'
-import { srd52 } from '../src/index.ts'
-import type { State } from '../src/state.ts'
-import { FIGHTER_ANSWERS } from './fixtures.ts'
+import { effectId, effectsOf, stateWithEffects } from './actor-effects.ts'
+import { srd52 } from './index.ts'
+import type { State } from './state.ts'
+import { FIGHTER_ANSWERS } from './creation.fixture.ts'
 
 function fighter(): State {
   const built = srd52.characters.build(defaultOptions(srd52.startFields), FIGHTER_ANSWERS)

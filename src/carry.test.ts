@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { defaultOptions } from '@crit-fumble/core-engine/utils/options'
-import { srd52 } from '../src/index.ts'
-import { PREGENS } from '../src/pregens.ts'
-import type { State } from '../src/state.ts'
+import { srd52 } from './index.ts'
+import { PREGENS } from './pregens.ts'
+import type { State } from './state.ts'
 
 /** A pregen's state from its sheet, rested. */
 function rested(id: string): State {

@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { actions } from '../src/actions.ts'
-import { carriedOf } from '../src/gear.ts'
-import { senses } from '../src/senses.ts'
-import { newcomer, type State } from '../src/state.ts'
+import { actions } from './actions.ts'
+import { carriedOf } from './gear.ts'
+import { senses } from './senses.ts'
+import { newcomer, type State } from './state.ts'
 import { scriptedRng } from '@crit-fumble/core-engine/utils/dice'
 
 const carrying = (...items: [string, number][]): State => ({ ...newcomer(), gear: carriedOf(items.map(([name, count]) => ({ name, count })), '', '') })

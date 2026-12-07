@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { proficientByText, toolVariants, withoutNote } from '../src/choices.ts'
-import { EQUIPMENT } from '../src/compendium.ts'
+import { proficientByText, toolVariants, withoutNote } from './choices.ts'
+import { EQUIPMENT } from './compendium.ts'
 
 const weapon = (name: string) => EQUIPMENT.weapons.find(each => each.name === name)!
 
