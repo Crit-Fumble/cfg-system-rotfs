@@ -17,7 +17,7 @@ import { bag, num } from '../../utils/actor-reading.ts'
 import { entryId, SPELLS } from '../../config/compendium.ts'
 import { fit, givenItem, SHIELD } from '../equipment/gear.ts'
 import type { Ability } from '../../types/sources.ts'
-import { PLAYED_SPELLS } from '../magic/spells.ts'
+import { PLAYED_SPELLS } from '../magic/spells/spells.ts'
 import { COINS } from '../character/state.ts'
 
 /** An Item as a dnd5e Actor embeds it: its id, name, kind and data, and whatever else Foundry keeps on it. */

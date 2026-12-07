@@ -26,7 +26,7 @@ import { signed } from '../combat/checks.ts'
 import { deathSave, heal, statusOf } from '../combat/combat.ts'
 import { fit, gearRound } from '../equipment/gear.ts'
 import { burnLights } from '../equipment/lights.ts'
-import { castingDone } from '../magic/spells.ts'
+import { castingDone } from '../magic/spells/spells.ts'
 import { longRested, shortRested } from './features.ts'
 import type { State } from '../../types/state.ts'
 

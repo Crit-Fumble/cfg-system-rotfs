@@ -50,8 +50,8 @@ function spellRows(): Record<string, Coverage> {
     const area = effect.kind === 'area' ? 'Aimed at a creature, not at a point or a square of the map.' : ''
     const gap = [SPELL_GAPS[name] ?? '', area].filter(Boolean).join(' ')
     rows[id] = effect.kind === 'gm'
-      ? partly('rules/magic/spells.ts', 'Cast and logged; its effect goes to the Game Master to resolve.')
-      : gap ? partly('rules/magic/spells.ts', gap) : played('rules/magic/spells.ts')
+      ? partly('rules/magic/spells/spells.ts', 'Cast and logged; its effect goes to the Game Master to resolve.')
+      : gap ? partly('rules/magic/spells/spells.ts', gap) : played('rules/magic/spells/spells.ts')
   }
   for (const name of ['Shield', 'Hellish Rebuke', 'Feather Fall']) rows[spellId(name)] = { status: 'text', note: 'A Reaction: not offered yet.' }
   rows['hunters-mark'] = played('rules/character/features.ts', 'Cast by Favored Enemy, or with a slot.')
@@ -78,7 +78,7 @@ const LEDGER: Readonly<Record<string, Readonly<Record<string, Coverage>>>> = {
       'A creature\'s side stands for its attitude: the party\'s Friendly, hostile Hostile, any other Indifferent.',
     ),
     'bonus-action': played('rules/combat/actions.ts'),
-    'cantrip': played('rules/magic/spells.ts'),
+    'cantrip': played('rules/magic/spells/spells.ts'),
     'character-sheet': played('rules/character/sheet.ts'),
     'climbing': partly('rules/movement/walking.ts', 'A foot more a foot; the DC 15 Athletics check for a slippery surface is not asked.'),
     'concentration': played('rules/combat/combat.ts'),
@@ -164,7 +164,7 @@ const LEDGER: Readonly<Record<string, Readonly<Record<string, Coverage>>>> = {
       'A low obstacle is clutter or a prop leapt over; its check is the Game Master\'s option in World Settings.',
     ),
     'long-rest': partly('rules/character/rests.ts', 'Its 8 hours pass for the table and another waits 16; taken at once, nothing interrupts it.'),
-    'magic': partly('rules/magic/spells.ts', 'Every cantrip and level-1 spell a character may have plays; Reactions and higher levels do not yet.'),
+    'magic': partly('rules/magic/spells/spells.ts', 'Every cantrip and level-1 spell a character may have plays; Reactions and higher levels do not yet.'),
     'area-of-effect': partly(
       'rules/movement/areas.ts',
       'Cones, Cubes, Spheres and Emanations, aimed at a creature; Lines and Cylinders, and aiming at a point, do not yet.',
@@ -190,8 +190,8 @@ const LEDGER: Readonly<Record<string, Readonly<Record<string, Coverage>>>> = {
     'size': partly('rules/movement/walking.ts', 'An area of effect laid from a creature larger than a square: none casts one yet.'),
     'skill': played('rules/character/sheet.ts'),
     'speed': played('rules/movement/walking.ts'),
-    'spell': partly('rules/magic/spells.ts', 'Cantrips and level-1 spells play.'),
-    'spell-attack': played('rules/magic/spells.ts'),
+    'spell': partly('rules/magic/spells/spells.ts', 'Cantrips and level-1 spells play.'),
+    'spell-attack': played('rules/magic/spells/spells.ts'),
     'stable': played('rules/combat/combat.ts'),
     'stat-block': partly('rules/character/state.ts', 'See Monsters.'),
     'surprise': played('rules/combat/actions.ts'),
@@ -241,7 +241,7 @@ const LEDGER: Readonly<Record<string, Readonly<Record<string, Coverage>>>> = {
     'damage-and-healing-damage-rolls': played('rules/combat/combat.ts'),
     'damage-and-healing-critical-hits': played('rules/combat/combat.ts'),
     'damage-and-healing-saving-throws-and-damage': played(
-      'rules/magic/spells.ts',
+      'rules/magic/spells/spells.ts',
       'Half damage on a success; an area\'s damage rolled once for all it catches.',
     ),
     'damage-and-healing-damage-types': played('rules/combat/combat.ts'),
@@ -265,13 +265,13 @@ const LEDGER: Readonly<Record<string, Readonly<Record<string, Coverage>>>> = {
     'armor-armor-training': played('rules/equipment/gear.ts', 'See Armor Training.'),
     'armor-one-at-a-time': played('rules/equipment/gear.ts'),
     'gaining-spells-preparing-spells': partly('rules/character/choices.ts', 'Chosen at character creation; changing prepared spells is not built yet.'),
-    'casting-spells-spell-level': partly('rules/magic/spells.ts', 'Level 1 slots; casting with a higher slot is not played yet.'),
-    'casting-spells-casting-time': partly('rules/magic/spells.ts',
+    'casting-spells-spell-level': partly('rules/magic/spells/spells.ts', 'Level 1 slots; casting with a higher slot is not played yet.'),
+    'casting-spells-casting-time': partly('rules/magic/spells/spells.ts',
       'Actions, Bonus Actions, and a minute or more as its Action each turn with Concentration; Reactions are not offered yet.'),
-    'casting-spells-range': played('rules/magic/spells.ts'),
-    'casting-spells-duration': played('rules/magic/spells.ts'),
+    'casting-spells-range': played('rules/magic/spells/spells.ts'),
+    'casting-spells-duration': played('rules/magic/spells/spells.ts'),
     'casting-spells-components': partly(
-      'rules/magic/spells.ts',
+      'rules/magic/spells/spells.ts',
       'A Verbal component gives away one hidden; Somatic and Material components are not judged yet.',
     ),
     'parts-of-a-stat-block-hit-points': played('rules/documents/creatures.ts', 'The number given, or rolled as the world\'s settings say.'),
@@ -329,7 +329,7 @@ const LEDGER: Readonly<Record<string, Readonly<Record<string, Coverage>>>> = {
       [`${each}-1-weapon-mastery`, partly('rules/combat/mastery.ts', 'Graze, Nick, Push, Sap, Slow, Topple and Vex play; Cleave does not yet.')])),
     'warlock-1-pact-magic': played('rules/character/rests.ts'),
     ...Object.fromEntries(['bard', 'cleric', 'druid', 'paladin', 'ranger', 'sorcerer', 'wizard'].map(each =>
-      [`${each}-1-spellcasting`, partly('rules/magic/spells.ts', 'Slots and seven spells; the rest are listed, not played.')])),
+      [`${each}-1-spellcasting`, partly('rules/magic/spells/spells.ts', 'Slots and seven spells; the rest are listed, not played.')])),
   },
   'species-traits': {
     'dwarf-dwarven-toughness': played('rules/character/sheet.ts'),
