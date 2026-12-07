@@ -1,6 +1,7 @@
 /**
  * What a spell does in play: spell-effects.ts gives each one's, and spells.ts carries it out.
  */
+import type { Logged, Outcome } from '@crit-fumble/core-engine/types/system/actions'
 import type { ConditionId } from './combat.ts'
 import type { Ability } from './sources.ts'
 import type { Effect } from './state.ts'
@@ -50,3 +51,6 @@ export type SpellEffect = { short: string; targets?: number } & (
   | { kind: 'flame' }
   | { kind: 'gm' }
 )
+
+/** What casting a spell comes to: what is logged and what follows, or why it is refused. */
+export type Cast = { logged: Logged[]; outcomes?: Outcome[] } | { refused: string }
