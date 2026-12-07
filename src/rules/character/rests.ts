@@ -47,7 +47,7 @@ const MOST_WATCH = 2 * HOUR
 /** "1 hour of walking or other physical exertion" stops a Long Rest. */
 const MOST_EXERTION = HOUR
 
-/** A rest under way (state.ts `resting`). */
+/** A rest under way (types/state.ts `resting`). */
 type Resting = NonNullable<State['resting']>
 
 const nameOf = (kind: 'short' | 'long'): string => (kind === 'short' ? 'Short Rest' : 'Long Rest')

@@ -1,5 +1,5 @@
 /**
- * What a spell does in play: spell-effects.ts gives each one's, and spells.ts carries it out.
+ * What a spell does in play: config/spell-effects.ts gives each one's, and rules/magic/spells/spells.ts carries it out.
  */
 import type { Logged, Outcome } from '@crit-fumble/core-engine/types/system/actions'
 import type { ConditionId } from './combat.ts'

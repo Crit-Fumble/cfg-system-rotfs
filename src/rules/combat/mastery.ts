@@ -10,7 +10,7 @@
  *   Proficiency Bonus) or fall Prone.
  * - Vex: a hit that deals damage gives Advantage on the attacker's next attack roll on it before the
  *   end of its next turn.
- * - Nick: the Light weapon's extra attack is part of the Attack action (attacks.ts).
+ * - Nick: the Light weapon's extra attack is part of the Attack action (rules/combat/attacks.ts).
  *
  * Not played yet, and in the coverage ledger: Cleave, which wants a second creature beside the first.
  */

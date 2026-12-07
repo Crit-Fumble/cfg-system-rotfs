@@ -13,7 +13,7 @@
  *   Fighter level in Hit Points.
  * - Martial Arts (Monk, unarmored and with no Shield): an Unarmed Strike as a Bonus Action; its
  *   Unarmed Strike and Monk weapons (Simple Melee, and Martial Melee that are Light) with Dexterity if
- *   better, and its Martial Arts die if bigger (gear.ts).
+ *   better, and its Martial Arts die if bigger (rules/equipment/gear.ts).
  * - Lay On Hands (Paladin, a Bonus Action, on itself or another it touches): Hit Points from a pool of
  *   five times its level, each chosen (the verb's options), or 5 of them to end the Poisoned condition.
  * - Favored Enemy (Ranger): Hunter's Mark, cast without a slot as often as its table says a Long Rest
@@ -25,9 +25,9 @@
  *   higher and Advantage on its spell attack rolls.
  * - Arcane Recovery (Wizard, once a Long Rest): finishing a Short Rest, a spell slot back, of levels up
  *   to half its Wizard level, rounded up.
- * - Eldritch Mind (an Invocation): Advantage on Constitution saves to keep Concentration (combat.ts).
+ * - Eldritch Mind (an Invocation): Advantage on Constitution saves to keep Concentration (rules/combat/combat.ts).
  * - The Fighting Styles: Archery (+2 to ranged weapon attack rolls) and Great Weapon Fighting (1s and
- *   2s on a two-handed melee weapon's damage dice count as 3s) in gear.ts, Defense (+1 Armor Class in
+ *   2s on a two-handed melee weapon's damage dice count as 3s) in rules/equipment/gear.ts, Defense (+1 Armor Class in
  *   armor), and Two-Weapon Fighting.
  *
  * Not played yet, and in the coverage ledger: Ritual Adept, and the Pact Invocations' boons.

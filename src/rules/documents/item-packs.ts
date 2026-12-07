@@ -1,6 +1,6 @@
 /**
  * The SRD's equipment and spells as packs of dnd5e Items (owner, 2026-11-30: doc sheets, Compendium Packs), as Foundry's 5e
- * system ships its items and spells packs: each Item as actor-items.ts writes one a character carries or casts, with the
+ * system ships its items and spells packs: each Item as rules/documents/actor-items.ts writes one a character carries or casts, with the
  * SRD's words as its description, so one imported into a world, dropped on a token or onto a character's sheet is the same
  * thing play gives by its name.
  */

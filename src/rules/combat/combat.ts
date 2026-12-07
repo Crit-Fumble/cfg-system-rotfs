@@ -16,11 +16,11 @@
  *   succeeds; a 1 is two failures; a 20 brings it back with 1 Hit Point. Three successes and it is
  *   Stable; three failures and it dies. Stable, or regaining Hit Points, its counts start again. It is
  *   a saving throw, so Bless's and Bane's dice and a Halfling's Luck count.
- * - Conditions (conditions.ts) fail saving throws, make them at Disadvantage, make hits from within 5
+ * - Conditions (rules/combat/conditions.ts) fail saving throws, make them at Disadvantage, make hits from within 5
  *   feet Critical Hits, and resist all damage, as each says.
  * - Damage taken while concentrating, from anything, calls for a Constitution saving throw against 10
  *   or half the damage, up to 30, to keep it; down or dead, concentration ends.
- * - Exhaustion takes 2 a level off its attack rolls, saving throws and death saves (checks.ts).
+ * - Exhaustion takes 2 a level off its attack rolls, saving throws and death saves (rules/combat/checks.ts).
  * - An Unarmed Strike hits for 1 plus the Strength modifier, Bludgeoning, at the Strength modifier
  *   plus the Proficiency Bonus.
  */
@@ -194,7 +194,7 @@ function hurt(state: State, dealt: number, critical: boolean): string {
 
 /**
  * One attack roll by a creature on a target so many squares away, with Advantage or Disadvantage as its edge says, against its AC
- * and what its cover adds (cover.ts), and its damage on a hit, which the target takes.
+ * and what its cover adds (rules/combat/cover.ts), and its damage on a hit, which the target takes.
  */
 export function attackWith(
   attack: Attack, by: State, target: { name: string; state: State; cover?: { name: string; bonus: number } | null }, squares: number, rng: Rng,
@@ -228,7 +228,7 @@ export function attackWith(
     rolled.faces.push(inspired.face)
   }
   const hits = face === D20 || (face !== 1 && total >= ac)
-  // Paralyzed or Unconscious (conditions.ts), a hit from within 5 feet is a Critical Hit.
+  // Paralyzed or Unconscious (rules/combat/conditions.ts), a hit from within 5 feet is a Critical Hit.
   const critical = face === D20 || (hits && criticalWithin5(target.state) && squares <= 1)
   if (struck) struck.critical = critical
   const attackRoll: RollView = { label: `${attack.name} attack`, formula, faces: rolled.faces, total, success: hits }
@@ -266,7 +266,7 @@ function concentrationAfter(state: State, taken: number, rng: Rng): { text: stri
 /**
  * A saving throw against a DC, its rolls for the game log: one whose condition fails it (Unconscious, Paralyzed, Stunned,
  * Petrified: Strength and Dexterity) fails without rolling, and one Restrained makes a Dexterity one at Disadvantage. `bonus`
- * is what is added to it besides (cover, to a Dexterity one: cover.ts).
+ * is what is added to it besides (cover, to a Dexterity one: rules/combat/cover.ts).
  */
 export function savingThrow(
   on: State, ability: Ability, dc: number, rng: Rng, edge: Edge = NO_EDGE, against?: ConditionId, bonus = 0,

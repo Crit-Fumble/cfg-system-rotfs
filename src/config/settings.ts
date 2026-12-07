@@ -9,8 +9,8 @@
  * - Initiative scores instead of rolls: a monster's ("Initiative"), or everyone's (Rules Glossary,
  *   "Initiative"): 10 and the Initiative modifier, 5 more with Advantage and 5 less with
  *   Disadvantage, as one surprised has.
- * - How many creatures share a 5-foot square while exploring, by size (walking.ts).
- * - A low obstacle in a Long Jump: a DC 10 Strength (Athletics) check to clear it, at the Game Master's option (jumping.ts).
+ * - How many creatures share a 5-foot square while exploring, by size (rules/movement/walking.ts).
+ * - A low obstacle in a Long Jump: a DC 10 Strength (Athletics) check to clear it, at the Game Master's option (rules/movement/jumping.ts).
  */
 import type { SettingField } from '@crit-fumble/core-engine/types/settings'
 import { settingOf } from '@crit-fumble/core-engine/utils/settings'

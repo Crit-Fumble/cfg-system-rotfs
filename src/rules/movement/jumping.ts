@@ -4,7 +4,7 @@
  * than 0), each with a running start, which every jump is taken to have (owner, 2026-11-30: a VTT with CRPG elements, not a
  * platformer); the SRD's standing jumps, half as far, are not used. Each foot jumped costs a foot of movement. Landing in
  * Difficult Terrain wants a DC 10 Dexterity (Acrobatics) check, or the jumper has the Prone condition; clearing a low obstacle
- * wants a DC 10 Strength (Athletics) check, at the Game Master's option (settings.ts), and one who fails hits it.
+ * wants a DC 10 Strength (Athletics) check, at the Game Master's option (config/settings.ts), and one who fails hits it.
  *
  * What changes a jump: a stat block's Standing Leap (its jumps, with a running start or without), Running Leap (its Long Jump
  * with one), Leap (a Bonus Action: it jumps up to 30 feet by spending 10 feet of movement) and Jumper (its Dexterity in place of
@@ -103,7 +103,7 @@ export function landedIn(state: State, rng: Rng): Logged[] {
   return [{ text: check.success ? 'lands in Difficult Terrain, and keeps its feet.' : 'lands in Difficult Terrain, and falls Prone.', rolls: [check.roll] }]
 }
 
-/** It leaps over a low obstacle: where the Game Master asks for one (settings.ts), a DC 10 Strength (Athletics) check to clear it. */
+/** It leaps over a low obstacle: where the Game Master asks for one (config/settings.ts), a DC 10 Strength (Athletics) check to clear it. */
 export function clearsObstacle(state: State, rng: Rng, settings: Readonly<Record<string, string>>): { cleared: boolean; logged: Logged[] } {
   if (setting(settings, SRD52_SETTING.jumpObstacles) !== 'check') return { cleared: true, logged: [] }
   const check = abilityCheck(state, 'Athletics', state.skills.Athletics ?? state.mods.Strength, OBSTACLE_DC, rng)

@@ -1,5 +1,5 @@
 /**
- * Attacks in the Realms of the Fifth System system: the Attack action with the weapon in the main hand (gear.ts),
+ * Attacks in the Realms of the Fifth System system: the Attack action with the weapon in the main hand (rules/equipment/gear.ts),
  * or an Unarmed Strike with none, a creature's attacks that need no hand, and its Multiattack; the
  * Off-Hand Attack; the melee attack an Opportunity Attack or a readied attack makes; and the
  * Advantage and Disadvantage an attack roll has:
@@ -84,7 +84,7 @@ export function edgeOf(state: State, situation: Situation | undefined, target: A
   if (situation?.hidden || target.blind) advantage.push('unseen')
   if (target.hidden || target.unseen) disadvantage.push('target unseen')
   if (on.distracted && on.distracted.by !== situation?.id) advantage.push('Help')
-  // Its conditions and the target's (conditions.ts). Prone: Advantage from within 5 feet, Disadvantage from farther; an
+  // Its conditions and the target's (rules/combat/conditions.ts). Prone: Advantage from within 5 feet, Disadvantage from farther; an
   // Unconscious target is Prone too, so from afar the two cancel.
   advantage.push(...edgesOf(on, 'attacked', 'advantage'))
   disadvantage.push(...edgesOf(on, 'attacked', 'disadvantage'))
@@ -116,8 +116,8 @@ const isRanged = (attack: Attack, squares: number): boolean => Boolean(attack.ra
 type Struck = { logged: Logged[]; outcomes: Outcome[] }
 
 /**
- * Makes one attack on a target: its roll with its edge, what the attacker's features add (features.ts), its damage, what it
- * uses up, and what its weapon's mastery does (mastery.ts). A Help's, a Sap's or a Vex's edge, used, is gone; a Rage is
+ * Makes one attack on a target: its roll with its edge, what the attacker's features add (rules/character/features.ts), its damage, what it
+ * uses up, and what its weapon's mastery does (rules/combat/mastery.ts). A Help's, a Sap's or a Vex's edge, used, is gone; a Rage is
  * kept going by it.
  */
 /** One attack with what a hand or a spell made ready (True Strike): its edge, its damage and what follows, as any attack's. */

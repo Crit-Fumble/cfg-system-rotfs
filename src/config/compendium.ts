@@ -34,7 +34,7 @@ export const entryId = (name: string): string => name.toLowerCase().replace(/[â€
 
 type Entryish = { id: string; name: string; page: number; text?: string[] }
 
-/** A kind's entries as the compendium shows them: each one's name, page and text, every other field it has, and how much of it plays (coverage.ts). */
+/** A kind's entries as the compendium shows them: each one's name, page and text, every other field it has, and how much of it plays (config/coverage.ts). */
 const entries = (kind: string, list: readonly Entryish[]): CompendiumEntry[] =>
   list.map(({ id, name, page, text, ...fields }) => ({ id, name, page, text: text ?? [], fields, coverage: coverageOf(kind, id) }))
 

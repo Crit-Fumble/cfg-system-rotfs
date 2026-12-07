@@ -1,8 +1,8 @@
 /**
  * The Magic action's spells in the Realms of the Fifth System system: every cantrip and level-1 spell a character
- * may have from its class, each as spell-effects.ts shapes it. A spell of level 1 or more spends a spell
+ * may have from its class, each as config/spell-effects.ts shapes it. A spell of level 1 or more spends a spell
  * slot, one a turn; a spell needing Concentration ends the one its caster held, and one it lays on
- * another ends as soon as the caster's does (actions.ts `settle`).
+ * another ends as soon as the caster's does (rules/combat/actions.ts `settle`).
  *
  * - An attack: a spell attack roll (with Innate Sorcery, at Advantage), its damage of the type given or
  *   chosen (the verb's options), and its rider.
@@ -10,12 +10,12 @@
  *   names a creature type does nothing to another. Its DC is the caster's, 1 higher with Innate Sorcery;
  *   Dodging, a Dexterity one is made at Advantage.
  * - An area: each creature in it (the engine finds them, `Situation.inArea`, on the squares the system
- *   lays, areas.ts) makes the save against its damage, rolled once for all; Ice Knife's attack comes
+ *   lays, rules/movement/areas.ts) makes the save against its damage, rolled once for all; Ice Knife's attack comes
  *   first; Thunderwave pushes 10 feet.
  * - Magic Missile's darts, all at one creature; healing; Temporary Hit Points; Spare the Dying.
  * - What lasts on the caster or another: Bless, Guidance, Shield of Faith, Mage Armor, Heroism,
  *   Divine Favor, Shillelagh, Resistance, Protection from Evil and Good, Longstrider, Expeditious
- *   Retreat (which takes the Dash on casting, walking.ts).
+ *   Retreat (which takes the Dash on casting, rules/movement/walking.ts).
  * - The smites, cast right after a weapon hit this turn on the one hit; Hex, an ability chosen; True
  *   Strike, an attack with the weapon in hand by the spellcasting ability; Produce Flame, a flame hurled
  *   by a Magic action while it lasts.

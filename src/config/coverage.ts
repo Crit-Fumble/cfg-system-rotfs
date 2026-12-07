@@ -1,8 +1,8 @@
 /**
- * How much of the SRD 5.2.1 this game plays, entry by entry of the compendium (compendium.ts): played
+ * How much of the SRD 5.2.1 this game plays, entry by entry of the compendium (config/compendium.ts): played
  * (the server carries the rule out), partly played (what is missing said), or text only (its data is
  * here, its rule not yet). An entry not named below takes its kind's default. This is the list of what
- * is still to build; PlayTable's `/lab/srd.html` shows it, and coverage.test.ts checks every
+ * is still to build; PlayTable's `/lab/srd.html` shows it, and config/coverage.test.ts checks every
  * entry named exists and every file named for where it is played is there.
  */
 import type { Coverage } from '@crit-fumble/core-engine/types/system/info'
@@ -236,7 +236,10 @@ const LEDGER: Readonly<Record<string, Readonly<Record<string, Coverage>>>> = {
     'combat-making-an-attack': partly('rules/combat/attacks.ts', 'Cover is not judged yet; unseen attackers and targets play, by light and senses.'),
     'combat-ranged-attacks': played('rules/combat/attacks.ts'),
     'combat-melee-attacks': played('rules/combat/attacks.ts'),
-    'combat-mounted-combat': played('rules/combat/mounted.ts', 'Mounting and riding are the engine\'s (world/mounts.ts); falling off is mounted.ts\'s save.'),
+    'combat-mounted-combat': played(
+      'rules/combat/mounted.ts',
+      'Mounting and riding are the engine\'s (world/mounts.ts); falling off is rules/combat/mounted.ts\'s save.',
+    ),
     'damage-and-healing-hit-points': played('rules/combat/combat.ts'),
     'damage-and-healing-damage-rolls': played('rules/combat/combat.ts'),
     'damage-and-healing-critical-hits': played('rules/combat/combat.ts'),

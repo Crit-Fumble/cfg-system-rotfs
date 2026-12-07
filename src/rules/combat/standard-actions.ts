@@ -162,7 +162,7 @@ export function takeStandard(state: State, verb: string, target: Aimed<State> | 
 }
 
 /**
- * Stands up, for half its Speed, rounded down (walking.ts charges it to the turn), if its turn's movement has that much left; or
+ * Stands up, for half its Speed, rounded down (rules/movement/walking.ts charges it to the turn), if its turn's movement has that much left; or
  * drops Prone, for none.
  */
 function prone(state: State, situation: Situation): Done {

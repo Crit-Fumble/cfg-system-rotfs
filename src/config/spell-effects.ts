@@ -1,11 +1,11 @@
 /**
  * What each cantrip and level-1 spell of the SRD does in play, as data (the spells' own text, from
- * data/spells.json, is what a player reads): its shape, and the few numbers the shape needs. spells.ts
+ * config/data/spells.json, is what a player reads): its shape, and the few numbers the shape needs. rules/magic/spells/spells.ts
  * carries each shape out. A spell whose effect the engine cannot carry out yet (an illusion, a
  * familiar, a sense) is still cast, logged and its text given to the Game Master to resolve (`gm`).
  *
  * Damage is the cantrips' at character level 1; their upgrades come with leveling. Areas of effect
- * are taken from the caster, or round the target, as each says (shared/utils/areas.ts).
+ * are taken from the caster, or round the target, as each says (rules/movement/areas.ts).
  */
 import type { SpellEffect } from '../types/magic.ts'
 

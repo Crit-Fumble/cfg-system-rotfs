@@ -1,6 +1,6 @@
 /**
  * What a spell does as it is cast, by its shape (config/spell-effects.ts): a spell attack roll or a saving throw, its damage
- * and its rider, healing, Temporary Hit Points, and what lasts on its caster or another (spells.ts casts it).
+ * and its rider, healing, Temporary Hit Points, and what lasts on its caster or another (rules/magic/spells/spells.ts casts it).
  */
 import type { RollView } from '@crit-fumble/core-engine/types/protocol/server'
 import { OPEN } from '@crit-fumble/core-engine/utils/cover'
@@ -189,7 +189,7 @@ type Saved = { ability: Ability; dice?: string; type?: string; half?: true; ride
 
 /**
  * A saving throw against a spell: its damage, all or half (rolled here, or once for all an area catches), and its rider on a
- * failure. A Dexterity one takes what the target's cover from the spell adds (cover.ts), unless the spell says it gains none.
+ * failure. A Dexterity one takes what the target's cover from the spell adds (rules/combat/cover.ts), unless the spell says it gains none.
  */
 function saveAgainst(
   name: string, effect: Saved, named: { id?: string; name: string; state: State; cover?: Cover }, dc: number, rng: Rng, by: string, edge: Edge,

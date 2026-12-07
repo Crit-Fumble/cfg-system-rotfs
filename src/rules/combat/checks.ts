@@ -47,7 +47,7 @@ export function edgeText(edge: Edge): string {
 /** Rolls a d20 for a test, two with Advantage or Disadvantage: the face kept, and every face rolled. */
 export function d20(rng: Rng, edge: Edge = NO_EDGE, by?: State): { face: number; faces: number[]; formula: string } {
   const lean = leaning(edge)
-  // Luck: a 1 may be rolled again, and the new roll used, as its player chooses (prompts.ts).
+  // Luck: a 1 may be rolled again, and the new roll used, as its player chooses (rules/combat/prompts.ts).
   const faces = rollDice(rng, lean ? 2 : 1, D20).map(face => (by && lucky(by) && face === 1 && chooses(by, 'luck') ? rng(D20) : face))
   const face = lean === 'advantage' ? Math.max(...faces) : Math.min(...faces)
   return { face, faces, formula: lean === 'advantage' ? '2d20kh' : lean === 'disadvantage' ? '2d20kl' : '1d20' }

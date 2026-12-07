@@ -19,9 +19,11 @@ minor version, and its release notes list each old path beside its new one.
 
 - `types/` holds a creature's state in play, a character's sheet and the shapes of the SRD's data.
 - `config/` holds the SRD's data files (`data/`, written by `tools/srd/`) and the compendium read from them, the coverage
-  ledger, what each spell does, the sprite each stat block stands as, the world settings, a Starting Scene's options and
-  the ready-made characters. The compendium and the sprites read their files from beside them as they load; nothing reads
-  the environment.
+  ledger, what each spell does, the sprite each stat block stands as, the world settings, a Starting Scene's options, the
+  ready-made characters, and the lists of abilities and sizes. The compendium and the sprites read their files from beside
+  them as they load; nothing reads the environment.
+- A list of every member of a union is typed by that union, written out in `types/` (the engine's `EveryOf`), so a list
+  that leaves a member out or misspells one does not compile.
 - `utils/` names each file for what it does, never `helpers.ts`.
 - `rules/` has a folder a domain: `character/`, `combat/`, `magic/`, `equipment/`, `movement/`, and `documents/` (a
   character or a stat block as Foundry's dnd5e system keeps its Actors and Items).
@@ -41,7 +43,8 @@ A file imports its own layer and the layers below it. A type-only import counts:
 names. Code two layers share belongs in the lower one. The domains of `rules/` import one another.
 
 Import by a relative path with its `.ts` ending (`../combat/checks.ts`); the build writes each as `.js`. Import the engine
-by the module that holds a name (`@crit-fumble/core-engine/utils/dice`).
+by the module that holds a name (`@crit-fumble/core-engine/utils/dice`). A comment names a file by its path from `src/`
+(`rules/combat/checks.ts`).
 
 ## One file, one size
 

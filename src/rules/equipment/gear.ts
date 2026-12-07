@@ -200,7 +200,7 @@ function placesFor(state: State, item: Carried): GearPlaceView[] {
     return [place('worn', other)]
   }
   const shielded = state.hands.off === SHIELD ? 'The Shield is in the off hand.' : undefined
-  // A light is held in one hand, as a weapon is drawn (lights.ts).
+  // A light is held in one hand, as a weapon is drawn (rules/equipment/lights.ts).
   if (!weapon) return isLight(item.name) ? [place('main'), place('off', shielded)] : []
   if (weapon.twoHanded) return [place('both', shielded)]
   return [place('main'), place('off', shielded), ...(weapon.versatile ? [place('both', shielded)] : [])]

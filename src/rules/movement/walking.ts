@@ -3,7 +3,7 @@
  *
  * Walking and dashing are the SRD's: a character covers its Speed each round, and its Speed again
  * for each Dash it takes in the round, its Action's and, where a feature or a spell lets it, its
- * Bonus Action's (actions.ts). Out of a fight, Dash selected stays on round after round, for as long
+ * Bonus Action's (rules/combat/actions.ts). Out of a fight, Dash selected stays on round after round, for as long
  * as it is selected, so a character with both runs at three times its walk. On its turn in an
  * encounter it moves its Speed in feet, and its Speed again for each Dash it took that turn: a square
  * costs 5 feet, and a foot climbed, swum or crawled, or in Difficult Terrain, a foot more, the two
@@ -21,7 +21,7 @@
  * its space being more than one.
  *
  * One down, Grappled (Speed 0), or putting on or taking off armor does not move; one Prone crawls,
- * each square taking twice as long; Heavy armor it lacks the Strength for costs 10 feet (gear.ts).
+ * each square taking twice as long; Heavy armor it lacks the Strength for costs 10 feet (rules/equipment/gear.ts).
  */
 import { SQUARE_PLACES } from '@crit-fumble/core-engine/config/map'
 import { MOVEMENT_NAME } from '@crit-fumble/core-engine/config/movement'
@@ -55,12 +55,12 @@ const DASHING_SPELLS: readonly string[] = ['Expeditious Retreat']
 /** The Mounts and Other Animals table's animals, by their stat blocks' ids: trained to accept a rider. */
 const TRAINED_MOUNTS: readonly string[] = ['camel', 'draft-horse', 'elephant', 'mastiff', 'mule', 'pony', 'riding-horse', 'warhorse']
 
-/** How each way of moving is named in the SRD's rules for what it costs (movement.ts). */
+/** How each way of moving is named in the SRD's rules for what it costs (rules/movement/movement.ts). */
 const MOVING: Readonly<Record<MovementAction, Movement>> = { walk: 'walking', climb: 'climbing', swim: 'swimming', fly: 'walking', burrow: 'walking' }
 const FALLING_FEET_PER_DIE = 10
 const MOST_FALLING_DICE = 20
 
-/** The character's Speed now: its own, with what lasts on it added, less what Heavy armor and its Exhaustion take (gear.ts). */
+/** The character's Speed now: its own, with what lasts on it added, less what Heavy armor and its Exhaustion take (rules/equipment/gear.ts). */
 export const speedOf = (state: State): number =>
   speedAfter(state.speed - state.armorSlow + state.effects.reduce((sum, effect) => sum + effect.speedBonus, 0) - (state.slowed ? SLOWED_FEET : 0), {
     exhaustionLevels: state.exhaustion,
@@ -74,7 +74,7 @@ function ownSpeedOf(state: State, way: MovementAction): number | null {
   return own ? Math.max(0, own - (state.speed - speedOf(state))) : null
 }
 
-/** The feet a step costs moving a way, Prone or not, into Difficult Terrain or not (movement.ts). */
+/** The feet a step costs moving a way, Prone or not, into Difficult Terrain or not (rules/movement/movement.ts). */
 const feetFor = (state: State, way: MovementAction, difficult: boolean): number =>
   movementCost(FEET_PER_SQUARE, { movement: state.prone ? 'crawling' : MOVING[way], difficult, withItsOwnSpeed: ownSpeedOf(state, way) !== null })
 
@@ -163,7 +163,7 @@ export const walking: MovementRules<State> = {
   trainedMount: statBlock => statBlock !== null && TRAINED_MOUNTS.includes(statBlock),
   unseated,
 
-  // Jumping (jumping.ts): one Prone only crawls, and one that cannot move does not jump.
+  // Jumping (rules/movement/jumping.ts): one Prone only crawls, and one that cannot move does not jump.
   jumps: state => (still(state) || state.prone ? null : jumpsOf(state)),
   jump: jumpOf,
   landed: landedIn,

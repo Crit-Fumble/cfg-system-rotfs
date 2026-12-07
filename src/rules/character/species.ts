@@ -5,14 +5,14 @@
  * - Gnomish Cunning: Advantage on Intelligence, Wisdom and Charisma saving throws. Fey Ancestry, Brave
  *   and Dwarven Resilience: Advantage on saves to avoid or end Charmed, Frightened, and Poisoned.
  * - Luck (Halfling): a 1 on the d20 of a D20 Test is rolled again, the new roll used.
- * - Halfling Nimbleness: through the space of a creature larger than it (walking.ts).
+ * - Halfling Nimbleness: through the space of a creature larger than it (rules/movement/walking.ts).
  * - Powerful Build (Goliath): Advantage on checks to end the Grappled condition.
  * - Giant Ancestry (Goliath), its Proficiency Bonus a Long Rest, on an attack roll's hit that deals
  *   damage: Fire's Burn, 1d10 Fire more; Frost's Chill, 1d6 Cold more and 10 feet off its Speed until
  *   the Goliath's next turn; Hill's Tumble, a Large or smaller target Prone.
  * - Adrenaline Rush (Orc, its Proficiency Bonus a Short Rest): the Dash as a Bonus Action, with its
  *   Proficiency Bonus in Temporary Hit Points. Relentless Endurance (once a Long Rest): dropped to 0
- *   Hit Points but not killed outright, it drops to 1 instead (combat.ts).
+ *   Hit Points but not killed outright, it drops to 1 instead (rules/combat/combat.ts).
  * - Resourceful (Human): Heroic Inspiration after a Long Rest, spent to roll again the d20 of a D20 Test
  *   it fails, the new roll used.
  * - Savage Attacker (an Origin feat), once a turn: a weapon's damage dice rolled twice, the higher used.
@@ -20,7 +20,7 @@
  * What a player may choose to do (use a boon now or keep it) is taken for them as above: the first hit,
  * the first failure. Not played yet, and in the coverage ledger: Breath Weapon and the lineages'
  * spells (with spells and areas), Cloud's Jaunt, Stone's Endurance and Storm's Thunder, Stonecunning,
- * and Alert's Initiative Swap. Darkvision is read with the senses (senses.ts).
+ * and Alert's Initiative Swap. Darkvision is read with the senses (rules/movement/senses.ts).
  */
 import type { RollView } from '@crit-fumble/core-engine/types/protocol/server'
 import type { Verb } from '@crit-fumble/core-engine/types/actions'
@@ -84,7 +84,7 @@ export function speciesVerbs(state: State): Verb[] {
   }]
 }
 
-/** Takes Adrenaline Rush: its Dash is its pace's (walking.ts); Temporary Hit Points, the higher of these and those it has. */
+/** Takes Adrenaline Rush: its Dash is its pace's (rules/movement/walking.ts); Temporary Hit Points, the higher of these and those it has. */
 export function takeSpecies(state: State, verb: string): { logged: Logged[] } | null {
   if (verb !== ADRENALINE_RUSH) return null
   spend(state, 'Adrenaline Rush')

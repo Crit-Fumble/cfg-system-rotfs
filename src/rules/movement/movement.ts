@@ -27,7 +27,7 @@ const DIFFICULT_TERRAIN = ['low-furniture', 'rubble', 'undergrowth', 'steep-stai
  * that fills its space.
  *
  * A 5-foot square has four places, for the creatures and things in it. How many a creature takes
- * while exploring is the Game Master's call, by its size (walking.ts); one more that would not fit
+ * while exploring is the Game Master's call, by its size (rules/movement/walking.ts); one more that would not fit
  * finds the square crowded, which makes it Difficult Terrain for it and stops it entering at a dash.
  * Things placed in a square take some of the places: a small one one, a bulky one two, a big one all
  * four. Things taking two make the square Difficult Terrain on their own. On the larger scales

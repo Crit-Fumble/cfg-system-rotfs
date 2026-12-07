@@ -5,7 +5,7 @@
  * throw proficiencies, which make its modifiers, saves and skills again; its skills' proficiency; its Hit Points and
  * Temporary Hit Points; its Speeds and senses; its death saves, Exhaustion and Heroic Inspiration; its spell slots left;
  * its size and the damage types and conditions it shrugs. Its Armor Class is written as dnd5e's flat value and not read:
- * it follows what it wears. Its embedded Items, its build and what it carries, are actor-items.ts's.
+ * it follows what it wears. Its embedded Items, its build and what it carries, are rules/documents/actor-items.ts's.
  */
 import type { Bag } from '../../types/documents.ts'
 import type { State } from '../../types/state.ts'

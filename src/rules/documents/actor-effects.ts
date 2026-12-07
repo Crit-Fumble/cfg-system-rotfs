@@ -37,7 +37,7 @@ export function effectsOf(state: State, before: readonly unknown[] = []): Bag[] 
 
 /**
  * A state with the conditions its Actor's effects show read over it: a status turned on or off there is set or cleared as a
- * Game Master sets one by hand (conditions.ts setCondition), what follows from it following.
+ * Game Master sets one by hand (rules/combat/conditions.ts setCondition), what follows from it following.
  */
 export function stateWithEffects(state: State, effects: unknown): State {
   if (!Array.isArray(effects)) return state

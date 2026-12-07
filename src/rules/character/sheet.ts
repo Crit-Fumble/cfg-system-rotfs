@@ -1,5 +1,5 @@
 /**
- * A Level 1 character's sheet in the 5e system, worked out from its choices (creation.ts) by the
+ * A Level 1 character's sheet in the 5e system, worked out from its choices (rules/character/creation.ts) by the
  * SRD's rules: "Character Creation", Step 5, Fill In Numbers (Hit Points, Armor Class, Initiative,
  * attacks, passive Perception), the class's Level 1 features, the species' traits and the feats.
  * A sheet is worked out again from its choices each time it is read, so a correction to the rules

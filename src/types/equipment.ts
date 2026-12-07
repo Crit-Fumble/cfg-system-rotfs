@@ -1,5 +1,5 @@
 /**
- * What a character or a creature carries, holds and wears, as play needs it (gear.ts).
+ * What a character or a creature carries, holds and wears, as play needs it (rules/equipment/gear.ts).
  */
 import type { ArmorData } from './sources.ts'
 import type { Attack } from './state.ts'

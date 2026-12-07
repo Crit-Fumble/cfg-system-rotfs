@@ -3,13 +3,13 @@
  * SRD's Action, Bonus Action and Reaction; a character selects a verb for each, and takes it at each
  * round's end while it stays selected, or once for a verb taken once (a spell).
  *
- * - Dash, as the Action, every character: its Speed again each round (walking.ts). Dash as the Bonus
+ * - Dash, as the Action, every character: its Speed again each round (rules/movement/walking.ts). Dash as the Bonus
  *   Action, for one whose feature or a spell on it says so: a Rogue's Cunning Action (Rogue level 2),
  *   or Expeditious Retreat while it lasts. Both on, a character runs at three times its walk.
- * - Attack and Off-Hand Attack (attacks.ts), with what is in hand (gear.ts).
- * - Magic: the spells this game plays (spells.ts).
+ * - Attack and Off-Hand Attack (rules/combat/attacks.ts), with what is in hand (rules/equipment/gear.ts).
+ * - Magic: the spells this game plays (rules/magic/spells/spells.ts).
  * - Disengage, Dodge, Help, Hide, Search, Study, Influence, Ready, and Unarmed Strike's Grapple and
- *   Shove (standard-actions.ts).
+ *   Shove (rules/combat/standard-actions.ts).
  * - Opportunity Attack, the Reaction: one of the other side leaving its reach draws one melee attack,
  *   unless it Disengages; with Ready selected, one coming into its reach draws one. It has its Reaction
  *   back at each round's end.
@@ -56,7 +56,7 @@ export const COSTS: readonly Cost[] = [
   { id: 'object', label: 'Object Interaction', tone: 'green' },
   // Not an action: what is done with one's movement, Standing Up and Dropping Prone.
   { id: 'move', label: 'Movement', tone: 'blue' },
-  // A Short Rest's: spending Hit Point Dice and finishing it (rests.ts).
+  // A Short Rest's: spending Hit Point Dice and finishing it (rules/character/rests.ts).
   { id: 'rest', label: 'Rest', tone: 'slate' },
 ]
 
@@ -101,7 +101,7 @@ function taken(state: State, verb: string, target: Aimed<State> | null, rng: Rng
   }
   return takeSpecies(state, verb) ?? takeLight(state, verb) ?? takeFeature(state, verb, target, rng, situation ?? NOBODY_ABOUT)
     ?? takeStandard(state, verb, target, rng, situation ?? NOBODY_ABOUT)
-    // A Dash's effect is its pace (walking.ts).
+    // A Dash's effect is its pace (rules/movement/walking.ts).
     ?? { logged: [] }
 }
 
@@ -169,7 +169,7 @@ export const actions: ActionRules<State> = {
     return [...rageTurnEnd(state), ...effectsTurnEnd(state, id, others, rng)]
   },
 
-  // A Game Master's token HUD sets the SRD's conditions (conditions.ts), and a degree of cover (cover.ts), as dnd5e's status effects.
+  // A Game Master's token HUD sets the SRD's conditions (rules/combat/conditions.ts), and a degree of cover (rules/combat/cover.ts), as dnd5e's status effects.
   statuses: [
     ...SETTABLE.map(id => ({ id, label: CONDITIONS[id].name, icon: CONDITIONS[id].icon })),
     ...COVER_IDS.map(id => ({ id, label: COVER[id].name, icon: COVER[id].icon })),
@@ -208,8 +208,8 @@ export const actions: ActionRules<State> = {
   areaSquares,
 
   // Surprise: one surprised as combat starts has Disadvantage on its Initiative roll; one Invisible, hidden among them, Advantage;
-  // one Incapacitated, Disadvantage (conditions.ts); and as a Dexterity check, what any Dexterity check has (Poisoned, Hex). A Game
-  // Master may use Initiative scores instead (settings.ts): 10 plus the modifier, 5 more with Advantage and 5 less with Disadvantage.
+  // one Incapacitated, Disadvantage (rules/combat/conditions.ts); and as a Dexterity check, what any Dexterity check has (Poisoned, Hex). A Game
+  // Master may use Initiative scores instead (config/settings.ts): 10 plus the modifier, 5 more with Advantage and 5 less with Disadvantage.
   rollInitiative(state, rng, surprised, settings, hidden = false) {
     const edge = {
       advantage: [...(hidden ? ['hidden'] : []), ...edgesOf(state, 'initiative', 'advantage')],

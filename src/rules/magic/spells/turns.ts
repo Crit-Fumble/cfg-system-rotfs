@@ -1,5 +1,5 @@
 /**
- * What lasting spells do as a creature's turn starts and as it ends (actions.ts calls each): Heroism's Temporary Hit Points, a
+ * What lasting spells do as a creature's turn starts and as it ends (rules/combat/actions.ts calls each): Heroism's Temporary Hit Points, a
  * burn's damage, the saving throws repeated at a turn's end, and what lasts to a turn's start or end counted down.
  */
 import type { Logged } from '@crit-fumble/core-engine/types/system/actions'
@@ -13,7 +13,7 @@ import { fit } from '../../equipment/gear.ts'
 /**
  * What lasting spells do as a creature's turn starts: on itself, Heroism's Temporary Hit Points and a burn's damage (ended
  * by a saving throw where it has one); on others, what it laid on them until its next turn ends. What its Concentration held
- * ends as soon as it stops concentrating (actions.ts `settle`).
+ * ends as soon as it stops concentrating (rules/combat/actions.ts `settle`).
  */
 export function effectsTurn(state: State, id: string, others: readonly { id: string; state: State }[], rng: Rng): Logged[] {
   const lines: Logged[] = []

@@ -1,9 +1,9 @@
 /**
  * A character or a creature in play in the Realms of the Fifth System system: what its sheet or its stat block
  * gives it to move and fight with, and what play changes, kept by the engine for as long as the
- * server runs and never looked inside: its Hit Points and death saves (combat.ts), its Exhaustion
- * (walking.ts), its spell slots spent, what lasts on it (actions.ts), and what it carries, holds and
- * wears (gear.ts). A long rest gives back what rest gives back.
+ * server runs and never looked inside: its Hit Points and death saves (rules/combat/combat.ts), its Exhaustion
+ * (rules/movement/walking.ts), its spell slots spent, what lasts on it (rules/combat/actions.ts), and what it carries, holds and
+ * wears (rules/equipment/gear.ts). A long rest gives back what rest gives back.
  */
 import type { OwnSpeeds } from '@crit-fumble/core-engine/types/movement'
 import type { Carried } from '../../types/equipment.ts'

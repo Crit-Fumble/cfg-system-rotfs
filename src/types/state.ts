@@ -1,5 +1,5 @@
 /**
- * A character or a creature in play: what its sheet or its stat block gives it, and what play changes (state.ts makes one).
+ * A character or a creature in play: what its sheet or its stat block gives it, and what play changes (rules/character/state.ts makes one).
  * The engine keeps it and never looks inside.
  */
 import type { OwnSpeeds } from '@crit-fumble/core-engine/types/movement'
@@ -15,7 +15,7 @@ import type { Ability } from './sources.ts'
  */
 export type Effect = {
   name: string; roundsLeft: number | null; concentration: boolean; speedBonus: number; grants: string[]
-  /** Held by another's Concentration, by its id: it ends as soon as that one's does (actions.ts `settle`). */
+  /** Held by another's Concentration, by its id: it ends as soon as that one's does (rules/combat/actions.ts `settle`). */
   heldBy?: string
   /**
    * Lasting while one's turns start so many more times, by its id (1: "until the start of your next turn"); or, `at` 'end',
@@ -57,7 +57,7 @@ export type Effect = {
   /** Faerie Fire: attacks on it have Advantage while it lasts, and it cannot be Invisible. */
   outlined?: boolean
   visible?: boolean
-  /** The Jump spell: once on each of its turns it may jump up to `feet` by spending `cost` feet of movement (jumping.ts). */
+  /** The Jump spell: once on each of its turns it may jump up to `feet` by spending `cost` feet of movement (rules/movement/jumping.ts). */
   leap?: { feet: number; cost: number }
   /** Hex: the ability its checks are made at Disadvantage with. */
   hexedAbility?: Ability
@@ -90,7 +90,7 @@ export type State = {
   speed: number
   /** Its Speeds of its own for other ways of moving (a Fly Speed), in feet; climbing and swimming without one cost a foot more a foot. */
   speeds: OwnSpeeds
-  /** Its size (movement.ts's SIZES): a character's species', a creature's stat block's. */
+  /** Its size (config/sizes.ts's SIZES): a character's species', a creature's stat block's. */
   size: string
   proficiencyBonus: number
   /** Its six ability scores, as its sheet or its Actor gives them; none for a creature. */
@@ -110,7 +110,7 @@ export type State = {
   exhaustion: number
   /** The names of its features and traits, which say what verbs it has. */
   features: string[]
-  /** What its stat block says of its jumps (jumping.ts); and whether it took a leap this turn, the Jump spell's or its Leap. */
+  /** What its stat block says of its jumps (rules/movement/jumping.ts); and whether it took a leap this turn, the Jump spell's or its Leap. */
   jumping?: Jumping
   leapt?: boolean
   /** The spells it can cast that this game plays, by name. */
@@ -128,7 +128,7 @@ export type State = {
    */
   hitDice?: { die: number; most: number; spent: number } | null
   /**
-   * A rest under way (rests.ts), by its world's clock in seconds: its kind; when it began or was resumed (`from`) and when
+   * A rest under way (rules/character/rests.ts), by its world's clock in seconds: its kind; when it began or was resumed (`from`) and when
    * it was last told the time (`at`); the seconds it had before it was resumed and those it needs in all, and how often it
    * was interrupted; a Long Rest's watch, whether now and for how long in all, and its walking; a Short Rest's Hit Point
    * Dice spent and the Hit Points they give when it is done.
@@ -139,18 +139,18 @@ export type State = {
   } | null
   /** A Long Rest interrupted, which may be resumed: the seconds it had, how often it was interrupted, and its watch so far. */
   paused?: { before: number; interruptions: number; watched: number } | null
-  /** Its lights, by name: whether each is lit, and the rounds it has left to burn (lights.ts); a Hooded Lantern's hood lowered. */
+  /** Its lights, by name: whether each is lit, and the rounds it has left to burn (rules/equipment/lights.ts); a Hooded Lantern's hood lowered. */
   lights?: Record<string, { lit: boolean; left: number }>
   hoodDown?: boolean
   /** The game time its last Long Rest ended, in seconds: another waits 16 hours from it. */
   longRestEnded?: number
   /** The pace it travels at on a map travelers cross, for the checks the pace weighs on (Travel Pace); none off such a map. */
   travelPace?: Pace | null
-  /** The seconds it has traveled at a travel pace since its last Long Rest ended, for Extended Travel (travel.ts). */
+  /** The seconds it has traveled at a travel pace since its last Long Rest ended, for Extended Travel (rules/movement/travel.ts). */
   traveled?: number
   effects: Effect[]
   hp: { value: number; max: number }
-  /** Its Armor Class now: a character's from what it wears (gear.ts), a creature's its stat block's (`fixedAc`). */
+  /** Its Armor Class now: a character's from what it wears (rules/equipment/gear.ts), a creature's its stat block's (`fixedAc`). */
   ac: number
   fixedAc: number | null
   /** Unarmored Defense: the other modifier it adds, and whether a Shield keeps it; null without the feature. */
@@ -220,10 +220,13 @@ export type State = {
   sapped?: string | null
   slowed?: string | null
   vexing?: { on: string; turns: number } | null
-  /** The conditions set on it by a Game Master or a rule, by id (conditions.ts), beside those that follow from play; and those it is immune to, by name. */
+  /**
+   * The conditions set on it by a Game Master or a rule, by id (rules/combat/conditions.ts), beside those that follow from play; and
+   * those it is immune to, by name.
+   */
   conditions?: string[]
   conditionImmunities?: string[]
-  /** The degree of cover a Game Master set on it, whatever the way (cover.ts), in place of what is measured. */
+  /** The degree of cover a Game Master set on it, whatever the way (rules/combat/cover.ts), in place of what is measured. */
   cover?: CoverId | null
   /** Damage types it takes half of, none of, and double of. */
   resistances: string[]

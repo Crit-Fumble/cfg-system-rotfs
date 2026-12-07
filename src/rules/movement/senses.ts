@@ -4,10 +4,10 @@
  * "Lantern, Hooded" and "Torch"): what a character or a creature sees with, from its species'
  * Darkvision trait as its lineage may lengthen it (a Drow's 120 feet) or its stat block's Senses, and
  * whether it is Blinded; whether it is seen only by those who see the invisible, Invisible; and the
- * light it sheds from the lit light in its hands, a Torch and the like (lights.ts).
+ * light it sheds from the lit light in its hands, a Torch and the like (rules/equipment/lights.ts).
  *
  * One hidden has the Invisible condition while hidden; the engine keeps who is hidden, and the attack
- * edges it gives follow from sight (attacks.ts).
+ * edges it gives follow from sight (rules/combat/attacks.ts).
  */
 import type { SenseRules } from '@crit-fumble/core-engine/types/system/system'
 import { SPECIES } from '../../config/compendium.ts'

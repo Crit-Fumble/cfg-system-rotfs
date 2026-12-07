@@ -1,5 +1,5 @@
 /**
- * A character as it is made: the choices its answers make (creation.ts), and the sheet worked out from them (sheet.ts).
+ * A character as it is made: the choices its answers make (rules/character/creation.ts), and the sheet worked out from them (rules/character/sheet.ts).
  */
 import type { Ability, BackgroundData, ClassData, SpeciesData, StartingEquipment } from './sources.ts'
 

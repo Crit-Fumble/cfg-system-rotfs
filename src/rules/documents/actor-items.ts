@@ -77,7 +77,7 @@ function spellItem(name: string, method: string, ability: Ability | null, prepar
 
 /**
  * An Item of the SRD's equipment, or one of its spells, as a pack of dnd5e Items keeps it, its words as its description: what
- * a character is given or casts by its name (item-packs.ts).
+ * a character is given or casts by its name (rules/documents/item-packs.ts).
  */
 export function packItem(kind: 'gear' | 'spell', name: string, text: readonly string[]): EmbeddedItem {
   const item = kind === 'spell' ? spellItem(name, 'spell', null, 0) : gearItem(givenItem(name, 1, null), false)

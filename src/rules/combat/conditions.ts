@@ -62,7 +62,7 @@ export const CONDITIONS: Readonly<Record<ConditionId, ConditionRule>> = {
   frightened: { name: 'Frightened', icon: 'skull', checks: 'disadvantage', attacks: 'disadvantage' },
   grappled: { name: 'Grappled', icon: 'hand_hexagon', speedZero: true },
   incapacitated: { name: 'Incapacitated', icon: 'lock_closed', incapacitated: true, initiative: 'disadvantage' },
-  // Its attack edges hold only against one that does not see it, so follow from sight (senses.ts, attacks.ts).
+  // Its attack edges hold only against one that does not see it, so follow from sight (rules/movement/senses.ts, rules/combat/attacks.ts).
   invisible: { name: 'Invisible', icon: 'flip_empty', initiative: 'advantage' },
   paralyzed: {
     name: 'Paralyzed', icon: 'dice_close', includes: ['incapacitated'], speedZero: true, fails: STR_DEX, attacked: 'advantage', criticalWithin5: true,

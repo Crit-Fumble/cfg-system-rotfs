@@ -1,5 +1,5 @@
 /**
- * The SRD's stat blocks as creatures take them (data/monsters.json): each offered to a Game Master
+ * The SRD's stat blocks as creatures take them (config/data/monsters.json): each offered to a Game Master
  * by its name and a line about it, its Speeds filling the creature's own; a creature's state in play
  * made from one, at its average Hit Points. A creature given none fights as the SRD's Commoner.
  */

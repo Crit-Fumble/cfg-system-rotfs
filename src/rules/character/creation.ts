@@ -4,10 +4,10 @@
  * advancements; then ability scores, and the details. They are walked in "Character Creation"'s own
  * order, class, origin, ability scores, details, and one walk both asks the questions and reads the
  * answers, so each question follows the answers before it: a class's skills, a background's
- * abilities, a species' lineage. A Starting Scene's options (start.ts) narrow the choices. The
+ * abilities, a species' lineage. A Starting Scene's options (config/start.ts) narrow the choices. The
  * character's name is the engine's, as an actor's name is Foundry's core's.
  *
- * The walk's result is the character's choices (Choices); sheet.ts works the sheet out of them.
+ * The walk's result is the character's choices (Choices); rules/character/sheet.ts works the sheet out of them.
  */
 import type { CharacterPart, CreationAnswers, CreationChoice, CreationIssue, CreationQuestion, ScoresAnswer } from '@crit-fumble/core-engine/types/creation'
 import type { Options } from '@crit-fumble/core-engine/types/system/info'
