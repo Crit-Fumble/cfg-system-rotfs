@@ -4,6 +4,7 @@
  */
 import type { GameSystem } from '@crit-fumble/core-engine/types/system/system'
 import { carry } from './rules/character/carry.ts'
+import { COINS } from './rules/character/state.ts'
 import { characters } from './rules/character/characters.ts'
 import { COMPENDIUM } from './config/compendium.ts'
 import { creatures } from './rules/documents/creatures.ts'
@@ -28,7 +29,7 @@ const ATTRIBUTION =
   'International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.'
 
 export const srd52: GameSystem<State, Sheet> = {
-  info: { id: 'srd-5.2.1', label: 'Realms of the Fifth System', attribution: ATTRIBUTION },
+  info: { id: 'srd-5.2.1', label: 'Realms of the Fifth System', attribution: ATTRIBUTION, coins: COINS },
   grid: GRID,
   roundSeconds: ROUND_SECONDS,
   movement: walking,
